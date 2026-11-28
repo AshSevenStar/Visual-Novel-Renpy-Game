@@ -2751,9 +2751,9 @@ Ash "{cps=24}I'll try to better...{/cps}"
 
 Ash "{cps=24}How about someone witty, observant and charming?{/cps}"
 
-Ash "{cps=24}The first to I can manage, the latter will make me look like a dumbass creep.{/cps}"
+Ash "{cps=24}The first two I can manage, the latter will make me look like a dumbass creep.{/cps}"
 
-Ash "{cps=24}That's all I can try. It's not like I can act like gym bro or a spoiled brat.{/cps}"
+Ash "{cps=24}That's all I can try. It's not like I can act like a gym bro or a spoiled brat.{/cps}"
 
 Ash "{cps=24}Huh...It's All I Can Try!{/cps}"
 
@@ -2792,7 +2792,7 @@ label choice9regrets:
 
  Ash "{cps=24}...but...I want to improve my relationship with her.{/cps}"
 
- Ash "{cps=24}That's why...I should...do my best even if it get's me sleepy later.{/cps}
+ Ash "{cps=24}That's why...I should...do my best even if it get's me sleepy later.{/cps}"
 
  jump choice9common
 
@@ -2806,21 +2806,97 @@ label choice9common:
 
   Ash "{cps=24}A bit of this and a bit of that.{/cps}"
 
-  Ash "{cps=24}I think I'll need some more cream.{/cps}"
+  Ash "{cps=24}I think I'll need some more cream too.{/cps}"
 
+  centered "{cps=24}Several Hours Later...{/cps}"
+  
+  Ash "{cps=24}It's finally done....{/cps}"
 
+  Ash "{cps=24}Kinda.{/cps}"
 
+  Ash "{cps=24}It's eleven already, I should sleep.{/cps}"
 
+  Ash "{cps=24}Time to hit the hay.{/cps}"
 
+scene bg mcr
 
+centered "{cps=24}Ash moves to his room.{/cps}"
 
+centered "{cps=24}As soon as he spots it, he plops onto the bed Unconcernedly.{/cps}"
 
+#Add bed plop sound
 
+centered "{cps=24}It's as if he doesn't have a care in the world of what else goes on.{/cps}"
 
+"{cps=24}Good night, Ash.{/cps}"
 
+#Enter Paradigm shift
 
+scene bg lrm
 
+image jess sleepy:
+    "images/jess/jess sleepy.png"
+    zoom 0.4
 
+show jess sleepy with dissolve:
+   xpos 0.11 xanchor 0
+   yalign 0
+   yoffset 622
+
+show miho frown with dissolve:
+   xpos 1 xanchor 0
+   yoffset 650
+
+G1 "{cps=24}Mhhmm....{/cps}"
+
+M1 "{cps=24}Mhmnhmhmh.....{/cps}"
+
+G1 "{cps=24}wh-...{/cps}"
+
+G1 "{cps=24}how long have we been asleep for?{/cps}"
+
+M1 "{cps=24}hhmhm-{/cps}{w=1.5}{nw}"
+extend "\n{cps=24}........Uh?{/cps}{w=1.5}{nw}"
+extend "\n{cps=24}We might have slept through the whole night.{/cps}"
+
+G1 "{cps=24}It's hard to remember but we were watching movies right?{/cps}"
+
+M1 "{cps=24}Where did Ash go?{/cps}"
+
+G1 "{cps=24}How would I know?{/cps}"
+
+M1 "{cps=24}Maybe he went back after seeing us asleep.{/cps}"
+
+G1 "{cps=24}What makes you think that?{/cps}{w=1}{nw}"
+extend "\n{cps=24}And don't just ignore my question!{/cps}"
+
+M1 "{cps=24}Maybe the fact that someone tucked us in with extra blankets?{/cps}"
+
+G1 "{cps=24}Yeah I knew that! Of Course! That's obvious!{/cps}"
+
+M1 "{cps=24}Or the fact that someone closed and put my tablet down to the sidetable.{/cps}"
+
+G1 "{cps=24}I knew that!{/cps}"
+
+M1 "{cps=24}Oh did you now?{/cps}"
+
+G1 "{cps=34}Y-{/cps}"
+
+M1 "{cps=27}Do you hear something smelling really good?{/cps}"
+
+G1 "{cps=24}Now that you speak of it...Yeah? It smells quite nice actually.{/cps}"
+
+G1 "{cps=24}We should get up, and check it out.{/cps}"
+
+centered "{cps=-24}As they get up from the sofa. They get their answer almost immediately.{/cps}"
+
+centered "{cps=24}They spot a familiar figure in the kitchen with an apron on.{/cps}"
+
+"{cps=24}Whispers: Hey. Let's catch him off guard.{/cps}"
+
+"Whisper Do we have to?"
+
+"Whispers Do you not know how to have fun when the opportunity is right frickin there?!"
 
 
 
