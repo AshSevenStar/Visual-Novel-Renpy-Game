@@ -2899,6 +2899,10 @@ centered "{cps=24}They spot a familiar figure in the kitchen with an apron on.{/
 "Whispers Do you not know how to have fun when the opportunity is right frickin there?!"
 
 "{cps=24}WHATCHA COOKIN?{/cps}"
+]
+"{cps=24}danny{/cps}"
+
+
 
 "Temporary Credits: https://mochikuro.itch.io/visual-novel-character-sprite-p01 For Mio"
 "https://sutemo.itch.io/ for Both Ash and jess"
