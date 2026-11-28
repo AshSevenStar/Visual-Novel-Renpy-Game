@@ -2898,7 +2898,7 @@ centered "{cps=24}They spot a familiar figure in the kitchen with an apron on.{/
 
 "Whispers Do you not know how to have fun when the opportunity is right frickin there?!"
 
-
+"{cps=24}WHATCHA COOKIN?{/cps}"
 
 "Temporary Credits: https://mochikuro.itch.io/visual-novel-character-sprite-p01 For Mio"
 "https://sutemo.itch.io/ for Both Ash and jess"
@@ -2907,6 +2907,8 @@ centered "{cps=24}They spot a familiar figure in the kitchen with an apron on.{/
 "Mia rosaldo(BlueRoseSonata) https://bluerosesonata.itch.io/free-blood-splatter-cgsfx for blood effects"
 "For BG assets https://min-chi.material.jp/category/fm/bg_c/ was my bestfriend, for sounds https://soundeffect-lab.info/sound/machine/machine2.html, andlast but not least for music https://ontama-m.com/ongaku_soudai.html"
 "All assets used are either copyright free, have a lenient creativecommons license that allows for commercial use, or a fairuse policy"
+
+
 
 #add soundeffects
 #add music
@@ -2919,3 +2921,4 @@ centered "{cps=24}They spot a familiar figure in the kitchen with an apron on.{/
 #Make things more spicy and surprising.
 
 
+ 
