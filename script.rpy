@@ -2899,8 +2899,20 @@ centered "{cps=24}They spot a familiar figure in the kitchen with an apron on.{/
 "Whispers Do you not know how to have fun when the opportunity is right frickin there?!"
 
 "{cps=24}WHATCHA COOKIN?{/cps}"
-]
-"{cps=24}danny{/cps}"
+
+"{cps=24}AHHHHHHH!!!{/cps}"
+
+centered "{cps=24}The boy falls over in surprise. And hits his head on the counter, mere inches from a knife.{/cps}"
+
+M1 "{cps=24}SORRY!{/cps}!"
+
+G1 "{cps=24}I KNEW THIS WOULD BE A BAD IDEA!{/cps}"
+
+
+
+
+
+
 
 
 
