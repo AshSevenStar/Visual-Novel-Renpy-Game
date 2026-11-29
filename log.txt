@@ -1,33 +1,32 @@
-2026-11-28 20:38:34 UTC
+2026-11-29 16:52:48 UTC
 Windows-11-10.0.22622-SP0
 Ren'Py 8.6.2.26112614
 
-Early init took 103 ms
-Loading error handling took 35 ms
-Loading script took 367 ms
-Loading save slot metadata took 37 ms
+Early init took 110 ms
+Loading error handling took 41 ms
+Loading script took 133 ms
+Loading save slot metadata took 55 ms
 Loading persistent took 0 ms
-Running init code took 60 ms
-Loading analysis data took 6 ms
-Analyze and compile ATL took 6 ms
-Reloading save slot metadata took 4 ms
-Backing up script files to 'C:\\Users\\Admin\\AppData\\Roaming/RenPy/backups\\Inverted Skies':
-Dump and make backups took 68 ms
+Running init code took 59 ms
+Loading analysis data took 5 ms
+Analyze and compile ATL took 5 ms
+Reloading save slot metadata took 8 ms
+Dump and make backups took 61 ms
 Cleaning cache took 0 ms
-Making clean stores took 0 ms
-Initial gc took 52 ms
+Making clean stores took 1 ms
+Initial gc took 44 ms
 nvdrs: Loaded, about to disable thread optimizations.
 nvdrs: Disabled thread optimizations.
-Creating interface object took 423 ms
-Init translation took 1 ms
+Creating interface object took 424 ms
+Init translation took 0 ms
 Cleaning stores took 0 ms
-Load screen analysis took 1 ms
-Analyze screens took 15 ms
-Save screen analysis took 17 ms
+Load screen analysis took 11 ms
+Analyze screens took 1 ms
+Save screen analysis took 1 ms
 Save pyanalysis took 0 ms
 Save bytecode took 0 ms
-Running _start took 1 ms
-Interface start took 1252 ms
+Running _start took 0 ms
+Interface start took 758 ms
 
 Initializing gl2 renderer:
 primary display bounds: (0, 0, 3840, 2160)
@@ -36,7 +35,177 @@ Requesting OpenGL 3.3.
 Windowed mode.
 Vendor: 'NVIDIA Corporation'
 Renderer: 'Quadro T2000/PCIe/SSE2'
-Version: '4.6.0 NVIDIA 595.95'
+Version: '4.6.0 NVIDIA 596.71'
+Shading language version: '4.60 NVIDIA'
+Display Info: <Info({'bitsize': 32, 'bytesize': 4, 'masks': (16711680, 65280, 255, 0), 'shifts': (16, 8, 0, 0), 'losses': (0, 0, 0, 8), 'current_w': 3840, 'current_h': 2160, 'refresh_rate': 60.0, 'hw': False, 'wm': True, 'video_mem': 268435456, 'blit_hw': False, 'blit_hw_CC': False, 'blit_hw_A': False, 'blit_sw': False, 'blit_sw_CC': False, 'blit_sw_A': False})>
+Emitting shaders as GLSL 330.
+Screen sizes: virtual=(1920, 1080) physical=(3840, 1984) drawable=(3840, 1984)
+Maximum texture size: 4096x4096
+Screen sizes: virtual=(1920, 1080) physical=(3840, 1984) drawable=(3840, 1984)
+Maximum texture size: 4096x4096
+
+Full traceback:
+  File "game/script.rpy", line 2919, in script
+    centered "{cps=24}He moves towards the oven and opens it up,[{/cps}"
+  File "renpy/ast.py", line 2996, in execute
+    Say.execute(self)
+    ~~~~~~~~~~~^^^^^^
+  File "renpy/ast.py", line 1023, in execute
+    renpy.exports.say(who, what, *args, **kwargs)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "renpy/exports/sayexports.py", line 138, in say
+    who(what, *args, **kwargs)
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "renpy/character.py", line 1579, in __call__
+    what = self.prefix_suffix("what", self.what_prefix, what, self.what_suffix)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "renpy/character.py", line 1490, in prefix_suffix
+    return sub(prefix) + sub(body, translate=not renpy.game.context().translated) + sub(suffix)
+                         ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^              
+  File "renpy/character.py", line 1469, in sub
+    return renpy.substitutions.substitute(s, scope=scope, force=force, translate=translate)[0]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^   
+  File "renpy/substitutions.py", line 388, in substitute
+    s = interpolate(s, variables)
+        ~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "renpy/substitutions.py", line 56, in interpolate
+    for lit, expr, conv, fmt in _cached_parse(s):
+                                ~~~~~~~~~~~~~^^^ 
+  File "renpy/substitutions.py", line 128, in _cached_parse
+    return _parse_cached(s)
+           ~~~~~~~~~~~~~^^^
+  File "renpy/substitutions.py", line 120, in _parse_cached
+    return tuple(parse(s))
+           ~~~~~^^^^^^^^^^
+  File "renpy/substitutions.py", line 281, in parse
+    raise Exception(f"String {s!r} ends with an open format operation.")
+Exception: String '{cps=24}He moves towards the oven and opens it up,[{/cps}' ends with an open format operation.
+
+While running game code:
+  File "game/script.rpy", line 2919, in script
+    centered "{cps=24}He moves towards the oven and opens it up,[{/cps}"
+Exception: String '{cps=24}He moves towards the oven and opens it up,[{/cps}' ends with an open format operation.
+
+Full traceback:
+  File "game/script.rpy", line 2919, in script
+    centered "{cps=24}He moves towards the oven and opens it up,[{/cps}"
+  File "renpy/ast.py", line 2996, in execute
+    Say.execute(self)
+    ~~~~~~~~~~~^^^^^^
+  File "renpy/ast.py", line 1023, in execute
+    renpy.exports.say(who, what, *args, **kwargs)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "renpy/exports/sayexports.py", line 138, in say
+    who(what, *args, **kwargs)
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "renpy/character.py", line 1579, in __call__
+    what = self.prefix_suffix("what", self.what_prefix, what, self.what_suffix)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "renpy/character.py", line 1490, in prefix_suffix
+    return sub(prefix) + sub(body, translate=not renpy.game.context().translated) + sub(suffix)
+                         ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^              
+  File "renpy/character.py", line 1469, in sub
+    return renpy.substitutions.substitute(s, scope=scope, force=force, translate=translate)[0]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^   
+  File "renpy/substitutions.py", line 388, in substitute
+    s = interpolate(s, variables)
+        ~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "renpy/substitutions.py", line 56, in interpolate
+    for lit, expr, conv, fmt in _cached_parse(s):
+                                ~~~~~~~~~~~~~^^^ 
+  File "renpy/substitutions.py", line 128, in _cached_parse
+    return _parse_cached(s)
+           ~~~~~~~~~~~~~^^^
+  File "renpy/substitutions.py", line 120, in _parse_cached
+    return tuple(parse(s))
+           ~~~~~^^^^^^^^^^
+  File "renpy/substitutions.py", line 281, in parse
+    raise Exception(f"String {s!r} ends with an open format operation.")
+Exception: String '{cps=24}He moves towards the oven and opens it up,[{/cps}' ends with an open format operation.
+
+While running game code:
+  File "game/script.rpy", line 2919, in script
+    centered "{cps=24}He moves towards the oven and opens it up,[{/cps}"
+Exception: String '{cps=24}He moves towards the oven and opens it up,[{/cps}' ends with an open format operation.
+
+Full traceback:
+  File "game/script.rpy", line 2919, in script
+    centered "{cps=24}He moves towards the oven and opens it up,[{/cps}"
+  File "renpy/ast.py", line 2996, in execute
+    Say.execute(self)
+    ~~~~~~~~~~~^^^^^^
+  File "renpy/ast.py", line 1023, in execute
+    renpy.exports.say(who, what, *args, **kwargs)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "renpy/exports/sayexports.py", line 138, in say
+    who(what, *args, **kwargs)
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "renpy/character.py", line 1579, in __call__
+    what = self.prefix_suffix("what", self.what_prefix, what, self.what_suffix)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "renpy/character.py", line 1490, in prefix_suffix
+    return sub(prefix) + sub(body, translate=not renpy.game.context().translated) + sub(suffix)
+                         ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^              
+  File "renpy/character.py", line 1469, in sub
+    return renpy.substitutions.substitute(s, scope=scope, force=force, translate=translate)[0]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^   
+  File "renpy/substitutions.py", line 388, in substitute
+    s = interpolate(s, variables)
+        ~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "renpy/substitutions.py", line 56, in interpolate
+    for lit, expr, conv, fmt in _cached_parse(s):
+                                ~~~~~~~~~~~~~^^^ 
+  File "renpy/substitutions.py", line 128, in _cached_parse
+    return _parse_cached(s)
+           ~~~~~~~~~~~~~^^^
+  File "renpy/substitutions.py", line 120, in _parse_cached
+    return tuple(parse(s))
+           ~~~~~^^^^^^^^^^
+  File "renpy/substitutions.py", line 281, in parse
+    raise Exception(f"String {s!r} ends with an open format operation.")
+Exception: String '{cps=24}He moves towards the oven and opens it up,[{/cps}' ends with an open format operation.
+
+While running game code:
+  File "game/script.rpy", line 2919, in script
+    centered "{cps=24}He moves towards the oven and opens it up,[{/cps}"
+Exception: String '{cps=24}He moves towards the oven and opens it up,[{/cps}' ends with an open format operation.
+Resetting cache.
+Early init took 18 ms
+Loading error handling took 29 ms
+Loading script took 306 ms
+Loading save slot metadata took 46 ms
+Loading persistent took 0 ms
+Running init code took 45 ms
+Loading analysis data took 4 ms
+Analyze and compile ATL took 6 ms
+Reloading save slot metadata took 7 ms
+Backing up script files to 'C:\\Users\\Admin\\AppData\\Roaming/RenPy/backups\\Inverted Skies':
+Dump and make backups took 61 ms
+Cleaning cache took 0 ms
+Making clean stores took 0 ms
+Initial gc took 74 ms
+nvdrs: Loaded, about to disable thread optimizations.
+nvdrs: Disabled thread optimizations.
+Creating interface object took 444 ms
+Init translation took 0 ms
+Cleaning stores took 0 ms
+Load screen analysis took 1 ms
+Analyze screens took 11 ms
+Save screen analysis took 15 ms
+Save pyanalysis took 0 ms
+Save bytecode took 33 ms
+Running _start took 1 ms
+Failed to get Prism default voice for UIA: Prism could not get the current voice for UIA.
+Interface start took 698 ms
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 3840, 2160)
+swap interval: 1 frames
+Requesting OpenGL 3.3.
+Windowed mode.
+Vendor: 'NVIDIA Corporation'
+Renderer: 'Quadro T2000/PCIe/SSE2'
+Version: '4.6.0 NVIDIA 596.71'
 Shading language version: '4.60 NVIDIA'
 Display Info: <Info({'bitsize': 32, 'bytesize': 4, 'masks': (16711680, 65280, 255, 0), 'shifts': (16, 8, 0, 0), 'losses': (0, 0, 0, 8), 'current_w': 3840, 'current_h': 2160, 'refresh_rate': 60.0, 'hw': False, 'wm': True, 'video_mem': 268435456, 'blit_hw': False, 'blit_hw_CC': False, 'blit_hw_A': False, 'blit_sw': False, 'blit_sw_CC': False, 'blit_sw_A': False})>
 Emitting shaders as GLSL 330.

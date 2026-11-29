@@ -2916,17 +2916,111 @@ M1 "{cps=24}Got it!{/cps}"
 
 G1 "{cps=24}What were you even doing?{/cps}"
 
-centered "{cps=24}He moves towards the oven and opens it up,[{/cps}"
+centered "{cps=24}He moves towards the oven and opens it up,{/cps}"
 
 centered "{cps=24}Grabbing whatever was inside and putting it aside on the countertop.{/cps}" 
 
 Ash "{cps=24}I didn't know what I could do to make a good impression on you.{/cps}"
 
 Ash "{cps=24}So I decided to cook something, to show my gratitude,{/cps}{w=1}{nw}"
+extend "\n{cps=24}and as a gesture to say that I hope we'll get along.{/cps}"
 
-Ash "\n{cps=24}and as a gesture to say that I hope we'll get along.{/cps}"
+Ash "{cps=24}I've heard women like sweet things, I don't mean to generalize but please enjoy.{/cps}"
+
+Ash "{cps=24}I've tried whipping up some fancy things you'd like too, lemon poset, crembrule, cheese cream chocolate pancakes, pasta alla putanesca, carrot cake... and a few more.{/cps}"
+
+show jess surprised
+
+G1 "{cps=24}That's unexpected, but...why cook of all things?{/cps}"
+
+Ash "{cps=24}I realized that taking you to most restaurants would be a fail since you probably have chefs and all, plus, you'd hate it if we were spotted together.{/cps}"
+
+G1 "{cps=24}Damn right! I would be.{/cps}"
+
+Ash "{cps=24}And I don't know any other places around these parks, let alone places and things you'd like.{/cps}"
+
+M1 "{cps=24}Me neither.{/cps}"
+
+Ash "{cps=24}So I decided that the best decision was, to at least have you wake up to a cheerful morning.{/cps}{w=1}{nw}"
+extend "\n{cps=24}I mean...Food is something we all need right?{/cps}"
+
+show jess angry
+
+G1 "{cps=24}I got that but that wasn't what I was asking.{/cps}"
+
+Ash "{cps=24}Then what did you?{/cps}"
+
+G1 "{cps=24}I was asking why you felt the need to do something for me in the first place?{/cps}"
+
+Ash "{cps=24}To ensure our roommate relationship sails smoothly from now on?{/cps}"
+
+show jess surprised
+
+G1 "{cps=2}...{/cps}"
+
+show jess pout
+
+G1 "{cps=24}Look here. You and I, have our differences. But...{/cps}{nw}{w=1}"
+extend "\n{cps=24}Even if I don't like you. AT ALL.{/cps}"
 
 
+Ash "{cps=37}Ouch!{/cps}"
+
+G1 "{cps=24}That doesn't mean you have to do anything special for me to get along with you as a roommate.{/cps}"
+
+centered "{cps=24}She views Ash's face and droppy eyebags.{/cps}"
+
+G1 "{cps=24}Especially if it worsens you're health. Just look at those eyebags.{/cps}"
+
+Ash "{cps=24}Oh These?! I'm just anemic that's why.{/cps}"
+
+show jess angry
+
+G1 "{cps=24}Must I repeat myself?{/cps}"
+
+Ash "{cps=24}N-No! Ma'am.{/cps}"
+#Actually ash angry1 = ash sad
+show ash angry1
+
+show jess smug
+
+G1 "{cps=24}But...I must say. That I am indeed a huge fan of sweets, pastries and confections of all kinds.{/cps}"
+
+show jess smile2
+
+G1 "{cps=24}So I'll be sure to savour every single and last bite. Be Grateful.{/cps}"
+
+show ash smile
+
+Ash "{cps=24}I am./cps}"
+
+#Jess reaches out into a cake, and puts her finger in her mouth to savour the taste. <--- Add animation
+
+Ash "{cps=24}...I know that I mentioned maintaing a good roommate relations, and you said I didn't have to do anything but...{/cps}"
+
+G1 "{cps=24}Hmmn?{/cps}"
+
+Ash "{cps=24}I want to be more than just roommates!{/cps}"
+#CHANGE TO JESS BLUSHING LATER
+show jess surprised
+
+centered "{cps=24}Jess starts coughing and choking...{/cps}"
+
+G1 "{cps=24}AKH-AH.....AH...YOU WHAT?!{/cps}"
+
+Ash "{cps=24}I want to us to be friends too.{/cps}"
+
+G1 "{cps=24}IDIOT! YOU COULD'VE LED WITH THAT.{/cps}"
+
+Ash "{cps=24}Huh? Did I say something wrong?{/cps}"
+
+centered "{cps=24}Narrator: As You can see, Our MC has a Case of the thick skulled, smooth brain, denser than antimatter anime MC trope.{/cps}"
+extend "{cps=24}And before you ask, Yes, I'm allowed to break the fourth wall. I'm coded into this crap afterall.{/cps}"
+
+centered "{cps=24}It's kinda like a crappier 9-5, this one goes on 24/7 as long as the game is run.{/cps}" 
+extend "{cps=24}You know how many if and loop statements I have to manage?{/cps}"
+
+centered "{cps=24}Welp! I gotta go or the creator is gonna dump more work on me. Au revoir!{/cps}"
 
 
 "Temporary Credits: https://mochikuro.itch.io/visual-novel-character-sprite-p01 For Mio"
