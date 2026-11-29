@@ -126,6 +126,7 @@ define Ms = Character('???', color="#00A86B", callback=text_beep_callback_Female
 define M1 = Character('Miho', color="#00A86B", callback=text_beep_callback_Female, window_left_padding=170, show_side_image=Transform(Image("images/miho/Miho Winter Uniform/Miho smile.png"), crop=(700, 0, 800, 1400), zoom=0.07, xalign=0.0, xoffset=70, yalign=1.0, yoffset=-175)) 
 define SM = Character('Crowd', color="#F984EF", callback=text_beep_callback_Male)
 define SW = Character('Crowd', color="#F984EF", callback=text_beep_callback_Female)
+define both = Character("Miho & Jess")
 #Redundant: #define J1 = Character( '???', color="#00A86B", callback=text_beep_callback_Female, window_left_padding=170, show_side_image=Transform(Image("images/jess/jess pout.png"), crop=(195, 250, 650, 650), zoom=0.15, xalign=0.0, xoffset=70, yalign=1.0, yoffset=-175)) 
 #define J1 = Character( "[Jessname]", color="#00A86B", callback=text_beep_callback_Female, window_left_padding=170, show_side_image=Transform(Image("images/jess/jess pout.png"), crop=(195, 250, 650, 650), zoom=0.15, xalign=0.0, xoffset=70, yalign=1.0, yoffset=-175)) 
 define k = Character("[Kname]", color="#00A86B", callback=text_beep_callback_Female, window_left_padding=170, show_side_image=Transform(Image("images/Kurogami Mochi/Kurogami Mochi/k normal.png"), crop=(50, 50, 500, 800), zoom=0.10, xalign=0.0, xoffset=70, yalign=1.0, yoffset=-175))
@@ -2920,6 +2921,8 @@ centered "{cps=24}He moves towards the oven and opens it up,{/cps}"
 
 centered "{cps=24}Grabbing whatever was inside and putting it aside on the countertop.{/cps}" 
 
+show ash normal
+
 Ash "{cps=24}I didn't know what I could do to make a good impression on you.{/cps}"
 
 Ash "{cps=24}So I decided to cook something, to show my gratitude,{/cps}{w=1}{nw}"
@@ -2970,7 +2973,7 @@ G1 "{cps=24}That doesn't mean you have to do anything special for me to get alon
 
 centered "{cps=24}She views Ash's face and droppy eyebags.{/cps}"
 
-G1 "{cps=24}Especially if it worsens you're health. Just look at those eyebags.{/cps}"
+G1 "{cps=24}Especially if it worsens your health. Just look at those eyebags.{/cps}"
 
 Ash "{cps=24}Oh These?! I'm just anemic that's why.{/cps}"
 
@@ -2988,21 +2991,23 @@ G1 "{cps=24}But...I must say. That I am indeed a huge fan of sweets, pastries an
 
 show jess smile2
 
-G1 "{cps=24}So I'll be sure to savour every single and last bite. Be Grateful.{/cps}"
-
 show ash smile
 
-Ash "{cps=24}I am./cps}"
+G1 "{cps=24}So I'll be sure to savour every single and last bite. Be Grateful.{/cps}"
+
+Ash "{cps=24}I am.{/cps}"
+
+centered "{cps=24}Jess reaches out into a cake, and puts her finger in her mouth to savour the taste of the cream.{/cps}"
 
 #Jess reaches out into a cake, and puts her finger in her mouth to savour the taste. <--- Add animation
 
-Ash "{cps=24}...I know that I mentioned maintaing a good roommate relations, and you said I didn't have to do anything but...{/cps}"
+Ash "{cps=24}...I know that I mentioned maintaining a good roommate relationship, and you said I didn't have to do anything but...{/cps}"
 
 G1 "{cps=24}Hmmn?{/cps}"
 
 Ash "{cps=24}I want to be more than just roommates!{/cps}"
 #CHANGE TO JESS BLUSHING LATER
-show jess surprised
+show jess shocked
 
 centered "{cps=24}Jess starts coughing and choking...{/cps}"
 
@@ -3015,12 +3020,163 @@ G1 "{cps=24}IDIOT! YOU COULD'VE LED WITH THAT.{/cps}"
 Ash "{cps=24}Huh? Did I say something wrong?{/cps}"
 
 centered "{cps=24}Narrator: As You can see, Our MC has a Case of the thick skulled, smooth brain, denser than antimatter anime MC trope.{/cps}"
-extend "{cps=24}And before you ask, Yes, I'm allowed to break the fourth wall. I'm coded into this crap afterall.{/cps}"
+extend "\n{cps=24}And before you ask, Yes, I'm allowed to break the fourth wall. I'm coded into this crap afterall.{/cps}"
 
 centered "{cps=24}It's kinda like a crappier 9-5, this one goes on 24/7 as long as the game is run.{/cps}" 
-extend "{cps=24}You know how many if and loop statements I have to manage?{/cps}"
+extend "\n{cps=24}You know how many if and loop statements I have to manage?{/cps}"
 
 centered "{cps=24}Welp! I gotta go or the creator is gonna dump more work on me. Au revoir!{/cps}"
+
+G1 "{cps=24}Yeah! You did you idiot!{/cps}"
+
+#Add effects and switch engine after exams 
+
+Ash "{cps=24}What did I do?{/cps}"
+
+M1 "{cps=24}When are you two putting a ring on it?{/cps}"
+
+G1 "{cps=24}{b}WE'RE NOT!!!{/b}{/cps}"
+
+M1 "{cps=24}You two just seem so close, even ignoring poor old me!{/cps}"
+
+G1 "{cps=24}Does this seem like flirting to you?!{/cps}"
+
+M1 "{cps=24}I don't know, you do seem like a descendent of the tsun-tsun tribe.{/cps}"
+
+G1 "{cps=24}W-Wha?-{/cps}"
+
+M1 "{cps=24}Haah...You have much to learn Jess.{/cps}"
+
+G1 "{cps=24}I don't think I want to!{/cps}"
+
+Ash "{cps=24}Oh. I think I realized why you were so flushed.{/cps}"
+
+Ash "{cps=24}Don't worry, I don't dare to think that way about prettier girls then me.{/cps}"
+extend "\n{cps=24}Which is a lot of them.{/cps}"
+
+G1 "{cps=24}Whisper: You're an idiot.{/cps}"
+
+M1 "{cps=24}You say something, Jess?{/cps}"
+
+G1 "{cps=24} AH- NO! NOTHING. {/cps}"
+
+M1 "{cps=24}Wait, so you do think that way about girls uglier than you?{/cps}"
+
+Ash "{cps=24}Not really. Just wanted to say that I wasn't insinuating anything else.{/cps}"
+
+M1 "{cps=24}CRYING EMOJI.{/cps}"
+
+G1 "{cps=24}Saying \"Crying emoji\" outloud won't help your case.{/cps}"
+
+G1 "{cps=24}And You! I don't know if you're on the spectrum or your plain stupid but are you saying you're gay?{/cps}"
+
+Ash "{cps=24}NO- WHAT MADE YOU THINK THAT!{/cps}"
+
+G1 "{cps=24}Stupid, Got it.{/cps}"
+
+G1 "{cps=24}It was the whole, don't like any women thing.{/cps}"
+
+Ash "{cps=24}I didn't say that! AND BY THAT LOGIC, I'D BE ANTI-WOMEN.{/cps}"
+
+show jess smug
+
+G1 "{cps=24}Considering the amibiguous way you talk,{/cps}" 
+extend "\n{cps=24}I wouldn't be surprised if you were anti-brains.{/cps}{w=1}{nw}"
+extend "\n{cps=24}Because you don't seem to use yours.{/cps}{w=1}{nw}"
+extend "\n{cps=24}Oh sorry! I should be more considerate since you might NOT have ANY.{/cps}"
+
+Ash "{cps=24}Woah there! MISTRESS! You're being unnecessarily aggressive today!{/cps}"
+
+Ash "{cps=24}Wouldn't want my liege want to drink a cup of blood, freshly squeezed out of the new shipment of slaves?{w=1}{nw}{/cps}"
+extend "\n{cps=24}Or perhaps you'd fancy causing poverty and starvation in the lives of millions and egging them on to EAT CAKE as usual?{/cps}"
+
+G1 "{cps=24}Hey! That one's historically inaccurate.{/cps}"
+
+M1 "{cps=24}You're fine with insults but not historical inaccuracies?{/cps}{w=1}{nw}"
+extend "\n{cps=24}And You call him the weird one.{/cps}"
+
+Ash "{cps=24}Yeah, Like choose a side.{/cps}"
+
+M1 "{cps=24}Real.{/cps}"
+
+Ash "{cps=24}Why do you talk like a chronically online dude Miho?{/cps}"
+
+M1 "{cps=24}I don't know. Something about an extra chromosome.{/cps}"
+
+centered "{cps=2}...{/cps}"
+
+M1 "{cps=24}Just kidding!{/cps}"
+
+G1 "{cps=24}Joking aside. We all have our own quirks, so it's not that strange for me to view things differently.{/cps}"
+
+Ash "{cps=24}And Insults aside, I hope to be a good friend.{/cps}"
+
+centered "{cps=24}He puts his right hand forward.{/cps}"
+
+centered "{cps=24}She just stares at it silently.{/cps}"
+
+G1 "{cps=24}I'm not going to shake your hand, but I do consider you one for now. An Acquaintance.{/cps}" 
+
+Ash "{cps=24}Is that all?{/cps}"
+
+G1 "{cps=24}It's the first step to camaraderie and friendship, is it not?{/cps}"
+
+Ash "{cps=24}Is it?{/cps}"
+
+G1 "{cps=24}It is, and don't get on my nerves now.{/cps}"
+
+Ash "{cps=24}Well. If you say so. I'll take any chance I get.{/cps}"
+
+M1 "{cps=24}Way to go Playboy! You've cleared her first flag!{/cps}"
+
+Ash "{cps=24}Please don't say it like that.{/cps}"
+
+M1 "{cps=24}You guys-mhmhn-should-mhmhnh-jump in and eat too. It's delish!{/cps}"
+
+Ash "{cps=24}I see you're enjoying the creampuffs, and pancakes.{/cps}"
+
+G1 "{cps=24}I almost forget. Let's eat before it gets cold.{/cps}"
+
+centered "{cps=24}Ash feels relieved when she says that, his hard work won't go to waste afterall.{/cps}"
+
+centered "{cps=24}Suddenly, Ash feels a hand grab and pull his.{/cps}"
+
+centered "{cps=24}Soft, smooth, fluffy and delicate. Like a bubble that might pop just by his breathe.{/cps}"
+
+centered "{cps=24}He had always been told his hands were womenly, but touching these ones, made him immediately reconsider those statements.{/cps}"
+
+centered "{cps=24}It was Jess, pulling his hand along with her to the chair.{/cps}"
+
+#show ash blushing with a shocked expression here. 
+
+G1 "{cps=24}I mean {b}YOU{/b}, YOU IDIOT! You've worked so hard, might as well eat as much as you can.{/cps}"
+
+centered "{cps=24}Despite them fighting mere moments before, the look on her face, a smile purer than innocence enamored him.{/cps}"
+
+centered "{cps=24}Even after sitting down on the chair, he remained in a trance trying to realize what just happened to him.{/cps}"
+
+centered "{cps=5}{b}BADUMP!{/b}{/cps}"
+
+centered "{cps=24}{b}BA-DUMP!{/b}{/cps}"
+
+centered "{cps=24}{b}BAAAA-DUMP!{/b}{/cps}"
+
+centered "{cps=34}Ash?{/cps}"
+
+centered "{cps=36}ASH?!{/cps}"
+
+centered "{cps=55}AAAAASSSSSSSSSSSSSSHHHHHHHHHH!!!!!!!!!!{/cps}"
+
+Ash "{cps=24}Wh-What?{/cps}"
+
+M1 "{cps=24}Did you fall asleep or something? Jess and I've been screaming out for like a minute straight.{/cps}"
+
+Ash "{cps=24}Sorry! I was lost in thought! What did you two want to say?{/cps}"
+
+both "{cps=24}The Food tastes Great!{/cps}" 
+
+centered "DEMO END"
+
 
 
 "Temporary Credits: https://mochikuro.itch.io/visual-novel-character-sprite-p01 For Mio"

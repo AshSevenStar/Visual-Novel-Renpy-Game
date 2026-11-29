@@ -2,9 +2,9 @@
 errors listed below, and try again.
 
 
-File "game/script.rpy", line 3005: expected statement.
-    Show Jess
-              ^
+File "game/script.rpy", line 2924: end of line expected.
+    show ash norma;
+                  ^
 
 Ren'Py Version: Ren'Py 8.6.2.26112614
-Sun Nov 29 22:14:28 2026
+Mon Nov 30 00:02:08 2026
