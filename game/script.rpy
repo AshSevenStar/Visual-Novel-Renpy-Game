@@ -2916,9 +2916,17 @@ M1 "{cps=24}Got it!{/cps}"
 
 G1 "{cps=24}What were you even doing?{/cps}"
 
-centered "{cps=24}He moves towards the oven and opens it up.[{/cps}"
+centered "{cps=24}He moves towards the oven and opens it up,[{/cps}"
 
-centered "{cps=24}grabbing whatevers inside and{/cps}" 
+centered "{cps=24}Grabbing whatever was inside and putting it aside on the countertop.{/cps}" 
+
+Ash "{cps=24}I didn't know what I could do to make a good impression on you.{/cps}"
+
+Ash "{cps=24}So I decided to cook something, to show my gratitude,{/cps}{w=1}{nw}"
+
+Ash "\n{cps=24}and as a gesture to say that I hope we'll get along.{/cps}"
+
+
 
 
 "Temporary Credits: https://mochikuro.itch.io/visual-novel-character-sprite-p01 For Mio"
