@@ -3175,8 +3175,59 @@ Ash "{cps=24}Sorry! I was lost in thought! What did you two want to say?{/cps}"
 
 both "{cps=24}The Food tastes Great!{/cps}" 
 
-centered "DEMO END"
+Ash "{cps=24}Glad to know you guys liked it.{/cps}"
 
+#Eventually Add both of their pictures to Both'
+#Add borders to the profile picture box, and clean it up
+#Add new Bg Music
+
+M1 "{cps=24}YHou were really out of it y'know.{/cps}"
+
+M1 "{cps=24}I guess everyone gets sleepy once in a while, just some more than others.{/cps}"
+
+G1 "{cps=24}Isn't that obvious? sleep is a necessity.{/cps}"
+
+G1 "{cps=24}Of course he's going to fall asleep after sleeping so late, if he even slept at all.{/cps}"
+
+M1 "{cps=24}Just fall asleep after you finish eating, okay?{/cps}"
+
+Ash "{cps=24}Got it.{/cps}"
+
+G1 "{cps=24}The food is good, but you've made too much of it.{/cps}"
+
+G1 "{cps=24}We're gonna have to refrigerate most of it.{/cps}"
+
+Ash "{cps=24}Most of them are things that are meant to be frozen or cooled fortunately.{/cps}"
+
+Ash "{cps=24}So let's focus on the things that aren't. Like the Pasta Alla Putanesca.{/cps}"
+
+M1 "{cps=24}My first having it but it tastes delicious.{/cps}"
+
+G1 "{cps=24}It's good, missing a bit of garnish on top, but otherwise it's spot on.{/cps}"
+
+G1 "{cps=24}Do you make it regularly?{/cps}"
+
+Ash "{cps=24}Actually, It's my first time.{/cps}"
+
+G1 "{cps=24}...It's quite good for a first timer.g{/cps}"
+
+G1 "{cps=24}I'm a big fan of the sauce personally, so it makes happy that you didn't ruin the best part.{/cps}"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+centered "DEMO END"
 
 
 "Temporary Credits: https://mochikuro.itch.io/visual-novel-character-sprite-p01 For Mio"
