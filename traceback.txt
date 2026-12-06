@@ -1,15 +1,15 @@
 ﻿I'm sorry, but an uncaught exception occurred.
 
 While running game code:
-  File "game/script.rpy", line 2919, in script
-    centered "{cps=24}He moves towards the oven and opens it up,[{/cps}"
-Exception: String '{cps=24}He moves towards the oven and opens it up,[{/cps}' ends with an open format operation.
+  File "game/script.rpy", line 3731, in script
+    Ash "{cps=55}Who's there?!{/cps}" with sshake
+TypeError: Shaker.__call__() got an unexpected keyword argument 'old_widget'
 
 -- Full Traceback ------------------------------------------------------------
 
 Traceback (most recent call last):
-  File "game/script.rpy", line 2919, in script
-    centered "{cps=24}He moves towards the oven and opens it up,[{/cps}"
+  File "game/script.rpy", line 3731, in script
+    Ash "{cps=55}Who's there?!{/cps}" with sshake
   File "renpy/ast.py", line 2996, in execute
     Say.execute(self)
     ~~~~~~~~~~~^^^^^^
@@ -19,32 +19,37 @@ Traceback (most recent call last):
   File "renpy/exports/sayexports.py", line 138, in say
     who(what, *args, **kwargs)
     ~~~^^^^^^^^^^^^^^^^^^^^^^^
-  File "renpy/character.py", line 1579, in __call__
-    what = self.prefix_suffix("what", self.what_prefix, what, self.what_suffix)
-           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "renpy/character.py", line 1490, in prefix_suffix
-    return sub(prefix) + sub(body, translate=not renpy.game.context().translated) + sub(suffix)
-                         ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^              
-  File "renpy/character.py", line 1469, in sub
-    return renpy.substitutions.substitute(s, scope=scope, force=force, translate=translate)[0]
-           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^   
-  File "renpy/substitutions.py", line 388, in substitute
-    s = interpolate(s, variables)
-        ~~~~~~~~~~~^^^^^^^^^^^^^^
-  File "renpy/substitutions.py", line 56, in interpolate
-    for lit, expr, conv, fmt in _cached_parse(s):
-                                ~~~~~~~~~~~~~^^^ 
-  File "renpy/substitutions.py", line 128, in _cached_parse
-    return _parse_cached(s)
-           ~~~~~~~~~~~~~^^^
-  File "renpy/substitutions.py", line 120, in _parse_cached
-    return tuple(parse(s))
-           ~~~~~^^^^^^^^^^
-  File "renpy/substitutions.py", line 281, in parse
-    raise Exception(f"String {s!r} ends with an open format operation.")
-Exception: String '{cps=24}He moves towards the oven and opens it up,[{/cps}' ends with an open format operation.
+  File "renpy/character.py", line 1594, in __call__
+    self.do_display(who, what, cb_args=self.cb_args, dtt=dtt, **display_args)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "renpy/character.py", line 1241, in do_display
+    display_say(who, what, self.do_show, **display_args)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "renpy/character.py", line 914, in display_say
+    rv = renpy.ui.interact(mouse="say", type=type, roll_forward=roll_forward)
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "renpy/ui.py", line 312, in interact
+    rv = renpy.game.interface.interact(roll_forward=roll_forward, **kwargs)
+         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "renpy/display/core.py", line 2389, in interact
+    repeat, rv = self.interact_core(
+                 ~~~~~~~~~~~~~~~~~~^
+        preloads=preloads,
+        ^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "renpy/display/core.py", line 2858, in interact_core
+    trans = instantiate_transition(None, old_root, layers_root)
+            ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "renpy/display/core.py", line 2774, in instantiate_transition
+    trans = self.ongoing_transition[layer](old_widget=old_d, new_widget=new_d)
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: Shaker.__call__() got an unexpected keyword argument 'old_widget'
 
-Windows-11-10.0.22622-SP0 AMD64
+Windows-11-10.0.26300-SP0 AMD64
 Ren'Py 8.6.2.26112614
 Inverted skies 1.0
-Sun Nov 29 21:54:08 2026
+Sun Dec  6 21:56:03 2026
