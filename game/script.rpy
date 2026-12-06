@@ -3215,7 +3215,357 @@ G1 "{cps=24}I'm a big fan of the sauce personally, so it makes happy that you di
 
 Ash "{cps=24}Then it's good that I want all in on the sauce.{/cps}"
 
-#Endfilesystem
+default catname = "the cat"
+default walkplan = "none"
+
+label breakfast_afterMath:
+
+centered "{cps=24}Several plates, and conversations later...{/cps}"
+
+show ash normal at left with dissolve
+show miho openblush at center with dissolve
+show jess smile2:
+    xpos 1.0 xanchor 1.0
+    yalign 1.0
+with dissolve
+
+M1 "{cps=24}I think I've ascended.{/cps}{w=0.75}{nw}"
+extend "\n{cps=24}Tell my family I died doing what I loved: eating pancakes.{/cps}"
+
+G1 "{cps=24}You're exaggerating. Don't dramatize things.{/cps}"
+
+M1 "{cps=24}Says the girl who had {b}four{/b}creme brulees.{/cps}"
+
+show jess pout:
+    xpos 1.0 xanchor 1.0
+    yalign 1.0
+
+G1 "{cps=24}Three. And a half.{/cps}{w=0.75}{nw}"
+extend "\n{cps=24}The half does not count. I was testing the structure of it.{/cps}"
+
+show ash weirded at left with dissolve
+
+Ash "{cps=24}Testing the structure huh?{/cps}"
+
+G1 "{cps=24}Quality assurance. Someone had to make sure your work was safe for consumption.{/cps}"
+
+Ash "{cps=24}I'm going to pretend that was a compliment and carry it with me forever.{/cps}"
+
+G1 "{cps=24}Pretend whatever you like. It will not make it one.{/cps}"
+
+centered "{cps=24}Ash starts stacking plates. Jess, to everyone's surprise, picks up a dish towel.{/cps}"
+
+show ash confused at left with dissolve
+
+Ash "{cps=24}You're...helping?{/cps}"
+
+G1 "{cps=24}Do not misunderstand. Leaving a commoner alone with fine porcelain is how plates become evidence.{/cps}"
+
+Ash "{cps=24}Evidence of what?{/cps}"
+
+G1 "{cps=24}Crimes against tableware.{/cps}"
+
+M1 "{cps=24}Real.{/cps}"
+
+Ash "{cps=24}Don't encourage her.{/cps}"
+
+play audio "audio/Meow.mp3" volume 1
+
+centered "{cps=24}A little orange ball of trouble trots out of the hallway.{/cps}"
+
+if catfed:
+    centered "{cps=24}It ignores Jess completely, climbs up Ash's sleeve, and settles on his shoulder like it pays rent there.{/cps}"
+
+show jess angry:
+    xpos 1.0 xanchor 1.0
+    yalign 1.0
+
+G1 "{cps=24}...Traitor.{/cps}"  
+
+show ash smirk at left with dissolve
+
+Ash "{cps=24}It remembers who opened the tuna.{/cps}"
+
+M1 "{cps=24}So bribery works on cats {i}and{/i} on Jess. Noted.{/cps}"
+
+G1 "{cps=24}I {b}beg{/b} your pardon?{/cps}"
+else:
+    centered "{cps=24}It flops directly onto Jess's foot and refuses to move.{/cps}"
+
+show jess sleepy:
+    xpos 1.0 xanchor 1.0
+    yalign 1.0
+
+G1 "{cps=24}...{/cps}{w=1}{nw}"
+extend "\n{cps=24}I cannot walk. I have been taken hostage.{/cps}"
+
+M1 "{cps=24}You could just move your foot.{/cps}"
+
+G1 "{cps=24}That would be cruel.{/cps}"
+
+M1 "{cps=24}She's keeping it.{/cps}"
+
+show ash normal at left with dissolve
+
+Ash "{cps=24}Before anyone gets attached, we need permission. The academy, landlord, or whoever signs these things.{/cps}"
+
+show jess pout:
+    xpos 1.0 xanchor 1.0
+    yalign 1.0
+
+G1 "{cps=24}I will handle it.{/cps}"
+
+M1 "{cps=24}...Handle it how?{/cps}"
+
+G1 "{cps=24}Do not ask questions you do not wish to know the answers to.{/cps}"
+
+M1 "{cps=24}She's going to buy the building, isn't she.{/cps}"
+
+G1 "{cps=24}Don't be absurd. I would only buy the floor.{/cps}{w=0.75}{nw}"
+extend "\n{cps=24}...Possibly the east wing.{/cps}"
+
+Ash "{cps=24}And just like that, my rent is her pocket change.{/cps}"
+
+M1 "{cps=24}We can't keep calling it 'the cat'! It needs a name!{/cps}"
+
+G1 "{cps=24}It is not ours to name.{/cps}"
+
+M1 "{cps=24}She's keeping it.{/cps}"
+
+G1 "{cps=44}{b}I AM NOT-{/b}{/cps}"
+
+menu:
+    "Mochi.":
+        jump choice10mochi
+    "Tuna.":
+        jump choice10tuna
+    "Sir Whiskers the Third":
+        jump choice10sir
+    "Let Jess decide.":
+        jump choice10jess
+
+label choice10mochi:
+
+    $ catname = "Mochi"
+    $ M1Affection += 1
+
+show miho smileblush at center with dissolve
+
+M1 "{cps=44}MOCHI! It's round, it's orange, it's soft! It's perfect!{/cps}"
+
+Ash "{cps=24}It's also the one thing in this apartment I'd consider eating, so I'm already invested.{/cps}"
+
+G1 "{cps=24}...Acceptable.{/cps}"
+
+jump choice10common
+
+label choice10tuna:
+
+    $ catname = "Tuna"
+    $ G1Interest += 1
+
+    G1 "{cps=24}You named it after its bribe.{/cps}"
+
+    Ash "{cps=24}It's honest branding.{/cps}"
+
+    show jess smug:
+        xpos 1.0 xanchor 1.0
+        yalign 1.0
+
+    G1 "{cps=24}Unrefined. But accurate. I'll allow it.{/cps}"
+
+jump choice10common
+
+label choice10sir:
+ 
+    $ catname = "Sir Whsikers III"
+    $ G1Respect += 1
+
+    show jess shocked:
+        xpos 1.0 xanchor 1.0
+        yalign 1.0
+
+    G1 "{cps=24}...Third?{/cps}"
+
+    Ash "{cps=24}The first two didn't make it.{/cps}"
+
+    M1 "{cps=24}That's not dark, it's lore.{/cps}"
+
+    show jess smile2:
+        xpos 1.0 xanchor 1.0
+        yalign 1.0
+  
+    G1 "{cps=24}A title. Finally, someone in this household understands decorum.{/cps}"
+
+    jump choice10common
+
+    label choice10common
+
+label choice10jess:
+
+    $ catname = "Pudding"
+    $ G1Trust += 1
+    $ G1Affection += 1
+
+    show jess sleepy:
+        xpos 1.0 xanchor 1.0
+        yalign 1.0
+    
+    G1 "{cps=24}...{/cps}{w=1}{nw}"
+    extend "\n{cps=24}Pudding.{/cps}"
+
+    M1 "{cps=24}She had it ready. She had the name {b}READY{/b}.{/cps}"
+
+    show jess angry:
+        xpos 1.0 xanchor 1.0
+        yalign 1.0
+
+    G1 "{cps=24}I DID NOT!{/cps}"
+
+    jump choice10common
+
+label choice10common:
+
+    centered "{cps=24}Narrator: Before you ask, no, the cat is not a love interest. Yet{/cps}"
+    extend "\n{cps=24}I just wanted to clear that up before the comment section catches fire.{/cps}"
+
+show ash confused at left with dissolve
+
+Ash "{cps=24}Okay, one more thing. where's our fourth roommate?{/cps}"
+
+M1 "{cps=24}You're 'late-night girl'? You still insist she's real?{/cps}"
+
+Ash "{cps=24}She's real! Short, dark hair, kicked me out my own bed!{/cps}"
+
+show jess normal:
+    xpos 1.0 xanchor 1.0
+    yalign 1.0
+
+G1 "{cps=24}I passed your room on my way out this morning.{/cps}{w=0.75}{nw}"
+extend "\n{cps=24}Door wide open. Bed empty. Nobody in it.{/cps}"
+
+Ash "{cps=24}...Then where did she go?{/cps}"
+
+G1 "{cps=24}That is a question for you, not for me.{/cps}"
+
+hide miho openblush with dissolve
+hide jess normal with dissolve
+
+scene bg mcr with fade
+
+show ash weirded at left with dissolve
+
+centered "{cps=24}Ash opens the door to his room.{/cps}"
+
+centered "{cps=24}The blanket is folded in a perfect square. Hospital-corner perfect.{/cps}"
+extend "\n{cps=24}Nothing like the girl who divided onto it headfirst.{/cps}"
+
+Ash "{cps=24}That's...weird.{/cps}"
+
+centered "{cps=24}The pillow is still faintly warm.{/cps}"
+
+#add soft glass-tap sfx here
+play audio "audio/CatSniff.mp3" volume 1
+
+centered "{cps=24}Something glints on the terrace, right where it did that night.{/cps}"
+
+show ash normal at left with dissolve
+
+Ash "{cps=24}I completely forgot about that thing.{/cps}"
+
+centered "{cps=24}Ash slides the glass door open and crouches down.{/cps}"
+
+centered "{cps=24}It's a small silver tag, tarnished and cracked down one side.{/cps}"
+extend "\n{cps=24}Something is engraved across it in tiny, careful letters.{/cps}"
+
+centered "{cps=24}{b}0_Null-z-003{/b}{/cps}"
+
+show ash confused at left with dissolve
+
+Ash "{cps=24}...Where have I seen that?{/cps}"
+
+Ash "{cps=24}No. I haven't. I'm just tired.{/cps}"
+
+centered "{cps=24}He pockets it anyway.{/cps}"
+
+play audio "audio/JPdoorbell.mp3" volume 1
+
+centered "{cps=30}{b}Ding-Dong.{/b}{/cps}"
+
+scene bg lrm with fade
+
+show ash surprised at left with dissolve
+show miho frown at center with dissolve
+show jess normal:
+    xpos 1.0 xanchor 1.0
+    yalign 1.0
+with dissolve
+
+M1 "{cps=24}Nobody's there.{/cps}{w=0.75}{nw}"
+extend "\n{cps=24}There's just an envelope on the floor.{/cps}"
+
+centered "{cps=24}{b}NOTICE TO RESIDENTS: HARUNO ALLOTMENT, DORMITORY F&M, APARTMENT-4{/b}{/cps}"
+extend "\n{cps=24}Orientation at XY Academy of N-Learning, on Tuesday, 08:00.{/cps}"
+extend "\n{cps=24}Attendance is mandatory. Residents are encouraged to arrive together.{/cps}"
+
+show jess angry:
+    xpos 1.0 xanchor 1.0
+    yalign 1.0
+    
+G1 "{cps=24}Haruno Allotment.{/cps}{W=0.75}{nw}"
+extend "\n{cps=24}Why is always referenced under your name?{/cps}"
+
+show miho openblush at center with dissolve
+
+M1 "{cps=44}IT'S A VERY COMMON NAME! LIKE SMITH! OR TANAKA!{/cps}"
+
+G1 "{cps=24}It is not.{/cps}"
+
+M1 "{cps=24}MOVING ON!{/cps}"
+
+Ash "{cps=24}...{/cps}{w=0.75}{nw}"
+extend "\n{cps=24}Okay, I'm choosing not to touch that one today.{/cps}"
+
+G1 "{cps=24}Wise.{/cps}"
+
+Ash "{cps=24}So. Tomorrow. How do we go?{/cps}"
+
+menu:
+    "Walk together. All three of us.":
+        jump choice11together
+    "Walk a few steps behind Jess, so she doesn't feel crowded.":
+        jump choice11space
+    "Go early with Miho and let Jess catch up.":
+        jump choice11early
+
+label choice11together:
+
+    $ walkplan = "together"
+    $ G1Respect += 1
+    $ M1Trust += 1
+
+    G1 "{cps=24}Together. In public. Where people can see me with...{/cps}{w=0.5}{nw}"
+    extend "\n{cps=24}{i}you{/i}.{/cps}"
+
+    M1 "{cps=24}It's a short walk!{/cps}"
+
+    G1 "{cps=24}...Fine. But three meters apart.{/cps}"
+
+    Ash "{cps=24}Three meters?{/cps}"
+
+    G1 "{cps=24}Two and a half. Final offer.{/cps}"
+
+    jump choice11common
+
+label choice11space:
+ 
+    $ walkplan = "behind"
+    $ G1Trust += 1
+    $ G1Affection += 1
+    $ G1Suspicion -= 1
+
+    
+
 
 
 
