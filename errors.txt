@@ -2,9 +2,9 @@
 errors listed below, and try again.
 
 
-File "game/script.rpy", line 3907: unindent does not match any outer indentation level
-    G1  "{cps=24}...Do not look at them. keep walking.{/cps}"
-          ^
+File "game/script.rpy", line 3917: expected statement.
+    xsasasasas
+              ^
 
 Ren'Py Version: Ren'Py 8.6.2.26112614
-Sun Dec  6 23:43:01 2026
+Mon Dec  7 01:55:24 2026

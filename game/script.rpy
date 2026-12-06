@@ -2932,7 +2932,7 @@ Ash "{cps=24}I've heard women like sweet things, I don't mean to generalize but 
 
 Ash "{cps=24}I've tried whipping up some fancy things you'd like too, lemon poset, crembrule, cheese cream chocolate pancakes, pasta alla putanesca, carrot cake... and a few more.{/cps}"
 
-show jess surprised
+show jess shocked
 
 G1 "{cps=24}That's unexpected, but...why cook of all things?{/cps}"
 
@@ -2957,7 +2957,7 @@ G1 "{cps=24}I was asking why you felt the need to do something for me in the fir
 
 Ash "{cps=24}To ensure our roommate relationship sails smoothly from now on?{/cps}"
 
-show jess surprised
+show jess shocked
 
 G1 "{cps=2}...{/cps}"
 
@@ -3913,17 +3913,8 @@ label tuesday_morning:
        centered "{cps=24}Two men in dark suits stand at the gate. They bow. Not to Jess.{/cps}"
 
        show miho frown at miho_pos with dissolve
- 
-
-
-
-
-
-
-
 
 centered "DEMO END"
-
 
 "Temporary Credits: https://mochikuro.itch.io/visual-novel-character-sprite-p01 For Mio"
 "https://sutemo.itch.io/ for Both Ash and jess"
