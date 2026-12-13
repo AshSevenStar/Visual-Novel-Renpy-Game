@@ -3913,9 +3913,186 @@ label tuesday_morning:
        centered "{cps=24}Two men in dark suits stand at the gate. They bow. Not to Jess.{/cps}"
 
        show miho frown at miho_pos with dissolve
+ 
+       Ash  "{cps=30}  Agreed. let's  figure  out  who  gets  which  rom  before  anyone  passes  out  on  the  floor.{/cps}"
+
+       show  miho  open  at  center  with  dissolve
+
+       M1  "{cps=30}  there  are  a  few  rooms  available  in  the  apartment ,  so  we  can  split  them  up  pretty  fairly. {/cps}" 
+
+      extend  "\n{cps=30}  though  since  there 's  only  three  of  us  here  right now,  we  have  plenty  of  options. {/cps}"
+
+      show  jess  pout :
+
+      xpos  1.0   xanchor  1.0
+
+      yalign 1.0
+
+      with  dissolve 
+
+      G1  "{cps=30}   obviously  ,  the  largest  and  quietest  room  belong  to  me.  {/cps}"
+
+      extend  "n{cps=30}  A  daughter  of  the  haruno  allotment  does  not  bunk  in  a  cramped  closet.  {/cps}"
+
+      show  ash  smirk  at  left  with  disslove 
+
+      Ash  "{cps=30}  funny ,  because  Miho 's   the  one  whose name 's  on  the  allotment. {/cps}"
+
+      show jess  angry : 
+
+      xpos 1.0  xanchor  1.0
+
+      yalign  1.0
+
+      with disslove 
+
+      G1  "{cps=30}  details ,  peasant !  details !  {/cps}"
+
+      show  miho  smileblush  at  center  with  dissolve  
+
+      M1  "{cps=30}  Ehehe . . .  how  about  we  actually  pick  how  we  want  to  divide  things  up ?  {/cps}"
+
+      label  choices4 :
+
+      menu :
+
+      "let  jess  take  the  quiet   corner  room  so  she  stops  complaining "  :
+
+      jump  choice4jess  
+
+      "suggest  Miho   pick  first  since  she  got  here  and  settled  in first"  :
+
+      jump  choice4miho
+
+      "propose  drawing  lots  or  taking  a quick  look  at  the  rooms  together" :
+
+      jump  choice4fair
+
+      label  choice4jess :
+
+      $G1Respect +  =  1
+
+      $G1trust  +  =  1
+
+      $M1Affection  -  =  1
+
+      show ash normal  at  left  with  dissolve
+
+      ash  "{cps=30}  honestly  ,  if  giving   her  the  quiet  room  buys  us  some  peace  and  quiet ,  i'm  fine  with  it.  {/cps}"
+
+      show  jess  smug :
+
+      xpos 1.0  xanchor  1.0
+
+      yalign  1.0 
+
+      with dissolve 
+
+      G1  "{CPS=30}  Hmph .  At least one of you  possesses  basic  survival  instinct .  {/cps}"
+
+      show  miho  frown  at  center  with  dissolve
+
+      M1  "{cps=30}  hey ,  don't  just  give  in  that  easily  ,  Ash . . . {/cps}"
+
+      jump  choice4commom  
+
+      label  choice4miho :
+
+      $M1Affection  +  =  1
+
+      $M1Trust + = 1
+
+      $G1Respect - =  1
+
+      show  ash  smile  at  left  with  dissolve
+
+      Ash  "{cps=30}  Miho  was  already  here unpacking  when  i  showed  up.
+
+      you should  get  first  pick  .  {/cps}"
+
+      show miho  smileblush  at  center  with   dissolve
+
+      M1 "{cps=30}  really  thank you  ,  Ash !  that's  super  nice  of  you.  {/cps}"
+
+      show  jess  angry  :
+
+      xpos  1.0  xanchor  1.0  
+
+      yalign  1.0 
+
+      with dissolve 
+
+      G1 "{cps=30}  favourtisim  already  ?!  this establishment  's  standards  are abyssal !  {/cps}"
+
+      jump  choice4common 
+
+      label  choice4fair
+
+      $ G1Trust  + = 1
+
+      $ M1Trust  + = 1
+
+      show ash normal  at  left  with  dissolve  
+
+      Ash  "{cps=30}  how  about  we  actually  check  the  rooms  first ,  or  draw  lots  so  nobody  feels  cheated ?  {/cps}"
+
+      show  miho   open   at  center  with  dissolve 
+
+      M1  "{cps=30}  that  sounds  super  fair !  let's  go  look  around .  {/cps}"
+
+      show jess pout : 
+
+      xpos  1.0  xanchor 1.0
+
+      yalign  1.0 
+
+      with dissolve 
+
+      G1 "{cps=30}  very  well .  lead  the  way - and  make  it  quick . {/cps}"
+
+      jump  choice4commom
+
+      lable  choice4common :
+
+      play  audio "audio/door .  mp3"  volume  1
+
+      scene  bg  lrm  with  fade 
+
+      show  ash  normal at  left  with  moveinleft
+
+      show  miho  smile  at  center  with  moveinright 
+
+      M1  "{cps=30}  and  over  here  is  the  main  living  space . . .  plus  the  other  three  rooms are  still  waiting  for  us  other  roomates.  {/cps}"
+
+      Ash  "{cps=30}  four  roomates  total  .  right  ?  sp  we've  still  got  plenty  of  new  faces  comimg .{/cps}"
+
+      play  audio  "audio/meow.mp3"  volume  1
+
+      show ash suprised  at  left  with dissolve  
+
+      show miho  smileblush  at  center  with  dissolve 
+
+      M1  "{cps=30}  Aww ,  look- the little guy  is still hanging out near the boxes, 
+      {/cps}"
+
+      Ash :"{cps=30}  guess  we ' ve got  our  unofficial  mascot  for  day  one .{/cps}"
+
+      jump to be continued
 
 
+    
 
+      
+    
+
+
+      
+
+      
+    
+    
+
+ 
 
 centered "DEMO END"
 
