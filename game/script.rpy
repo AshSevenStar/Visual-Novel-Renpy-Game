@@ -4353,7 +4353,215 @@ label tuesday_morning:
 
      centered "{cps=24} end of chapter 1 - \"Apartment 4\"{/cps}"
 
-     
+      label chapter2_start:
+
+      centered  "{cps=24}-{b}Chapter 2 - \"Compatibility Error\"{/b}{/c
+      
+      scene bg acad with fade
+
+      show ash normal at left with dissolve
+
+      show jess angry at jess pos with dissolve 
+
+      show miho frown at miho pos with dissolve
+
+      centered "{cps=24} the moment orientation ends, the four hundered freshmen spill out onto the courtyard steps.{/cps}"
+
+      G1 "{cps=24} now. {/cps}{w=0.75}{nw}"
+
+      extend "\n{cps=24} care to explain why men in suits address {i}you{/i} as'Young Mistress' and hand over East Wing leases?{/cps}"
+
+      M1 "{cps=24}I-I told you! My family'foundatiom co-sponsors the academy's housing program!{/cps}"
+
+      extend "\n{cps=24} i didn't know it meant getting bowed to like a mob boss!{/cps}"
+
+      show ash smirk at left with dissolve
+
+      Ash "{cps=24} So while  i was worrying about affording instant ramen , Miho was casually holding the keys to the hallway,{/cps}"
+
+      M1"{cps=24} hey , i still have to pay my own tuition and pass exams!{/cps}"
+
+      extend "\n{cps=24} don't act like i'm swimmimg in vaults of gold!{/cps}"
+
+      G1 "{cps=24} you literally said you might buy the east wing ten minutes ago.{/cps}"
+
+      M1 "{CPS=24} That was a joke! Mostly {/cps}"
+
+      play audio "audio/fastwhoosh.mp3 volume 0.5
+
+      show k grin :
+
+      xpos 0.72 xanchor 1.0
+
+      yalign 1
+
+      yoffset 700
+
+      with dissolve 
+
+      k"{cps=24} actuallyu , the East Wing lease transfer has a neat little footnote.{/cps}"
+
+      show ash suprised at left with dissolve 
+
+      show jess shocked at jess pos with dissolve
+
+      ash  "{cps=24} where did you even come from?! you were sitting two seats over !{/cps}"
+
+      k "{cps=24} footsteps are loud when people look at their phones. {/cps}"
+
+      extend "\n{cps=24}anyway... apartment 4 isn't listed on the official campus directory.{/cps}"
+
+      M1 "{cps=24} what? yes it is! it's on my packet! {/cps}"
+
+      k "{cps=24} your packet says dormitory F&M , Apartment 4 . look at the watermark under the seal when you hold it to the light.{/cps}"
+
+      extend "\n{cps=24} it says {i} Annex-04{/i}.{/cps}"
+
+      G1 "{cps=24} Preposterous. XY Academy does not hide facilities behind-{/cps}"
+
+      centered "{cps=24} A sharp whistle cuts through the chatter near the courtyard fountain.{/cps}"
+
+      SM "{cps=24}\"Attention , incomimg students! club and activity registration is open along the west colonnade until noon!\{/cps}"
+
+      show ash normal at left with dissolve 
+
+      Ash "{cps=24} Well, unless we want to stand out here debating real estate law all afternoon, we should probaly check out the campus.{/cps}"
+
+      M1 "{cps=24} ooh! club booths! Maybe there's a light novel , or a cooking club!{/cps}"
+
+      G1 "{CPS=24} I have no interest in frivolous clubs. i have letters to answer and -{/cps}"
+
+      extend "\n{cps=24}... and i need to make sure[catname] isn't causing a disturbance.{/cps}"
+
+      show k veye:
+      xpose 0.72 xanchor 1.0
+      yalign 1
+      yoffset 700
+
+      k "{cps=24} what about you , ash? the'compatibility algorithm' picked you for a reason.{/cps}"
+
+      extend "\n{cps=24} where are you heading? {/cps}"
+
+      menu :
+
+      "follow Miho to the club booths and sees what's open":
+
+      jump choice13clubs
+
+      "Walk with jess toward the quieter garden path to talk privately":
+
+      jump choice13clubs
+
+      "stick close to mio and ask about 'annex-04' and the silver tag":
+
+      jump choice13mio
+
+      label choice13mio:
+
+      $M1Affection  +=1
+
+      $M1Trust +=1
+
+      show ash smile at left with dissolve
+
+      Ash "{cps=24} honestly? checking out a club or two sounds way better than overthinking algorithms.{/cps}"
+
+      show miho openblush at miho pos  with dissolve
+
+      M1"{cps=44} yay! partner in crime !{/cps}"
+
+      show jess pout at jess pos with dissolves
+
+      G1 "{CPS=24} Do not embarrass yourself-or us in front of the upperclassmen,commoner.{/cps}"
+
+      show k smile: 
+
+      xpos 0.72 xanchor 1.0
+
+      yoffset 700
+
+      k "{cps=24} have fun while the hallways are still bright.{/cps}"
+
+      jump choice13common 
+
+      label choice13garden :
+
+      $G1Trust +=1
+
+      $G1Interest +=1
+
+      show ash normal at left with dissolve 
+
+      Ash "{cps=24} if you're heading toward the quieter side of campus,i'll tag along . keep you from getting mobbed by suit guys.{/cps}"
+
+      show jess shocked at jess pos with dissolve
+
+      G1 "{cps=24} i do not need a bodygaurd. Especially not a -{/cps}"
+
+      show jess pout at jess pos
+
+      G1 "{cps=24}... actually. keep pace. people stare less when someone walks beside you with purpose. {/cp}"
+
+      show miho frown at miho pos with dissolve
+
+      M1 "{cps=24} hey! don't leave mde behind with the paperwork!{/cps}"
+
+      jump choice13common
+
+      label choice13common:
+
+      $G1Suspicion +=1
+
+      $pillsecret= true
+
+      show ash weirded at left with disssolve
+
+      Ash "{cps=24} annex-04, And that tag. you're going to tell me what that actually means.{/cps}"
+
+      show k grin:
+
+      xpos 0.72 xanchor 1.0
+
+      yalign 1
+
+      yoffset 700
+
+      k "{cps=24} patient boy. i like that. {/cps}"
+
+      extend "\n{cps=24} meet me by the old stairwell after lunch.Nobody goes up to the fourth landing.{/cps}"
+
+      show jess angry at jess pos with dissolve 
+
+      G1 "{cps=24} and just what are you schemimg with that mysterious girl , Ash?!{/cps}"
+
+      Ash "{cps=24} nothing sinister! probably! {/cps}"
+
+      jump choice13common
+
+      label choice13common :
+
+      scene bg  acadhall with fade
+
+      centered "{cps=24} by  midday , the bustling nmorning crowd thins out into scattered study groups and quiet corridors.{/cps}"
+
+      show ash normal at left with dissolve 
+
+      show miho smile at miho pos with dissolves 
+
+      show jess noraml at jess pos with dissolves 
+
+      M1 "{}"
+
+
+
+
+
+
+
+
+
+
+
      
 
 
@@ -4385,7 +4593,7 @@ centered "DEMO END"
 "https://noranekogames.itch.io/ for Miho"
 "So a big thanks to Mochikuro, Sutemo, and Noranekogames for making this possible."
 "Mia rosaldo(BlueRoseSonata) https://bluerosesonata.itch.io/free-blood-splatter-cgsfx for blood effects"
-"For BG assets https://min-chi.material.jp/category/fm/bg_c/ was my bestfriend, for sounds https://soundeffect-lab.info/sound/machine/machine2.html, andlast but not least for music https://ontama-m.com/ongaku_soudai.html"
+"For BG assets https://min-chi.mateal.jp/category/fm/bg_c/ was my bestfriend, for sounds https://soundeffect-lab.info/sound/machine/machine2.html, andlast but not least for music https://ontama-m.com/ongaku_soudai.html"
 "All assets used are either copyright free, have a lenient creativecommons license that allows for commercial use, or a fairuse policy"
 
 
