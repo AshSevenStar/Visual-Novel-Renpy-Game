@@ -4539,7 +4539,7 @@ label choice14common:
 
       
     
-    .
+
  
 
 centered "DEMO END"

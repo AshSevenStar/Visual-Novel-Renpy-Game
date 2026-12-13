@@ -1,0 +1,5 @@
+2026-12-13 20:52:52 UTC
+Windows-11-10.0.26300-SP0
+Ren'Py 8.6.2.26112614
+
+Early init took 75 ms
