@@ -3914,732 +3914,607 @@ label tuesday_morning:
 
        show miho frown at miho_pos with dissolve
  
-       Ash  "{cps=30}  Agreed. let's  figure  out  who  gets  which  rom  before  anyone  passes  out  on  the  floor.{/cps}"
+       Ash "{cps=30}Agreed. Let's figure out who gets which room before anyone passes out on the floor.{/cps}"
 
-       show  miho  open  at  center  with  dissolve
+    show miho open at center with dissolve
 
-       M1  "{cps=30}  there  are  a  few  rooms  available  in  the  apartment ,  so  we  can  split  them  up  pretty  fairly. {/cps}" 
+    M1 "{cps=30}There are a few rooms available in the apartment, so we can split them up pretty fairly.{/cps}"
+    extend "\n{cps=30}Though since there's only three of us here right now, we have plenty of options.{/cps}"
 
-      extend  "\n{cps=30}  though  since  there 's  only  three  of  us  here  right now,  we  have  plenty  of  options. {/cps}"
+    show jess pout:
+        xpos 1.0 xanchor 1.0
+        yalign 1.0
+    with dissolve
 
-      show  jess  pout :
+    G1 "{cps=30}Obviously, the largest and quietest room belongs to me.{/cps}"
+    extend "\n{cps=30}A daughter of the Haruno allotment does not bunk in a cramped closet.{/cps}"
 
-      xpos  1.0   xanchor  1.0
+    show ash smirk at left with dissolve
 
-      yalign 1.0
+    Ash "{cps=30}Funny, because Miho's the one whose name's on the allotment.{/cps}"
 
-      with  dissolve 
+    show jess angry:
+        xpos 1.0 xanchor 1.0
+        yalign 1.0
+    with dissolve
 
-      G1  "{cps=30}   obviously  ,  the  largest  and  quietest  room  belong  to  me.  {/cps}"
+    G1 "{cps=30}Details, peasant! Details!{/cps}"
 
-      extend  "n{cps=30}  A  daughter  of  the  haruno  allotment  does  not  bunk  in  a  cramped  closet.  {/cps}"
+    show miho smileblush at center with dissolve
 
-      show  ash  smirk  at  left  with  disslove 
+    M1 "{cps=30}Ehehe... how about we actually pick how we want to divide things up?{/cps}"
 
-      Ash  "{cps=30}  funny ,  because  Miho 's   the  one  whose name 's  on  the  allotment. {/cps}"
+label choices12:
+    menu:
+        "Let Jess take the quiet corner room so she stops complaining":
+            jump choice4jess
+        "Suggest Miho pick first since she got here and settled in first":
+            jump choice4miho
+        "Propose drawing lots or taking a quick look at the rooms together":
+            jump choice4fair
 
-      show jess  angry : 
+label choice12jess:
+    $ G1Respect += 1
+    $ G1Trust += 1
+    $ M1Affection -= 1
 
-      xpos 1.0  xanchor  1.0
+    show ash normal at left with dissolve
 
-      yalign  1.0
+    Ash "{cps=30}Honestly, if giving her the quiet room buys us some peace and quiet, I'm fine with it.{/cps}"
 
-      with disslove 
+    show jess smug:
+        xpos 1.0 xanchor 1.0
+        yalign 1.0
+    with dissolve
 
-      G1  "{cps=30}  details ,  peasant !  details !  {/cps}"
+    G1 "{cps=30}Hmph. At least one of you possesses basic survival instincts.{/cps}"
 
-      show  miho  smileblush  at  center  with  dissolve  
+    show miho frown at center with dissolve
 
-      M1  "{cps=30}  Ehehe . . .  how  about  we  actually  pick  how  we  want  to  divide  things  up ?  {/cps}"
+    M1 "{cps=30}Hey, don't just give in that easily, Ash...{/cps}"
 
-      label  choices4 :
+    jump choice12common
 
-      menu :
+label choice12miho:
+    $ M1Affection += 1
+    $ M1Trust += 1
+    $ G1Respect -= 1
 
-      "let  jess  take  the  quiet   corner  room  so  she  stops  complaining "  :
+    show ash smile at left with dissolve
 
-      jump  choice4jess  
+    Ash "{cps=30}Miho was already here unpacking when I showed up. You should get first pick.{/cps}"
 
-      "suggest  Miho   pick  first  since  she  got  here  and  settled  in first"  :
+    show miho smileblush at center with dissolve
 
-      jump  choice4miho
+    M1 "{cps=30}Really? Thank you, Ash! That's super nice of you.{/cps}"
 
-      "propose  drawing  lots  or  taking  a quick  look  at  the  rooms  together" :
+    show jess angry:
+        xpos 1.0 xanchor 1.0
+        yalign 1.0
+    with dissolve
 
-      jump  choice4fair
+    G1 "{cps=30}Favoritism already?! This establishment's standards are abyssal!{/cps}"
 
-      label  choice4jess :
+    jump choice12common
 
-      $G1Respect +  =  1
+label choice12fair:
+    $ G1Trust += 1
+    $ M1Trust += 1
 
-      $G1trust  +  =  1
+    show ash normal at left with dissolve
 
-      $M1Affection  -  =  1
+    Ash "{cps=30}How about we actually check the rooms first, or draw lots so nobody feels cheated?{/cps}"
 
-      show ash normal  at  left  with  dissolve
+    show miho open at center with dissolve
 
-      ash  "{cps=30}  honestly  ,  if  giving   her  the  quiet  room  buys  us  some  peace  and  quiet ,  i'm  fine  with  it.  {/cps}"
+    M1 "{cps=30}That sounds super fair! Let's go look around.{/cps}"
 
-      show  jess  smug :
+    show jess pout:
+        xpos 1.0 xanchor 1.0
+        yalign 1.0
+    with dissolve
 
-      xpos 1.0  xanchor  1.0
+    G1 "{cps=30}Very well. Lead the way—and make it quick.{/cps}"
 
-      yalign  1.0 
+    jump choice12common
 
-      with dissolve 
+label choice12common:
+    play audio "audio/Door.mp3" volume 1
 
-      G1  "{CPS=30}  Hmph .  At least one of you  possesses  basic  survival  instinct .  {/cps}"
+    scene bg lrm with fade
 
-      show  miho  frown  at  center  with  dissolve
+    show ash normal at left with moveinleft
+    show miho smile at center with moveinright
 
-      M1  "{cps=30}  hey ,  don't  just  give  in  that  easily  ,  Ash . . . {/cps}"
+    M1 "{cps=30}And over here is the main living space... plus the other three rooms are still waiting for our other roommates.{/cps}"
 
-      jump  choice4commom  
+    Ash "{cps=30}Four roommates total, right? So we've still got plenty of new faces coming.{/cps}"
 
-      label  choice4miho :
+    play audio "audio/Meow.mp3" volume 1
 
-      $M1Affection  +  =  1
+    show ash surprised at left with dissolve
+    show miho smileblush at center with dissolve
 
-      $M1Trust + = 1
+    M1 "{cps=30}Aww, look—the little guy is still hanging out near the boxes.{/cps}"
 
-      $G1Respect - =  1
+    Ash "{cps=30}Guess we've got our unofficial mascot for day one.{/cps}"
 
-      show  ash  smile  at  left  with  dissolve
-
-      Ash  "{cps=30}  Miho  was  already  here unpacking  when  i  showed  up.
-
-      you should  get  first  pick  .  {/cps}"
-
-      show miho  smileblush  at  center  with   dissolve
-
-      M1 "{cps=30}  really  thank you  ,  Ash !  that's  super  nice  of  you.  {/cps}"
-
-      show  jess  angry  :
-
-      xpos  1.0  xanchor  1.0  
-
-      yalign  1.0 
-
-      with dissolve 
-
-      G1 "{cps=30}  favourtisim  already  ?!  this establishment  's  standards  are abyssal !  {/cps}"
-
-      jump  choice4common 
-
-      label  choice4fair
-
-      $ G1Trust  + = 1
-
-      $ M1Trust  + = 1
-
-      show ash normal  at  left  with  dissolve  
-
-      Ash  "{cps=30}  how  about  we  actually  check  the  rooms  first ,  or  draw  lots  so  nobody  feels  cheated ?  {/cps}"
-
-      show  miho   open   at  center  with  dissolve 
-
-      M1  "{cps=30}  that  sounds  super  fair !  let's  go  look  around .  {/cps}"
-
-      show jess pout : 
-
-      xpos  1.0  xanchor 1.0
-
-      yalign  1.0 
-
-      with dissolve 
-
-      G1 "{cps=30}  very  well .  lead  the  way - and  make  it  quick . {/cps}"
-
-      jump  choice4commom
-
-      lable  choice4common :
-
-      play  audio "audio/door .  mp3"  volume  1
-
-      scene  bg  lrm  with  fade 
-
-      show  ash  normal at  left  with  moveinleft
-
-      show  miho  smile  at  center  with  moveinright 
-
-      M1  "{cps=30}  and  over  here  is  the  main  living  space . . .  plus  the  other  three  rooms are  still  waiting  for  us  other  roomates.  {/cps}"
-
-      Ash  "{cps=30}  four  roomates  total  .  right  ?  sp  we've  still  got  plenty  of  new  faces  comimg .{/cps}"
-
-      play  audio  "audio/meow.mp3"  volume  1
-
-      show ash suprised  at  left  with dissolve  
-
-      show miho  smileblush  at  center  with  dissolve 
-
-      M1  "{cps=30}  Aww ,  look- the little guy  is still hanging out near the boxes, 
-      {/cps}"
-
-      Ash :"{cps=30}  guess  we ' ve got  our  unofficial  mascot  for  day  one .{/cps}"
-
-      jump to be continued
+    centered "to be continued{w=5}"
 
       # Note : Unindent  this  gate  sequence  so  it  runs  regardlesss of  walkplan!  scene  bg  acad  with  fade  
 
-      show ash suprised at  left  with  dissolve  
+    show ash surprised at left with dissolve
+    show jess normal at jess_pos with dissolve
+    show miho smile at miho_pos with dissolve
 
-      show jess normal at jess pos  with  dissolve  
+    play audio "audio/packstation.mp3" volume 0.3
 
-      show miho  smile  at  miho pos  with dissolve
+    SW "{cps=37}Is that her? The one from the news?{/cps}"
 
-      play audio "audio/packstation.mp3"  volume  0.3
+    SM "{cps=37}Dude, her dad owns half the harbor district.{/cps}"
 
-      SW "{cps=37}  is  that  her ?  the  one  from  the  new ? {/cps}"
+    show jess shocked at jess_pos with dissolve
 
-      SM "{cps=37} dude, her dad owns half the harbor district.{/cps}"
+    G1 "{cps=24}...Do not look at them. Keep walking.{/cps}"
 
-      show jess shocked  at  jess pos  with  dissolve  
+    Ash "{cps=24}Are you okay?{/cps}"
 
-      G1 "{cps=24}...Do not look  at  them. keep walking. {/cps}"
+    G1 "{cps=24}I am {b}fine{/b}.{/cps}"
 
-      Ash  "{cps=24}are you okay?{/cps}"
-      
-      G1  "{cps=24} I am  {b}  fine  {/b} .  {/cps}"
+    centered "{cps=24}Two men in dark suits stand at the gate. They bow. Not to Jess.{/cps}"
 
-      centered "{cps=24}  two  men  in  dark  suits  stand   at  the  gate  .  they  bow.  not  to  jess. {/cps}"
+    show miho frown at miho_pos with dissolve
 
-      show miho frown  at the  miho pos  with  dissolve  
+    centered "{cps=24}They bow toward Miho.{/cps}"
 
-      centered  "{cps=24}  they  bow  toward  Miho  . {/cps}"
+    show ash confused at left with dissolve
 
-      show  ash  confused  at left  with  dissolve  
+    Ash "{cps=24}...Wait a second.{/cps}"
 
-      Ash "{cps=24}... wait a second . {/cps}"
+    show jess angry at jess_pos with dissolve
 
-      show jess angry at jess pos with dissolve
+    G1 "{cps=24}What is the meaning of this? Are those your father's men?{/cps}"
 
-      G1 "{cps=24} what is the meaning of this? Are those your father's men? {/cps}"
+    show miho openblush at miho_pos with dissolve
 
-      show miho openblush at miho pos with dissolve 
+    M1 "{cps=44}I—I have no idea who they are! Maybe they bowed at the wrong person?!{/cps}"
 
-      M1 "{cps=44} I-I have no idea who they are! maybe they bowed at the wrong person?!{/cps}"
+    centered "{cps=24}One of the men steps forward, holding a velvet-lined clipboard, and speaks in a voice too quiet for the crowd to hear.{/cps}"
 
-      centered  "{cps=24} one of the men steps forward , holding a velevt-lined clipboard , and speaks in a voice too quiet for the crowd to hear .{/cps}"
+    SM "{cps=24}Good morning, Young Mistress. The East Wing lease transfer has been finalized per your instructions.{/cps}"
 
-     SM "{cps=24} good morning , young mistress. the east wing lease transfer has been finalized per your instructions. {/cps}"
+    show ash surprised at left with dissolve
+    show jess shocked at jess_pos with dissolve
 
-     show ash suprised at left with dissolve 
+    Ash "{cps=24}\"Young Mistress\"?!{/cps}"
 
-     show jess shocked jess pos with disslove 
+    G1 "{cps=24}EAST WING LEASE TRANSFER?!{/cps}{w=0.75}{nw}"
+    extend "\n{cps=24}That was MY cover story! You actually BOUGHT IT?!{/cps}"
 
-     Ash "{cps=24}\" young mistress\"?! {/cps}"
+    show miho frownblush at miho_pos with dissolve
 
-     G1 "{cps=24} EAST WING LEASE TRANSFER?! {/cps=}-{w=0,75}-{nw}" 
+    M1 "{cps=35}I—I didn't buy it! My family just... manages the endowment! Technically!{/cps}"
+    extend "\n{cps=35}And besides, I couldn't let them kick [catname] out!{/cps}"
 
-     extend "\n{cps=24} that was MY cover story! you actually BOUGHT IT? {/CPS}"
+    Ash "{cps=24}Haruno Allotment. Dormitory F&M. Apartment 4.{/cps}{w=0.75}{nw}"
+    extend "\n{cps=24}You're not just 'like Smith or Tanaka,' are you?{/cps}"
 
-     Show miho frownblush at miho pos with dissolve 
+    M1 "{cps=24}Can we please not do this in front of four hundred freshmen?!{/cps}"
 
-     M1 "{cps=35} I-I didn't buy it! My family jus. . . manages the endownment! Technically! {/cps}"
+    G1 "{cps=24}...{/cps}{w=0.75}{nw}"
+    extend "\n{cps=24}You. And I. Will have a very long conversation after orientation.{/cps}"
 
-     extend "\n{cps=35} And besides, i couldn't let them kick {catname} out! {/cps}"
+    M1 "{cps=24}Yes ma'am...{/cps}"
 
-     Ash "{cps=24} Haruno allotment. Dormitory F&M. Apartment 4. {/cps}-{w=0.75 {nw}"
+    play audio "audio/JPdoorbell.mp3" volume 1
 
-     extend "\n{cps=24} you're not just 'like smith or Tanka , ' are you?{/cps}"
+    centered "{cps=24}A chime echoes across the courtyard—the five-minute warning for the orientation hall.{/cps}"
 
-     M1 "{cps=24} can we please not do this in front of four hundered freshmen?! {/cps}"
+    scene bg acadhall with fade
 
-     G1 "{cps=24} . . . {/cps}-{w=0.75-{nw}"
+    show ash normal at left with dissolve
+    show miho frown at miho_pos with dissolve
+    show jess pout at jess_pos with dissolve
 
-     extend "\n{cps=24} you. And I will have a very long conversation after orientation.{/cps}"
+    Ash "{cps=24}Well, on the bright side, nobody's calling me a creep today.{/cps}{w=0.75}{nw}"
+    extend "\n{cps=24}Mostly because everyone's staring at the two heiresses flanking me.{/cps}"
 
-     M1 "{cps=24} yes ma'am ...{/cps}"
+    G1 "{cps=24}Lower your voice, commoner. You are drawing attention.{/cps}"
 
-     play audio "audio/JPdoorbell.mp3"  volume 1 
+    M1 "{cps=24}Look, there are three seats left in the fourth row!{/cps}"
 
-     centered "{cps=24} A chime echoes across the courtyard- the five-minute warning for the orientation hall.{/cps}"
+    centered "{cps=24}They slide into the row just as the auditorium lights dim.{/cps}"
 
-     scene bg acadhall with fade 
+    centered "{cps=24}Except there isn't just one empty seat next to Ash.{/cps}"
 
-     show ash normal at left with dissolve 
+    play audio "audio/fastwhoosh.mp3" volume 0.5
 
-     show miho frown at miho pos with dissolve 
-
-     show jess pout at jess pos with dissolve 
-
-     Ash "{cps=24} Well, on the bright side , nobody's calling me a creep today. {/cps}-{w=0.75}-{nw}"
-
-     extend "\n{cps=24} Mostly because everyone's staring at the two heiresses flanking me . {/cps}"
-
-     G1 "{cps=24} lower your voice , commoner . you are drawing attention . {/cps}"
-
-     M1 "{cps=24} look , there are three seats left in the fourth row! {/cps}"y
-
-     centered "{cps=24} they slide into the row just as the auditorium lights dim .{/cps}"
-
-     centered "{cps=24} except there isn't just one empty east next to Ash. {/cps}"
-
-     play audio "audio/fastwhoosh.mp3"  volume . 0.5
-
-     how k smile :
-
-     xpos 0.28 xanchor 1.0
-
-     yalign 1
-
-     yoffset 700
-
-     with disslove 
-
-     k "{cps=24} Morning, Ash. {/cps}"
-
-     show ash suprised at left with shake ((0.5 , 1.0 , 0.5,1.0), 0.6 , dist= 12)
-
-     Ash "{cps=55}M-MIO?!{/cps}"
-
-     show jess angry at the jess pos  with dissolve 
-
-     show miho open at miho pos witrh dissolve 
-
-     G1 "{cps=24} who is {i} that {/i}?! and why is she wearing our dorm's crest?! {/cps}"
-
-     M1 "[cps=24] wait... short dark hair ... that's the girl you were talking about?! {/cps}"
-
-     show k talk : 
-
-     xpos 0.28 xanchor 1.0 
-
-     yalign 1
-
-     yoffset 700
-
-     k "{cps=24} I told you i was your fourth roomate. Nobody ever believes me on the first day. {/cps}"
-
-     centered "{cps=24} She leans closer to Ash-so close the faint static hum returns in husn ears. {/cps}"
-
-     show k grin :
-
-     xpos 0.28 xanchor 1.0 
-
-     yalign 1
-
-     yoffset 700 
-
-     k "{cps=24} by the way... you forgot to check the back of the tag.{/cps}"
-
-     Ash "{cps=24} what? {/cps}"
-
-     k "{cps=24} Shh. the principal is talking.{/cps}"
-
-     menu:
-
-     "slip your hand into your pocket and feel the back of the silver tag" :
-
-     jump choice12tag
-
-     "whisper to miho and jess to introduce Mio before Jess explodes":
-
-     jump choice12intro 
-
-     "ask Mio point - blank how she got past the gate security":
-
-     jump choice12ask
-
-     label choice12tag:
-
-     $ pillsecret =True
-
-     centered "{cps=24} under the cover of the podium's echo , Ash's thumb brushes the underside of the tag.{/cps}"
-
-     extend "\n{cps=24} where itb was smooth an hour ago , sharp, fresh grooves bite into his skin.{/cps}
-     
-     Ash "{cps=20}(...room 4-b doesn't exist?){/cps}"
-
-     show k smile :
-
-     xpos 0.28 xanchor 1.0
-
-     yalign 1
-
-     yoffset 700
-
-     k"{cps=24} found it . {/cps}"
-
-     jump choice12commom
-
-     lable choice12intro:
-
-     $G1Trust +=1
-
-     $M1Trust +=1
-
-     Ash "{cps=24} Jess . miho - this is Mio. she's the one who crashed in my room last night.{/cps}"
-
-     show jess shocked at jess pos with dissolve
-
-     G1 "{cps=24} in your- {i}WHAT?!{/i}-{/cps}"
-
-     M1"{cps=24} she's telling the truth! he slept on the sofa! i saw him purring! {/cps}"
-
-     Ash "{cps=24} we agreed never ti speak of that again!{/cps}"
-
-     show k widesmile :
-
-     xpos 0.28 xanchor 1.0
-
-     yalign 1 
-
-     yoffset 700
-
-     k"{cps=24} He snores softly, too. like a broken kettle.{/cps}
-
-     jump choice12commom
-
-     label choice12ask:
-
-     $G1interest +=1
-
-     Ash "{cps=24} how did you get in here? you weren't at the apartment this morning.{/cps}"
-
-     show k idk:
-
-     xpos 0.28  xanchor 1.0
-
-     yalign 1
-
-     yoffset 700
-
-     k"{cps=24} i took a shortcut. {/cps}"
-
-     Ash "{cps=24} from where? {/cps}"
-
-     show k veye:
-
-     xpos 0.28 xanchor 1.0
-
-     yalign 1
-
-     yoffset 700
-
-     k "{cps=24} somewhere you've already been, Ash. you just haven't rembered the floor plan yet.{/cps}"
-
-     jump choice12commom
-
-     lable choice12commom:
-
-     centered"{cps=24} at the podium , the dean taps the microphone twice.{/cps}"
-
-     SM "{cps=24}\"welcome, incoming  class of XY academy . As you know , our residential pairings were selected by compatibility algorithm...\"{/cps}"
-
-     show ash weirded at left with dissolve?{/cps}"
-
-     Ash "{cps=24} compatibility algorithm?{/cps}" 
-
-     G1 "{cps=24} if an algorithm paired me with a commoner, a clumsy heiress. and a ghost...{/cps}"
-
-     M1 "{cps=24} hey , i'm right here!{/cps}" 
-
-     show k smile: 
-
-     xpos 0.28 xanchor 1.0 
-
-     yalign 1
-
-     yoffset 700
-
-     k "{cps=24} then the algorithm is working perfectly.{/cps}" 
-
-     centered "{cps=24} for the first time since stepping off the trains , Ash realizes his heart isn't empty at all.{/cps}"
-
-     extend "\n{cps=24} it's terrified- and wide awake.{/cps}" 
-
-     scene black with fade 
-
-     centered "{cps=24} end of chapter 1 - \"Apartment 4\"{/cps}"
-
-      label chapter2_start:
-
-      centered  "{cps=24}-{b}Chapter 2 - \"Compatibility Error\"{/b}{/c
-      
-      scene bg acad with fade
-
-      show ash normal at left with dissolve
-
-      show jess angry at jess pos with dissolve 
-
-      show miho frown at miho pos with dissolve
-
-      centered "{cps=24} the moment orientation ends, the four hundered freshmen spill out onto the courtyard steps.{/cps}"
-
-      G1 "{cps=24} now. {/cps}{w=0.75}{nw}"
-
-      extend "\n{cps=24} care to explain why men in suits address {i}you{/i} as'Young Mistress' and hand over East Wing leases?{/cps}"
-
-      M1 "{cps=24}I-I told you! My family'foundatiom co-sponsors the academy's housing program!{/cps}"
-
-      extend "\n{cps=24} i didn't know it meant getting bowed to like a mob boss!{/cps}"
-
-      show ash smirk at left with dissolve
-
-      Ash "{cps=24} So while  i was worrying about affording instant ramen , Miho was casually holding the keys to the hallway,{/cps}"
-
-      M1"{cps=24} hey , i still have to pay my own tuition and pass exams!{/cps}"
-
-      extend "\n{cps=24} don't act like i'm swimmimg in vaults of gold!{/cps}"
-
-      G1 "{cps=24} you literally said you might buy the east wing ten minutes ago.{/cps}"
-
-      M1 "{CPS=24} That was a joke! Mostly {/cps}"
-
-      play audio "audio/fastwhoosh.mp3 volume 0.5
-
-      show k grin :
-
-      xpos 0.72 xanchor 1.0
-
-      yalign 1
-
-      yoffset 700
-
-      with dissolve 
-
-      k"{cps=24} actuallyu , the East Wing lease transfer has a neat little footnote.{/cps}"
-
-      show ash suprised at left with dissolve 
-
-      show jess shocked at jess pos with dissolve
-
-      ash  "{cps=24} where did you even come from?! you were sitting two seats over !{/cps}"
-
-      k "{cps=24} footsteps are loud when people look at their phones. {/cps}"
-
-      extend "\n{cps=24}anyway... apartment 4 isn't listed on the official campus directory.{/cps}"
-
-      M1 "{cps=24} what? yes it is! it's on my packet! {/cps}"
-
-      k "{cps=24} your packet says dormitory F&M , Apartment 4 . look at the watermark under the seal when you hold it to the light.{/cps}"
-
-      extend "\n{cps=24} it says {i} Annex-04{/i}.{/cps}"
-
-      G1 "{cps=24} Preposterous. XY Academy does not hide facilities behind-{/cps}"
-
-
-
-
-
-      centered "{cps=24} A sharp whistle cuts through the chatter near the courtyard fountain.{/cps}"
-
-      SM "{cps=24}\"Attention , incomimg students! club and activity registration is open along the west colonnade until noon!\{/cps}"
-
-      show ash normal at left with dissolve 
-
-      Ash "{cps=24} Well, unless we want to stand out here debating real estate law all afternoon, we should probaly check out the campus.{/cps}"
-
-      M1 "{cps=24} ooh! club booths! Maybe there's a light novel , or a cooking club!{/cps}"
-
-      G1 "{CPS=24} I have no interest in frivolous clubs. i have letters to answer and -{/cps}"
-
-      extend "\n{cps=24}... and i need to make sure[catname] isn't causing a disturbance.{/cps}"
-
-      show k veye:
-      xpose 0.72 xanchor 1.0
-      yalign 1
-      yoffset 700
-
-      k "{cps=24} what about you , ash? the'compatibility algorithm' picked you for a reason.{/cps}"
-
-      extend "\n{cps=24} where are you heading? {/cps}"
-
-      menu :
-
-      "follow Miho to the club booths and sees what's open":
-
-      jump choice13clubs
-
-      "Walk with jess toward the quieter garden path to talk privately":
-
-      jump choice13clubs
-
-      "stick close to mio and ask about 'annex-04' and the silver tag":
-
-      jump choice13mio
-
-      label choice13mio:
-
-      $M1Affection  +=1
-
-      $M1Trust +=1
-
-      show ash smile at left with dissolve
-
-      Ash "{cps=24} honestly? checking out a club or two sounds way better than overthinking algorithms.{/cps}"
-
-      show miho openblush at miho pos  with dissolve
-
-      M1"{cps=44} yay! partner in crime !{/cps}"
-
-      show jess pout at jess pos with dissolves
-
-      G1 "{CPS=24} Do not embarrass yourself-or us in front of the upperclassmen,commoner.{/cps}"
-
-      show k smile: 
-
-      xpos 0.72 xanchor 1.0
-
-      yoffset 700
-
-      k "{cps=24} have fun while the hallways are still bright.{/cps}"
-
-      jump choice13common 
-
-      label choice13garden :
-
-      $G1Trust +=1
-
-      $G1Interest +=1
-
-      show ash normal at left with dissolve 
-
-      Ash "{cps=24} if you're heading toward the quieter side of campus,i'll tag along . keep you from getting mobbed by suit guys.{/cps}"
-
-      show jess shocked at jess pos with dissolve
-
-      G1 "{cps=24} i do not need a bodygaurd. Especially not a -{/cps}"
-
-      show jess pout at jess pos
-
-      G1 "{cps=24}... actually. keep pace. people stare less when someone walks beside you with purpose. {/cp}"
-
-      show miho frown at miho pos with dissolve
-
-      M1 "{cps=24} hey! don't leave mde behind with the paperwork!{/cps}"
-
-      jump choice13common
-
-      label choice13common:
-
-      $G1Suspicion +=1
-
-      $pillsecret= true
-
-      show ash weirded at left with disssolve
-
-      Ash "{cps=24} annex-04, And that tag. you're going to tell me what that actually means.{/cps}"
-
-      show k grin:
-
-      xpos 0.72 xanchor 1.0
-
-      yalign 1
-
-      yoffset 700
-
-      k "{cps=24} patient boy. i like that. {/cps}"
-
-      extend "\n{cps=24} meet me by the old stairwell after lunch.Nobody goes up to the fourth landing.{/cps}"
-
-      show jess angry at jess pos with dissolve 
-
-      G1 "{cps=24} and just what are you schemimg with that mysterious girl , Ash?!{/cps}"
-
-      Ash "{cps=24} nothing sinister! probably! {/cps}"
-
-      jump choice13common
-
-      label choice13common :
-
-      scene bg  acadhall with fade
-
-      centered "{cps=24} by  midday , the bustling nmorning crowd thins out into scattered study groups and quiet corridors.{/cps}"
-
-      show ash normal at left with dissolve 
-
-      show miho smile at miho pos with dissolves 
-
-      show jess noraml at jess pos with dissolves 
-
-      M1 "{cps=24}whew ... my feet are killing me. half the clubs had sign-up sheets longer than my arm!{/cps}"
-
-      G1 "{cps=24} most of them are vanity projects for the students trying to pad their resumes.{/cps}"
-
-      extend "\n{cps=24} though... the culinary room did have a rather impressive display.{/cps}"
-
-      show ash smirks at left with dissolve
-
-      Ash "{cps=24} high praise comimng from someone who critiqued my pasta sauce like a food critic.{/cps}"
-
-      G1  "{cps=24} i was stating objectives facts .{/cps}"
-
-      play audio "audio/Metaalert.mp3" volume 0.7.
-
-      centered "{cps=24} A dull , metalic thud echoes from the stairwell door down the hall-followed by a faint . rhythmic scraping sound.{/cps}"
-
-      show ash suprised at left with dissolve
-
-      show miho frown at miho pos with dissolve
-
-      show jess shocked at jess pos  with dissolve
-
-      Ash "{cps=24}...did you hear that?{/cps}"
-
-      G1 "{cps=24} that was not a normal maintenance sound.{/cps}"
-
-      M1 "{cps=24} should we ...go look? or pretend we didn't hear it and get lunch "{/cps}"
-
-      centered "{cps=24} before anyone can answer, the stairwell door creaks open a crack-and [catname] slips out, fur puffed up,tai; swishing low.{/cps}"
-
-      play audio "audio/meow.mp3" volume 1
-
-      G1 "{CPS=24} [catname]?! what were you doing in there?{/cps}"
-
-      centered "{cps=24} from the dim gap behind the door , a pale hand pushes a folded slip of paper across the threshold."{cps}"
-
-      show k sad: 
-        xpos 0.72  xanchor 1.0
+    show k smile:
+        xpos 0.28 xanchor 1.0
         yalign 1
         yoffset 700
-        with dissolve
+    with dissolve
 
-        k "{cps=24}roomates shouidn't keep secrets from each other.{/cps}"
-        extend "\{cps=24}Especially when the building was built on top of an old archive .{/cps}"
+    k "{cps=24}Morning, Ash.{/cps}"
 
-        Ash "{sps=24}Mio ! What's going on in there ?{/cps}"
+    show ash surprised at left with Shake((0.5, 1.0, 0.5, 1.0), 0.6, dist=12)
 
-        show K talkcry :
-        xpos 0 .72 xanchor 1 .0k G1got on in the train ,Ash .{/cps}"
-    extend "\n{cps=24}You just finaliy noticed the door .{/cps}"
+    Ash "{cps=55}M-MIO?!{/cps}"
 
-    centered "{cps=24} the door clicks shut before Ash can reach it .{/cps}"
+    show jess angry at jess_pos with dissolve
+    show miho open at miho_pos with dissolve
 
-              show jess angry at jess pos with dissolve
-              show miho open at miho pos with dissolve
+    G1 "{cps=24}Who is {i}that{/i}?! And why is she wearing our dorm's crest?!{/cps}"
 
-             G1 "{cps=24} This 'Annex-04' business... it's starting to feel less 
-             like a clerical error and more like a trap.{/cps}"
+    M1 "{cps=24}Wait... short dark hair... that's the girl you were talking about?!{/cps}"
 
-             M1 "{cps=24}A trap ? ! no way ! My dad wouldn't put us in a haunted or
-             sketchy place !{/cps}"
-             extend "\n{cps=24}...would he ?{/cps}"
+    show k talk:
+        xpos 0.28 xanchor 1.0
+        yalign 1
+        yoffset 700
 
-             show ash normal at left with dissolve
+    k "{cps=24}I told you I was your fourth roommate. Nobody ever believes me on the first day.{/cps}"
 
-             Ash "{cps=24}Well, whatever's going on , we 're aii stuck in the same
-             appartment .{/cps}"
-              extend "\n{cps=24}Might as wellface it together instesd of 
-              paniking in separate rooms .{/cps}"
+    centered "{cps=24}She leans closer to Ash—so close the faint static hum returns in his ears.{/cps}"
 
-              show jess pout at jess pos with dissolve
+    show k grin:
+        xpos 0.28 xanchor 1.0
+        yalign 1
+        yoffset 700
 
-              G1 "{cps=24}hmph .Bold words from a commoner .{/cps}"
-              extend "\n{cps=24}...Fine. let 's head back to Apartment 4 and
-              read that note properly.{/cps}"
+    k "{cps=24}By the way... you forgot to check the back of the tag.{/cps}"
 
-              scene black with fade 
+    Ash "{cps=24}What?{/cps}"
+
+    k "{cps=24}Shh. The principal is talking.{/cps}"
+
+    menu:
+        "Slip your hand into your pocket and feel the back of the silver tag":
+            jump choice13tag
+        "Whisper to Miho and Jess to introduce Mio before Jess explodes":
+            jump choice13intro
+        "Ask Mio point-blank how she got past the gate security":
+            jump choice13ask
+
+label choice13tag:
+
+    $ pillsecret = True
+
+    centered "{cps=24}Under the cover of the podium's echo, Ash's thumb brushes the underside of the tag.{/cps}"
+    extend "\n{cps=24}Where it was smooth an hour ago, sharp, fresh grooves bite into his skin.{/cps}"
+
+    Ash "{cps=20}(...Room 4-B doesn't exist?){/cps}"
+
+    show k smile:
+        xpos 0.28 xanchor 1.0
+        yalign 1
+        yoffset 700
+
+    k "{cps=24}Found it.{/cps}"
+
+    jump choice13common
+
+label choice13intro:
+
+    $ G1Trust += 1
+    $ M1Trust += 1
+
+    Ash "{cps=24}Jess, Miho—this is Mio. She's the one who crashed in my room last night.{/cps}"
+
+    show jess shocked at jess_pos with dissolve
+
+    G1 "{cps=24}In your—{i}WHAT?!{/i}{/cps}"
+
+    M1 "{cps=24}She's telling the truth! He slept on the sofa! I saw him purring!{/cps}"
+
+    Ash "{cps=24}We agreed never to speak of that again!{/cps}"
+
+    show k widesmile:
+        xpos 0.28 xanchor 1.0
+        yalign 1
+        yoffset 700
+
+    k "{cps=24}He snores softly, too. Like a broken kettle.{/cps}"
+
+    jump choice13common
+
+label choice13ask:
+
+    $ G1Interest += 1
+
+    Ash "{cps=24}How did you get in here? You weren't at the apartment this morning.{/cps}"
+
+    show k idk:
+        xpos 0.28 xanchor 1.0
+        yalign 1
+        yoffset 700
+
+    k "{cps=24}I took a shortcut.{/cps}"
+
+    Ash "{cps=24}From where?{/cps}"
+
+    show k veye:
+        xpos 0.28 xanchor 1.0
+        yalign 1
+        yoffset 700
+
+    k "{cps=24}Somewhere you've already been, Ash. You just haven't remembered the floor plan yet.{/cps}"
+
+    jump choice13common
+
+label choice13common:
+
+    centered "{cps=24}At the podium, the Dean taps the microphone twice.{/cps}"
+
+    SM "{cps=24}\"Welcome, incoming class of XY Academy. As you know, our residential pairings were selected by compatibility algorithm...\"{/cps}"
+
+    show ash weirded at left with dissolve
+
+    Ash "{cps=24}Compatibility algorithm?{/cps}"
+
+    G1 "{cps=24}If an algorithm paired me with a commoner, a clumsy heiress, and a ghost...{/cps}"
+
+    M1 "{cps=24}Hey, I'm right here!{/cps}"
+
+    show k smile:
+        xpos 0.28 xanchor 1.0
+        yalign 1
+        yoffset 700
+
+    k "{cps=24}Then the algorithm is working perfectly.{/cps}"
+
+    centered "{cps=24}For the first time since stepping off the train, Ash realizes his heart isn't empty at all.{/cps}"
+    extend "\n{cps=24}It's terrified—and wide awake.{/cps}"
+
+    scene black with fade
+
+    centered "{cps=24}End of Chapter 1 — \"Apartment 4\"{/cps}"
 
 
+label chapter2_start:
 
-      
+    centered "{cps=24}{b}Chapter 2 — \"Compatibility Error\"{/b}{/cps}"
 
+    scene bg acad with fade
 
+    show ash normal at left with dissolve
+    show jess angry at jess_pos with dissolve
+    show miho frown at miho_pos with dissolve
 
+    centered "{cps=24}The moment orientation ends, the four hundred freshmen spill out onto the courtyard steps.{/cps}"
 
+    G1 "{cps=24}Now.{/cps}{w=0.75}{nw}"
+    extend "\n{cps=24}Care to explain why men in suits address {i}you{/i} as 'Young Mistress' and hand over East Wing leases?{/cps}"
 
+    M1 "{cps=24}I—I told you! My family's foundation co-sponsors the academy's housing program!{/cps}"
+    extend "\n{cps=24}I didn't know it meant getting bowed to like a mob boss!{/cps}"
+
+    show ash smirk at left with dissolve
+
+    Ash "{cps=24}So while I was worrying about affording instant ramen, Miho was casually holding the keys to the hallway.{/cps}"
+
+    M1 "{cps=24}Hey, I still have to pay my own tuition and pass exams!{/cps}"
+    extend "\n{cps=24}Don't act like I'm swimming in vaults of gold!{/cps}"
+
+    G1 "{cps=24}You literally said you might buy the east wing ten minutes ago.{/cps}"
+
+    M1 "{cps=24}That was a joke! Mostly!{/cps}"
+
+    play audio "audio/fastwhoosh.mp3" volume 0.5
+
+    show k grin:
+        xpos 0.72 xanchor 1.0
+        yalign 1
+        yoffset 700
+    with dissolve
+
+    k "{cps=24}Actually, the East Wing lease transfer has a neat little footnote.{/cps}"
+
+    show ash surprised at left with dissolve
+    show jess shocked at jess_pos with dissolve
+
+    Ash "{cps=24}Where did you even come from?! You were sitting two seats over!{/cps}"
+
+    k "{cps=24}Footsteps are loud when people look at their phones.{/cps}"
+    extend "\n{cps=24}Anyway... Apartment 4 isn't listed on the official campus directory.{/cps}"
+
+    M1 "{cps=24}What? Yes it is! It's on my packet!{/cps}"
+
+    k "{cps=24}Your packet says Dormitory F&M, Apartment 4. Look at the watermark under the seal when you hold it to the light.{/cps}"
+    extend "\n{cps=24}It says {i}Annex-04{/i}.{/cps}"
+
+    G1 "{cps=24}Preposterous. XY Academy does not hide facilities behind—{/cps}"
+
+    centered "{cps=24}A sharp whistle cuts through the chatter near the courtyard fountain.{/cps}"
+
+    SM "{cps=24}\"Attention, incoming students! Club and activity registration is open along the west colonnade until noon!\"{/cps}"
+
+    show ash normal at left with dissolve
+
+    Ash "{cps=24}Well, unless we want to stand out here debating real estate law all afternoon, we should probably check out the campus.{/cps}"
+
+    M1 "{cps=24}Ooh! Club booths! Maybe there's a light novel club, or a cooking club!{/cps}"
+
+    G1 "{cps=24}I have no interest in frivolous clubs. I have letters to answer and—{/cps}"
+    extend "\n{cps=24}...and I need to make sure [catname] isn't causing a disturbance.{/cps}"
+
+    show k veye:
+        xpos 0.72 xanchor 1.0
+        yalign 1
+        yoffset 700
+
+    k "{cps=24}What about you, Ash? The 'compatibility algorithm' picked you for a reason.{/cps}"
+    extend "\n{cps=24}Where are you heading?{/cps}"
+
+menu:
+    "Follow Miho to the club booths and see what's open":
+        jump choice14clubs
+    "Walk with Jess toward the quieter garden path to talk privately":
+        jump choice14garden
+    "Stick close to Mio and ask about 'Annex-04' and the silver tag":
+        jump choice14mio
+
+label choice14clubs:
+
+    $ M1Affection += 1
+    $ M1Trust += 1
+
+    show ash smile at left with dissolve
+
+    Ash "{cps=24}Honestly? Checking out a club or two sounds way better than overthinking algorithms.{/cps}"
+
+    show miho openblush at miho_pos with dissolve
+
+    M1 "{cps=44}Yay! Partner in crime!{/cps}"
+
+    show jess pout at jess_pos with dissolve
+
+    G1 "{cps=24}Do not embarrass yourself—or us—in front of the upperclassmen, commoner.{/cps}"
+
+    show k smile:
+        xpos 0.72 xanchor 1.0
+        yalign 1
+        yoffset 700
+
+    k "{cps=24}Have fun while the hallways are still bright.{/cps}"
+
+    jump choice14common
+
+label choice14garden:
+
+    $ G1Trust += 1
+    $ G1Interest += 1
+
+    show ash normal at left with dissolve
+
+    Ash "{cps=24}If you're heading toward the quieter side of campus, I'll tag along. Keeps you from getting mobbed by suit guys.{/cps}"
+
+    show jess shocked at jess_pos with dissolve
+
+    G1 "{cps=24}I do not need a bodyguard. Especially not a—{/cps}"
+
+    show jess pout at jess_pos
+
+    G1 "{cps=24}...Actually. Keep pace. People stare less when someone walks beside you with purpose.{/cps}"
+
+    show miho frown at miho_pos with dissolve
+
+    M1 "{cps=24}Hey! Don't leave me behind with the paperwork!{/cps}"
+
+    jump choice14common
+
+label choice14mio:
+
+    $ G1Suspicion += 1
+    $ pillsecret = True
+
+    show ash weirded at left with dissolve
+
+    Ash "{cps=24}Annex-04. And that tag. You're going to tell me what that actually means.{/cps}"
+
+    show k grin:
+        xpos 0.72 xanchor 1.0
+        yalign 1
+        yoffset 700
+
+    k "{cps=24}Patient boy. I like that.{/cps}"
+    extend "\n{cps=24}Meet me by the old stairwell after lunch. Nobody goes up to the fourth landing.{/cps}"
+
+    show jess angry at jess_pos with dissolve
+
+    G1 "{cps=24}And just what are you scheming with that mysterious girl, Ash?!{/cps}"
+
+    Ash "{cps=24}Nothing sinister! Probably!{/cps}"
+
+    jump choice14common
+
+label choice14common:
+
+    scene bg acadhall with fade
+
+    centered "{cps=24}By midday, the bustling morning crowd thins out into scattered study groups and quiet corridors.{/cps}"
+
+    show ash normal at left with dissolve
+    show miho smile at miho_pos with dissolve
+    show jess normal at jess_pos with dissolve
+
+    M1 "{cps=24}Whew... my feet are killing me. Half the clubs had sign-up sheets longer than my arm!{/cps}"
+
+    G1 "{cps=24}Most of them are vanity projects for students trying to pad their resumes.{/cps}"
+    extend "\n{cps=24}Though... the culinary room did have a rather impressive display.{/cps}"
+
+    show ash smirk at left with dissolve
+
+    Ash "{cps=24}High praise coming from someone who critiqued my pasta sauce like a food critic.{/cps}"
+
+    G1 "{cps=24}I was stating objective facts.{/cps}"
+
+    play audio "audio/MetalAlert.mp3" volume 0.7
+
+    centered "{cps=24}A dull, metallic thud echoes from the stairwell door down the hall—followed by a faint, rhythmic scraping sound.{/cps}"
+
+    show ash surprised at left with dissolve
+    show miho frown at miho_pos with dissolve
+    show jess shocked at jess_pos with dissolve
+
+    Ash "{cps=24}...Did you hear that?{/cps}"
+
+    G1 "{cps=24}That was not a normal maintenance sound.{/cps}"
+
+    M1 "{cps=24}Should we... go look? Or pretend we didn't hear it and get lunch?{/cps}"
+
+    centered "{cps=24}Before anyone can answer, the stairwell door creaks open a crack—and [catname] slips out, fur puffed up, tail swishing low.{/cps}"
+
+    play audio "audio/Meow.mp3" volume 1
+
+    G1 "{cps=24}[catname]?! What were you doing in there?{/cps}"
+
+    centered "{cps=24}From the dim gap behind the door, a pale hand pushes a folded slip of paper across the threshold.{/cps}"
+
+    show k sad:
+        xpos 0.72 xanchor 1.0
+        yalign 1
+        yoffset 700
+    with dissolve
+
+    k "{cps=24}Roommates shouldn't keep secrets from each other.{/cps}"
+    extend "\n{cps=24}Especially when the building was built on top of an old archive.{/cps}"
+
+    Ash "{cps=24}Mio! What's going on in there?{/cps}"
+
+    show k talkcry:
+        xpos 0.72 xanchor 1.0
+        yalign 1
+        yoffset 700
+
+    k "{cps=24}The same thing that's been happening since before you got on the train, Ash.{/cps}"
+    extend "\n{cps=24}You just finally noticed the door.{/cps}"
+
+    centered "{cps=24}The door clicks shut before Ash can reach it.{/cps}"
+
+    show jess angry at jess_pos with dissolve
+    show miho open at miho_pos with dissolve
+
+    G1 "{cps=24}This 'Annex-04' business... it's starting to feel less like a clerical error and more like a trap.{/cps}"
+
+    M1 "{cps=24}A trap?! No way! My dad wouldn't put us in a haunted or sketchy place!{/cps}"
+    extend "\n{cps=24}...Would he?{/cps}"
+
+    show ash normal at left with dissolve
+
+    Ash "{cps=24}Well, whatever's going on, we're all stuck in the same apartment.{/cps}"
+    extend "\n{cps=24}Might as well face it together instead of panicking in separate rooms.{/cps}"
+
+    show jess pout at jess_pos with dissolve
+
+    G1 "{cps=24}Hmph. Bold words from a commoner.{/cps}"
+    extend "\n{cps=24}...Fine. Let's head back to Apartment 4 and read that note properly.{/cps}"
+
+    scene black with fade
+
+    centered "{cps=24}End of Chapter 2 — \"Compatibility Error\"{/cps}"
+
+ 
 
 
 
