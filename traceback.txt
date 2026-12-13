@@ -1,0 +1,23 @@
+﻿I'm sorry, but an uncaught exception occurred.
+
+While running game code:
+  File "game/script.rpy", line 3954, in script
+    jump choice4fair
+renpy.script.LabelNotFound: could not find label 'choice4fair'. Did you mean: 'choice12fair'?
+
+-- Full Traceback ------------------------------------------------------------
+
+Traceback (most recent call last):
+  File "game/script.rpy", line 3954, in script
+    jump choice4fair
+  File "renpy/ast.py", line 1999, in execute
+    rv = renpy.game.script.lookup(target)
+         ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "renpy/script.py", line 1170, in lookup
+    raise LabelNotFound(original)
+renpy.script.LabelNotFound: could not find label 'choice4fair'. Did you mean: 'choice12fair'?
+
+Windows-11-10.0.26300-SP0 AMD64
+Ren'Py 8.6.2.26112614
+Inverted skies 1.0
+Mon Dec 14 01:55:11 2026

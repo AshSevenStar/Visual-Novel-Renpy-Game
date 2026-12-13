@@ -3947,11 +3947,11 @@ label tuesday_morning:
 label choices12:
     menu:
         "Let Jess take the quiet corner room so she stops complaining":
-            jump choice4jess
+            jump choice12jess
         "Suggest Miho pick first since she got here and settled in first":
-            jump choice4miho
+            jump choice12miho
         "Propose drawing lots or taking a quick look at the rooms together":
-            jump choice4fair
+            jump choice12fair
 
 label choice12jess:
     $ G1Respect += 1
