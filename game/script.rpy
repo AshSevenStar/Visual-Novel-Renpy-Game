@@ -4325,7 +4325,36 @@ label tuesday_morning:
 
      centered"{cps=24} at the podium , the dean taps the microphone twice.{/cps}"
 
-    
+     SM "{cps=24}\"welcome, incoming  class of XY academy . As you know , our residential pairings were selected by compatibility algorithm...\"{/cps}"
+
+     show ash weirded at left with dissolve?{/cps}"
+
+     Ash "{cps=24} compatibility algorithm?{/cps}" 
+
+     G1 "{cps=24} if an algorithm paired me with a commoner, a clumsy heiress. and a ghost...{/cps}"
+
+     M1 "{cps=24} hey , i'm right here!{/cps}" 
+
+     show k smile: 
+
+     xpos 0.28 xanchor 1.0 
+
+     yalign 1
+
+     yoffset 700
+
+     k "{cps=24} then the algorithm is working perfectly.{/cps}" 
+
+     centered "{cps=24} for the first time since stepping off the trains , Ash realizes his heart isn't empty at all.{/cps}"
+
+     extend "\n{cps=24} it's terrified- and wide awake.{/cps}" 
+
+     scene black with fade 
+
+     centered "{cps=24} end of chapter 1 - \"Apartment 4\"{/cps}"
+
+     
+     
 
 
      
