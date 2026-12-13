@@ -126,6 +126,7 @@ define Ms = Character('???', color="#00A86B", callback=text_beep_callback_Female
 define M1 = Character('Miho', color="#00A86B", callback=text_beep_callback_Female, window_left_padding=170, show_side_image=Transform(Image("images/miho/Miho Winter Uniform/Miho smile.png"), crop=(700, 0, 800, 1400), zoom=0.07, xalign=0.0, xoffset=70, yalign=1.0, yoffset=-175)) 
 define SM = Character('Crowd', color="#F984EF", callback=text_beep_callback_Male)
 define SW = Character('Crowd', color="#F984EF", callback=text_beep_callback_Female)
+define both = Character("Miho & Jess")
 #Redundant: #define J1 = Character( '???', color="#00A86B", callback=text_beep_callback_Female, window_left_padding=170, show_side_image=Transform(Image("images/jess/jess pout.png"), crop=(195, 250, 650, 650), zoom=0.15, xalign=0.0, xoffset=70, yalign=1.0, yoffset=-175)) 
 #define J1 = Character( "[Jessname]", color="#00A86B", callback=text_beep_callback_Female, window_left_padding=170, show_side_image=Transform(Image("images/jess/jess pout.png"), crop=(195, 250, 650, 650), zoom=0.15, xalign=0.0, xoffset=70, yalign=1.0, yoffset=-175)) 
 define k = Character("[Kname]", color="#00A86B", callback=text_beep_callback_Female, window_left_padding=170, show_side_image=Transform(Image("images/Kurogami Mochi/Kurogami Mochi/k normal.png"), crop=(50, 50, 500, 800), zoom=0.10, xalign=0.0, xoffset=70, yalign=1.0, yoffset=-175))
@@ -2908,13 +2909,1015 @@ M1 "{cps=24}SORRY!{/cps}!"
 
 G1 "{cps=24}I KNEW THIS WOULD BE A BAD IDEA!{/cps}"
 
+Ash "{cps=24}I for one, didn't think it was that bad.{/cps}"
+
+Ash "{cps=24}Just don't do it while we're in the midst of sharp cutlery or tools.{/cps}"
+
+M1 "{cps=24}Got it!{/cps}"
+
+G1 "{cps=24}What were you even doing?{/cps}"
+
+centered "{cps=24}He moves towards the oven and opens it up,{/cps}"
+
+centered "{cps=24}Grabbing whatever was inside and putting it aside on the countertop.{/cps}" 
+
+show ash normal
+
+Ash "{cps=24}I didn't know what I could do to make a good impression on you.{/cps}"
+
+Ash "{cps=24}So I decided to cook something, to show my gratitude,{/cps}{w=1}{nw}"
+extend "\n{cps=24}and as a gesture to say that I hope we'll get along.{/cps}"
+
+Ash "{cps=24}I've heard women like sweet things, I don't mean to generalize but please enjoy.{/cps}"
+
+Ash "{cps=24}I've tried whipping up some fancy things you'd like too, lemon poset, crembrule, cheese cream chocolate pancakes, pasta alla putanesca, carrot cake... and a few more.{/cps}"
+
+show jess shocked
+
+G1 "{cps=24}That's unexpected, but...why cook of all things?{/cps}"
+
+Ash "{cps=24}I realized that taking you to most restaurants would be a fail since you probably have chefs and all, plus, you'd hate it if we were spotted together.{/cps}"
+
+G1 "{cps=24}Damn right! I would be.{/cps}"
+
+Ash "{cps=24}And I don't know any other places around these parks, let alone places and things you'd like.{/cps}"
+
+M1 "{cps=24}Me neither.{/cps}"
+
+Ash "{cps=24}So I decided that the best decision was, to at least have you wake up to a cheerful morning.{/cps}{w=1}{nw}"
+extend "\n{cps=24}I mean...Food is something we all need right?{/cps}"
+
+show jess angry
+
+G1 "{cps=24}I got that but that wasn't what I was asking.{/cps}"
+
+Ash "{cps=24}Then what did you?{/cps}"
+
+G1 "{cps=24}I was asking why you felt the need to do something for me in the first place?{/cps}"
+
+Ash "{cps=24}To ensure our roommate relationship sails smoothly from now on?{/cps}"
+
+show jess shocked
+
+G1 "{cps=2}...{/cps}"
+
+show jess pout
+
+G1 "{cps=24}Look here. You and I, have our differences. But...{/cps}{nw}{w=1}"
+extend "\n{cps=24}Even if I don't like you. AT ALL.{/cps}"
+
+
+Ash "{cps=37}Ouch!{/cps}"
+
+G1 "{cps=24}That doesn't mean you have to do anything special for me to get along with you as a roommate.{/cps}"
+
+centered "{cps=24}She views Ash's face and droppy eyebags.{/cps}"
+
+G1 "{cps=24}Especially if it worsens your health. Just look at those eyebags.{/cps}"
+
+Ash "{cps=24}Oh These?! I'm just anemic that's why.{/cps}"
+
+show jess angry
+
+G1 "{cps=24}Must I repeat myself?{/cps}"
+
+Ash "{cps=24}N-No! Ma'am.{/cps}"
+#Actually ash angry1 = ash sad
+show ash angry1
+
+show jess smug
+
+G1 "{cps=24}But...I must say. That I am indeed a huge fan of sweets, pastries and confections of all kinds.{/cps}"
+
+show jess smile2
+
+show ash smile
+
+G1 "{cps=24}So I'll be sure to savour every single and last bite. Be Grateful.{/cps}"
+
+Ash "{cps=24}I am.{/cps}"
+
+centered "{cps=24}Jess reaches out into a cake, and puts her finger in her mouth to savour the taste of the cream.{/cps}"
+
+#Jess reaches out into a cake, and puts her finger in her mouth to savour the taste. <--- Add animation
+
+Ash "{cps=24}...I know that I mentioned maintaining a good roommate relationship, and you said I didn't have to do anything but...{/cps}"
+
+G1 "{cps=24}Hmmn?{/cps}"
+
+Ash "{cps=24}I want to be more than just roommates!{/cps}"
+#CHANGE TO JESS BLUSHING LATER
+show jess shocked
+
+centered "{cps=24}Jess starts coughing and choking...{/cps}"
+
+G1 "{cps=24}AKH-AH.....AH...YOU WHAT?!{/cps}"
+
+Ash "{cps=24}I want to us to be friends too.{/cps}"
+
+G1 "{cps=24}IDIOT! YOU COULD'VE LED WITH THAT.{/cps}"
+
+Ash "{cps=24}Huh? Did I say something wrong?{/cps}"
+
+centered "{cps=24}Narrator: As You can see, Our MC has a Case of the thick skulled, smooth brain, denser than antimatter anime MC trope.{/cps}"
+extend "\n{cps=24}And before you ask, Yes, I'm allowed to break the fourth wall. I'm coded into this crap afterall.{/cps}"
+
+centered "{cps=24}It's kinda like a crappier 9-5, this one goes on 24/7 as long as the game is run.{/cps}" 
+extend "\n{cps=24}You know how many if and loop statements I have to manage?{/cps}"
+
+centered "{cps=24}Welp! I gotta go or the creator is gonna dump more work on me. Au revoir!{/cps}"
+
+G1 "{cps=24}Yeah! You did you idiot!{/cps}"
+
+#Add effects and switch engine after exams 
+
+Ash "{cps=24}What did I do?{/cps}"
+
+M1 "{cps=24}When are you two putting a ring on it?{/cps}"
+
+G1 "{cps=24}{b}WE'RE NOT!!!{/b}{/cps}"
+
+M1 "{cps=24}You two just seem so close, even ignoring poor old me!{/cps}"
+
+G1 "{cps=24}Does this seem like flirting to you?!{/cps}"
+
+M1 "{cps=24}I don't know, you do seem like a descendent of the tsun-tsun tribe.{/cps}"
+
+G1 "{cps=24}W-Wha?-{/cps}"
+
+M1 "{cps=24}Haah...You have much to learn Jess.{/cps}"
+
+G1 "{cps=24}I don't think I want to!{/cps}"
+
+Ash "{cps=24}Oh. I think I realized why you were so flushed.{/cps}"
+
+Ash "{cps=24}Don't worry, I don't dare to think that way about prettier girls then me.{/cps}"
+extend "\n{cps=24}Which is a lot of them.{/cps}"
+
+G1 "{cps=24}Whisper: You're an idiot.{/cps}"
+
+M1 "{cps=24}You say something, Jess?{/cps}"
+
+G1 "{cps=24} AH- NO! NOTHING. {/cps}"
+
+M1 "{cps=24}Wait, so you do think that way about girls uglier than you?{/cps}"
+
+Ash "{cps=24}Not really. Just wanted to say that I wasn't insinuating anything else.{/cps}"
+
+M1 "{cps=24}CRYING EMOJI.{/cps}"
+
+G1 "{cps=24}Saying \"Crying emoji\" outloud won't help your case.{/cps}"
+
+G1 "{cps=24}And You! I don't know if you're on the spectrum or your plain stupid but are you saying you're gay?{/cps}"
+
+Ash "{cps=24}NO- WHAT MADE YOU THINK THAT!{/cps}"
+
+G1 "{cps=24}Stupid, Got it.{/cps}"
+
+G1 "{cps=24}It was the whole, don't like any women thing.{/cps}"
+
+Ash "{cps=24}I didn't say that! AND BY THAT LOGIC, I'D BE ANTI-WOMEN.{/cps}"
+
+show jess smug
+
+G1 "{cps=24}Considering the amibiguous way you talk,{/cps}" 
+extend "\n{cps=24}I wouldn't be surprised if you were anti-brains.{/cps}{w=1}{nw}"
+extend "\n{cps=24}Because you don't seem to use yours.{/cps}{w=1}{nw}"
+extend "\n{cps=24}Oh sorry! I should be more considerate since you might NOT have ANY.{/cps}"
+
+Ash "{cps=24}Woah there! MISTRESS! You're being unnecessarily aggressive today!{/cps}"
+
+Ash "{cps=24}Wouldn't want my liege want to drink a cup of blood, freshly squeezed out of the new shipment of slaves?{w=1}{nw}{/cps}"
+extend "\n{cps=24}Or perhaps you'd fancy causing poverty and starvation in the lives of millions and egging them on to EAT CAKE as usual?{/cps}"
+
+G1 "{cps=24}Hey! That one's historically inaccurate.{/cps}"
+
+M1 "{cps=24}You're fine with insults but not historical inaccuracies?{/cps}{w=1}{nw}"
+extend "\n{cps=24}And You call him the weird one.{/cps}"
+
+Ash "{cps=24}Yeah, Like choose a side.{/cps}"
+
+M1 "{cps=24}Real.{/cps}"
+
+Ash "{cps=24}Why do you talk like a chronically online dude Miho?{/cps}"
+
+M1 "{cps=24}I don't know. Something about an extra chromosome.{/cps}"
+
+centered "{cps=2}...{/cps}"
+
+M1 "{cps=24}Just kidding!{/cps}"
+
+G1 "{cps=24}Joking aside. We all have our own quirks, so it's not that strange for me to view things differently.{/cps}"
+
+Ash "{cps=24}And Insults aside, I hope to be a good friend.{/cps}"
+
+centered "{cps=24}He puts his right hand forward.{/cps}"
+
+centered "{cps=24}She just stares at it silently.{/cps}"
+
+G1 "{cps=24}I'm not going to shake your hand, but I do consider you one for now. An Acquaintance.{/cps}" 
+
+Ash "{cps=24}Is that all?{/cps}"
+
+G1 "{cps=24}It's the first step to camaraderie and friendship, is it not?{/cps}"
+
+Ash "{cps=24}Is it?{/cps}"
+
+G1 "{cps=24}It is, and don't get on my nerves now.{/cps}"
+
+Ash "{cps=24}Well. If you say so. I'll take any chance I get.{/cps}"
+
+M1 "{cps=24}Way to go Playboy! You've cleared her first flag!{/cps}"
+
+Ash "{cps=24}Please don't say it like that.{/cps}"
+
+M1 "{cps=24}You guys-mhmhn-should-mhmhnh-jump in and eat too. It's delish!{/cps}"
+
+Ash "{cps=24}I see you're enjoying the creampuffs, and pancakes.{/cps}"
+
+G1 "{cps=24}I almost forget. Let's eat before it gets cold.{/cps}"
+
+centered "{cps=24}Ash feels relieved when she says that, his hard work won't go to waste afterall.{/cps}"
+
+centered "{cps=24}Suddenly, Ash feels a hand grab and pull his.{/cps}"
+
+centered "{cps=24}Soft, smooth, fluffy and delicate. Like a bubble that might pop just by his breathe.{/cps}"
+
+centered "{cps=24}He had always been told his hands were womenly, but touching these ones, made him immediately reconsider those statements.{/cps}"
+
+centered "{cps=24}It was Jess, pulling his hand along with her to the chair.{/cps}"
+
+#show ash blushing with a shocked expression here. 
+
+G1 "{cps=24}I mean {b}YOU{/b}, YOU IDIOT! You've worked so hard, might as well eat as much as you can.{/cps}"
+
+centered "{cps=24}Despite them fighting mere moments before, the look on her face, a smile purer than innocence enamored him.{/cps}"
+
+centered "{cps=24}Even after sitting down on the chair, he remained in a trance trying to realize what just happened to him.{/cps}"
+
+centered "{cps=5}{b}BADUMP!{/b}{/cps}"
+
+centered "{cps=24}{b}BA-DUMP!{/b}{/cps}"
+
+centered "{cps=24}{b}BAAAA-DUMP!{/b}{/cps}"
+
+centered "{cps=34}Ash?{/cps}"
+
+centered "{cps=36}ASH?!{/cps}"
+
+centered "{cps=55}AAAAASSSSSSSSSSSSSSHHHHHHHHHH!!!!!!!!!!{/cps}"
+
+Ash "{cps=24}Wh-What?{/cps}"
+
+M1 "{cps=24}Did you fall asleep or something? Jess and I've been screaming out for like a minute straight.{/cps}"
+
+Ash "{cps=24}Sorry! I was lost in thought! What did you two want to say?{/cps}"
+
+both "{cps=24}The Food tastes Great!{/cps}" 
+
+Ash "{cps=24}Glad to know you guys liked it.{/cps}"
+
+#Eventually Add both of their pictures to Both'
+#Add borders to the profile picture box, and clean it up
+#Add new Bg Music
+
+M1 "{cps=24}You were really out of it y'know.{/cps}"
+
+M1 "{cps=24}I guess everyone gets sleepy once in a while, just some more than others.{/cps}"
+
+G1 "{cps=24}Isn't that obvious? sleep is a necessity.{/cps}"
+
+G1 "{cps=24}Of course he's going to fall asleep after sleeping so late, if he even slept at all.{/cps}"
+
+M1 "{cps=24}Just fall asleep after you finish eating, okay?{/cps}"
+
+Ash "{cps=24}Got it.{/cps}"
+
+G1 "{cps=24}The food is good, but you've made too much of it.{/cps}"
+
+G1 "{cps=24}We're gonna have to refrigerate most of it.{/cps}"
+
+Ash "{cps=24}Most of them are things that are meant to be frozen or cooled fortunately.{/cps}"
+
+Ash "{cps=24}So let's focus on the things that aren't. Like the Pasta Alla Putanesca.{/cps}"
+
+M1 "{cps=24}My first having it but it tastes delicious.{/cps}"
+
+G1 "{cps=24}It's good, missing a bit of garnish on top, but otherwise it's spot on.{/cps}"
+
+G1 "{cps=24}Do you make it regularly?{/cps}"
+
+Ash "{cps=24}Actually, It's my first time.{/cps}"
+
+G1 "{cps=24}...It's quite good for a first timer.g{/cps}"
+
+G1 "{cps=24}I'm a big fan of the sauce personally, so it makes happy that you didn't ruin the best part.{/cps}"
+
+Ash "{cps=24}Then it's good that I want all in on the sauce.{/cps}"
+
+default catname = "the cat"
+default walkplan = "none"
+
+label breakfast_afterMath:
+
+centered "{cps=24}Several plates, and conversations later...{/cps}"
+
+show ash normal at left with dissolve
+show miho openblush at center with dissolve
+show jess smile2:
+    xpos 1.0 xanchor 1.0
+    yalign 1.0
+with dissolve
+
+M1 "{cps=24}I think I've ascended.{/cps}{w=0.75}{nw}"
+extend "\n{cps=24}Tell my family I died doing what I loved: eating pancakes.{/cps}"
+
+G1 "{cps=24}You're exaggerating. Don't dramatize things.{/cps}"
+
+M1 "{cps=24}Says the girl who had {b}four{/b} creme brulees.{/cps}"
+
+show jess pout:
+    xpos 1.0 xanchor 1.0
+    yalign 1.0
+
+G1 "{cps=24}Three. And a half.{/cps}{w=0.75}{nw}"
+extend "\n{cps=24}The half does not count. I was testing the structure of it.{/cps}"
+
+show ash weirded at left with dissolve
+
+Ash "{cps=24}Testing the structure huh?{/cps}"
+
+G1 "{cps=24}Quality assurance. Someone had to make sure your work was safe for consumption.{/cps}"
+
+Ash "{cps=24}I'm going to pretend that was a compliment and carry it with me forever.{/cps}"
+
+G1 "{cps=24}Pretend whatever you like. It will not make it one.{/cps}"
+
+centered "{cps=24}Ash starts stacking plates. Jess, to everyone's surprise, picks up a dish towel.{/cps}"
+
+show ash confused at left with dissolve
+
+Ash "{cps=24}You're...helping?{/cps}"
+
+G1 "{cps=24}Do not misunderstand. Leaving a commoner alone with fine porcelain is how plates become evidence.{/cps}"
+
+Ash "{cps=24}Evidence of what?{/cps}"
+
+G1 "{cps=24}Crimes against tableware.{/cps}"
+
+M1 "{cps=24}Real.{/cps}"
+
+Ash "{cps=24}Don't encourage her.{/cps}"
+
+play audio "audio/Meow.mp3" volume 1
+
+centered "{cps=24}A little orange ball of trouble trots out of the hallway.{/cps}"
+
+if catfed:
+    centered "{cps=24}It ignores Jess completely, climbs up Ash's sleeve, and settles on his shoulder like it pays rent there.{/cps}"
+
+    show jess angry:
+        xpos 1.0 xanchor 1.0
+        yalign 1.0
+
+    G1 "{cps=24}...Traitor.{/cps}"
+
+    show ash smirk at left with dissolve
+
+    Ash "{cps=24}It remembers who opened the tuna.{/cps}"
+
+    M1 "{cps=24}So bribery works on cats {i}and{/i} on Jess. Noted.{/cps}"
+
+    G1 "{cps=24}I {b}beg{/b} your pardon?{/cps}" 
+    
+else:
+
+    centered "{cps=24}It flops directly onto Jess's foot and refuses to move.{/cps}"
+
+    show jess sleepy:
+     xpos 1.0 xanchor 1.0
+     yalign 1.0
+
+    G1 "{cps=24}...{/cps}{w=1}{nw}"
+    extend "\n{cps=24}I cannot walk. I have been taken hostage.{/cps}"
+
+    M1 "{cps=24}You could just move your foot.{/cps}"
+
+    G1 "{cps=24}That would be cruel.{/cps}"
+
+M1 "{cps=24}She's keeping it.{/cps}"
+
+show ash normal at left with dissolve
+
+Ash "{cps=24}Before anyone gets attached, we need permission. The academy, landlord, or whoever signs these things.{/cps}"
+
+show jess pout:
+    xpos 1.0 xanchor 1.0
+    yalign 1.0
+
+G1 "{cps=24}I will handle it.{/cps}"
+
+M1 "{cps=24}...Handle it how?{/cps}"
+
+G1 "{cps=24}Do not ask questions you do not wish to know the answers to.{/cps}"
+
+M1 "{cps=24}She's going to buy the building, isn't she.{/cps}"
+
+G1 "{cps=24}Don't be absurd. I would only buy the floor.{/cps}{w=0.75}{nw}"
+extend "\n{cps=24}...Possibly the east wing.{/cps}"
+
+Ash "{cps=24}And just like that, my rent is her pocket change.{/cps}"
+
+M1 "{cps=24}We can't keep calling it 'the cat'! It needs a name!{/cps}"
+
+G1 "{cps=24}It is not ours to name.{/cps}"
+
+M1 "{cps=24}She's keeping it.{/cps}"
+
+G1 "{cps=44}{b}I AM NOT-{/b}{/cps}"
+
+menu:
+    "Mochi.":
+        jump choice10mochi
+    "Tuna.":
+        jump choice10tuna
+    "Sir Whiskers the Third":
+        jump choice10sir
+    "Let Jess decide.":
+        jump choice10jess
+
+label choice10mochi:
+
+    $ catname = "Mochi"
+    $ M1Affection += 1
+
+show miho smileblush at center with dissolve
+
+M1 "{cps=44}MOCHI! It's round, it's orange, it's soft! It's perfect!{/cps}"
+
+Ash "{cps=24}It's also the one thing in this apartment I'd consider eating, so I'm already invested.{/cps}"
+
+G1 "{cps=24}...Acceptable.{/cps}"
+
+jump choice10common
+
+label choice10tuna:
+
+    $ catname = "Tuna"
+    $ G1Interest += 1
+
+    G1 "{cps=24}You named it after its bribe.{/cps}"
+
+    Ash "{cps=24}It's honest branding.{/cps}"
+
+    show jess smug:
+        xpos 1.0 xanchor 1.0
+        yalign 1.0
+
+    G1 "{cps=24}Unrefined. But accurate. I'll allow it.{/cps}"
+
+jump choice10common
+
+label choice10sir:
+ 
+    $ catname = "Sir Whsikers III"
+    $ G1Respect += 1
+
+    show jess shocked:
+        xpos 1.0 xanchor 1.0
+        yalign 1.0
+
+    G1 "{cps=24}...Third?{/cps}"
+
+    Ash "{cps=24}The first two didn't make it.{/cps}"
+
+    M1 "{cps=24}That's not dark, it's lore.{/cps}"
+
+    show jess smile2:
+        xpos 1.0 xanchor 1.0
+        yalign 1.0
+  
+    G1 "{cps=24}A title. Finally, someone in this household understands decorum.{/cps}"
+
+    jump choice10common
+
+label choice10jess:
+
+    $ catname = "Pudding"
+    $ G1Trust += 1
+    $ G1Affection += 1
+
+    show jess sleepy:
+        xpos 1.0 xanchor 1.0
+        yalign 1.0
+    
+    G1 "{cps=24}...{/cps}{w=1}{nw}"
+    extend "\n{cps=24}Pudding.{/cps}"
+
+    M1 "{cps=24}She had it ready. She had the name {b}READY{/b}.{/cps}"
+
+    show jess angry:
+        xpos 1.0 xanchor 1.0
+        yalign 1.0
+
+    G1 "{cps=24}I DID NOT!{/cps}"
+
+    jump choice10common
+
+label choice10common:
+
+    centered "{cps=24}Narrator: Before you ask, no, the cat is not a love interest. Yet{/cps}"
+    extend "\n{cps=24}I just wanted to clear that up before the comment section catches fire.{/cps}"
+
+show ash confused at left with dissolve
+
+Ash "{cps=24}Okay, one more thing. where's our fourth roommate?{/cps}"
+
+M1 "{cps=24}Your 'late-night girl'? You still insist she's real?{/cps}"
+
+Ash "{cps=24}She's real! Short, dark hair, kicked me out my own bed!{/cps}"
+
+show jess normal:
+    xpos 1.0 xanchor 1.0
+    yalign 1.0
+
+G1 "{cps=24}I passed your room on my way out that morning.{/cps}{w=0.75}{nw}"
+extend "\n{cps=24}Door wide open. Bed empty. Nobody in it.{/cps}"
+
+Ash "{cps=24}...Then where did she go?{/cps}"
+
+G1 "{cps=24}That is a question for you, not for me.{/cps}"
+
+hide miho openblush with dissolve
+hide jess normal with dissolve
+
+scene bg mcr with fade
+
+show ash weirded at left with dissolve
+
+centered "FlashBack"
+
+centered "{cps=24}Ash opens the door to his room.{/cps}"
+
+centered "{cps=24}The blanket is folded in a perfect square. Hospital-corner perfect.{/cps}"
+extend "\n{cps=24}Nothing like the girl who divided onto it headfirst.{/cps}"
+
+Ash "{cps=24}That's...weird.{/cps}"
+
+centered "{cps=24}The pillow is still faintly warm.{/cps}"
+
+#add soft glass-tap sfx here
+play audio "audio/CatSniff.mp3" volume 1
+
+centered "{cps=24}Something glints on the terrace, right where it did that night.{/cps}"
+
+show ash normal at left with dissolve
+
+Ash "{cps=24}I completely forgot about that thing.{/cps}"
+
+centered "{cps=24}Ash slides the glass door open and crouches down.{/cps}"
+
+centered "{cps=24}It's a small silver tag, tarnished and cracked down one side.{/cps}"
+extend "\n{cps=24}Something is engraved across it in tiny, careful letters.{/cps}"
+
+centered "{cps=24}{b}0_Null-z-003{/b}{/cps}"
+
+show ash confused at left with dissolve
+
+Ash "{cps=24}...Where have I seen that?{/cps}"
+
+Ash "{cps=24}No. I haven't. I'm just tired.{/cps}"
+
+centered "{cps=24}He pockets it anyway.{/cps}"
+
+centered "FlashBack End"
+
+play audio "audio/JPdoorbell.mp3" volume 1
+
+centered "{cps=30}{b}Ding-Dong.{/b}{/cps}"
+
+scene bg lrm with fade
+
+show ash surprised at left with dissolve
+show miho frown at center with dissolve
+show jess normal:
+    xpos 1.0 xanchor 1.0
+    yalign 1.0
+with dissolve
+
+M1 "{cps=24}Nobody's there.{/cps}{w=0.75}{nw}"
+extend "\n{cps=24}There's just an envelope on the floor.{/cps}"
+
+centered "{cps=24}{b}NOTICE TO RESIDENTS: HARUNO ALLOTMENT, DORMITORY F&M, APARTMENT-4{/b}{/cps}"
+extend "\n{cps=24}Orientation at XY Academy of N-Learning, on Tuesday, 08:00.{/cps}"
+extend "\n{cps=24}Attendance is mandatory. Residents are encouraged to arrive together.{/cps}"
+
+show jess angry:
+    xpos 1.0 xanchor 1.0
+    yalign 1.0
+    
+G1 "{cps=24}Haruno Allotment.{/cps}{w=0.75}{nw}"
+extend "\n{cps=24}Why is it always referenced under your name?{/cps}"
+
+show miho openblush at center with dissolve
+
+M1 "{cps=44}IT'S A VERY COMMON NAME! LIKE SMITH! OR TANAKA!{/cps}"
+
+G1 "{cps=24}It is not.{/cps}"
+
+M1 "{cps=24}MOVING ON!{/cps}"
+
+Ash "{cps=24}...{/cps}{w=0.75}{nw}"
+extend "\n{cps=24}Okay, I'm choosing not to touch that one today.{/cps}"
+
+G1 "{cps=24}Wise.{/cps}"
+
+Ash "{cps=24}So. The day after tomorrow. How do we go?{/cps}"
+
+menu:
+    "Walk together. All three of us.":
+        jump choice11together
+    "Walk a few steps behind Jess, so she doesn't feel crowded.":
+        jump choice11space
+    "Go early with Miho and let Jess catch up.":
+        jump choice11early
+
+label choice11together:
+
+    $ walkplan = "together"
+    $ G1Respect += 1
+    $ M1Trust += 1
+
+    G1 "{cps=24}Together. In public. Where people can see me with...{/cps}{w=0.5}{nw}"
+    extend "\n{cps=24}{i}you{/i}.{/cps}"
+
+    M1 "{cps=24}It's a short walk!{/cps}"
+
+    G1 "{cps=24}...Fine. But three meters apart.{/cps}"
+
+    Ash "{cps=24}Three meters?{/cps}"
+
+    G1 "{cps=24}Two and a half. Final offer.{/cps}"
+
+    jump choice11common
+
+label choice11space:
+ 
+    $ walkplan = "behind"
+    $ G1Trust += 1
+    $ G1Affection += 1
+    $ G1Suspicion -= 1
+
+    show jess shocked:
+        xpos 1.0 xanchor 1.0
+        yalign 1.0
+
+    G1 "{cps=24}Nothing. Do not make a habit of it.{/cps}"
+
+    jump choice11common
+    
+label choice11early:
+
+    $ walkplan = "early"
+    $ M1Affection += 1
+    $ G1Interest += 1
+    $ G1Disgust += 1
+
+    M1 "{cps=44}Yes! Konbini pastries on the way!{/cps}"
+
+    show jess angry:
+        xpos 1.0 xanchor 1.0
+        yalign 1.0
+
+    G1 "{cps=24}Early. With {i}her{/i}. To do what, exactly?{/cps}"
+
+    M1 "{cps=24}Pastries...?{/cps}"
+
+    G1 "{cps=24}I am coming. Early. I was always going to be early.{/cps}"
+
+    Ash "{cps=24}I don't remember inviting you.{/cps}"
+
+    G1 "{cps=24}It was implied!{/cps}"
+
+    jump choice11common
+
+label choice11common:
+
+    scene bg mcr with fade
+
+    #add soft night music here
+
+    centered "{cps=24}Night falls. The apartment finally goes quiet.{/cps}"
+
+    show ash normal at left with dissolve
+
+    Ash "{cps=24}I can't sleep.{/cps}"
+
+    centered "{cps=24}Ash slides open the terrace door and steps out into the cool air.{/cps}"
+ 
+    Ash "{cps=24}It's strange. Last week I had nobody to talk to.{/cps}"
+    extend "\n{cps=24}Now there are two girls who {i}insult{/i} me, and somehow that's an upgrade.{/cps}"
+
+    play audio "audio/Door.mp3" volume 0.5
+ 
+    show jess sleepy:
+        xpos 1.0 xanchor 1.0
+        yalign 1.0
+    with dissolve
+
+    G1 "{cps=24}If you are going to talk to yourself, at least do it quietly.{/cps}"
+
+    show ash surprised at left with dissolve
+
+    Ash "{cps=24}You're awake?{/cps}"
+
+    G1 "{cps=24}I cannot sleep in unfamiliar rooms.{/cps}"
+
+    Ash "{cps=24}...Neither can I.{/cps}"
+
+    centered "{cps=24}She steps onto the terrace, holding [catname] against her chest like it weighs nothing and means everything.{/cps}"
+
+    show jess smile2:
+        xpos 1.0 xanchor 1.0
+        yalign 1.0
+
+    G1 "{cps=24}[catname] has decided that I am a bed.{/cps}"
+
+    Ash "{cps=24}It has good taste.{/cps}"
+
+    G1 "{cps=24}Do not flatter me. It is unbecoming.{/cps}"
+
+    centered "{cps=24}They stand there for a while, in the kind of silence that doesn't need filling.{/cps}"   
+ 
+    G1 "{cps=24}You cooked for a girl who called you a creep.{/cps}"
+
+    Ash "{cps=24}In my defense, you did call me a peasant first.{/cps}"
+
+    G1 "{cps=24}That is not a defense. That's just logical.{/cps}"
+
+    show ash smile at left with dissolve
+
+    Ash "{cps=24}Fair.{/cps}"
+
+    G1 "{cps=24}Everyone who has ever smiled at me wanted something. A name. An introduction. My Father.{/cps}"
+
+    G1 "{cps=24}You wanted nothing but to not be shouted at.{/cps}"
+
+    Ash "{cps=24}That's still a want.{/cps}"
+
+    show jess sleepy:
+        xpos 1.0 xanchor 1.0
+        yalign 1.0
+
+    G1 "{cps=24}...A modest one. I can live with it.{/cps}"
+
+    G1 "{cps=24}You make it very difficult to dislike you efficiently.{/cps}"
+
+    Ash "{cps=24}I'm sorry. I'll try to be more hateable.{/cps}"
+
+    G1 "{cps=24}See that you do.{/cps}"
+
+    centered "{cps=24}She almost laughs. Almost. It's quieter than a breath.{/cps}"
+
+    #add heartbeat sfx
+
+    centered "{cps=5}{b}BADUMP.{/b}{/cps}"
+
+    Ash "{cps=24}...{/cps}{w=0.75}{nw}"
+    extend "\n{cps=24}So it wasn't nothing afterall.{/cps}"
+
+    G1 "{cps=24}Hm?{/cps}"
+
+    Ash "{cps=24}Nothing! Talking to myself again!{/cps}"
+
+    show jess normal:
+        xpos 1.0 xanchor 1.0
+        yalign 1.0
+
+    G1 "{cps=24}I will pretend I did not hear that.{/cps}"
+
+    G1 "{cps=24}Goodnight, commoner.{/cps}"
+
+    centered "{cps=24}She turns back toward the door. Then stops.{/cps}"
+
+    show jess smile2:
+        xpos 1.0 xanchor 1.0
+        yalign 1.0
+
+    G1 "{cps=24}...Ash.{/cps}"
+
+    $ G1Affection += 1
+
+    hide jess smile2 with dissolve
+
+    show ash surprised at left with dissolve
+
+    Ash "{cps=24}She said my name.{/cps}"
+
+    Ash "{cps=24}She actually said my name.{/cps}"
+
+    centered "{cps=24}He stands there a long time, grinning at the dark like an idiot.{/cps}"
+
+    show ash normal at left with dissolve
+
+    Ash "{cps=24}Okay. That's enough for one day.{/cps}"
+
+    centered "{cps=24}He reaches into his pocket and turns the little silver tag over in his fingers.{/cps}"
+
+    play audio "audio/fastwhoosh.mp3" volume 1
+
+    centered "{cps=24}Something buzzes. Low, like static through a wall.{/cps}"
+
+    Ash "{cps=55}Who's there?!{/cps}" with Shake((0.5, 1.0, 0.5, 1.0), 1.0, dist=15)
+
+    $ Kname = "M#o"
+    pause 0.5
+    $ Kname = "Mio"
+
+    show k smile:
+        xpos 0.75 xanchor 1.0
+        yalign 1
+        yoffset 700
+    with dissolve
+
+    k "{cps=24}You kept it.{/cps}" 
+    
+    show ash surprised at left with dissolve
+
+    Ash "{cps=37}You...!{/cps}"
+
+    show k talk:
+        xpos 0.75 xanchor 1.0
+        yalign 1
+        yoffset 700
+  
+    k "{cps=24}Good. keep it close. Don't lose it. {i}again{/i}.{/cps}"
+
+    Ash "{cps=24}...Again?{/cps}"
+
+    hide k talk with dissolve
+
+    scene black with dissolve
+
+    centered "{cps=24}To be continued...{/cps}"
+
+    image bg acad = Solid("#C9D6E3")        # placeholder: academy gate, swap for real art
+    image bg acadhall = Solid("#2B2F3A")    # placeholder: orientation hall
+
+    transform jess_pos:
+        xpos 1.0 xanchor 1.0 yalign 1.0
+    transform miho_pos:
+        xpos 0.5 xanchor 0.5 yalign 1.0
+
+    default toldmiho = False
+    default pillsecret = False
+
+label tuesday_morning:
+
+    pause 1.0
+
+    centered "{cps=24}{b}Tuesday. 6:40 AM.{/b}{/cps}"
+
+    scene bg mcr with fade
+
+    show ash weirded at left with dissolve
+
+    Ash "{cps=24}...Huh.{/cps}{w=0.75}{nw}"
+    extend "\n{cps=24}I'm on the bed. When did I get on the bed?{/cps}"
+
+    play audio "audio/Purr.mp3" volume 0.6
+
+    centered "{cps=24}Something small, warm and orange is curled up on his chest.{/cps}"
+
+    Ash "{cps=24}[catname]. You wouldn't happen to know if last night was a dream, would you?{/cps}"
+
+    centered "{cps=24}The cat yawns. It's the closest thing to an answer he is going to get.{/cps}"
+
+    centered "{cps=24}Ash opens his hand. The silver tag is still there.{/cps}"
+    extend "\n{cps=24}But the engraving has gone smooth. Warm. Like it was never written on.{/cps}"
+
+    show ash confused at left with dissolve
+
+    Ash "{cps=24}Okay. Sleep deprivation. Anemia. Possibly mild poisoning from my own pasta.{/cps}"
+
+    Ash "{cps=24}All completely reasonable explanations. I accept them without further questions.{/cps}"
+
+    play audio "audio/Door.mp3" volume 1
+
+    M1 "{cps=55}ASH! WAKE UP! WE'RE GOING TO BE LATE AND JESS HAS STARTED THE TAPPING!{/cps}"
+
+    G1 "{cps=44}I am not tapping. I am {i}standing{/i} with {i}rhythm{/i}.{/cps}"
+
+    show ash smirk at left with dissolve
+
+    Ash "{cps=24}Coming!{/cps}"
+
+    scene bg stm with fade
+
+    
+    # ---- the walk, depends on choice11 answer ----
+    if walkplan == "together":
+
+       show ash normal at left with dissolve
+       show jess normal at jess_pos with dissolve
+       show miho smile at miho_pos with dissolve
+
+       M1 "{cps=24}Okay, but why are you walking three meters ahead of us?{/cps}"
+
+       G1 "{cps=24}Two and a half. We agreed. I am maintaining the treaty.{/cps}"
+
+       Ash "{cps=24}Does the treaty cover me stepping on a crack in the pavement and shifting the distance by two centimeters?{/cps}"
+       
+       show jess angry at jess_pos
+
+       G1 "{cps=24}Do not test my borders, commoner.{/cps}"
+
+       M1 "{cps=24}You two are the most exhausting couple I've ever met.{/cps}"
+
+       G1 "{cps=24}{b}WE'RE NOT-{/b}{/cps}"
+
+       Ash "{cps=55}{b}-A COUPLE!{/b}{/cps}"
+       
+       centered "{cps=24}Miho wheezes with laughter the entire way down the street.{/cps}"
+
+    elif walkplan == "behind":
+       
+       show ash normal at left with dissolve
+       show jess normal at jess_pos with dissolve
+
+       Ash "{cps=24}Okay. Quietly. Respectfully. Several steps behind.{/cps}"
+       
+       centered "{cps=24}Jess glances back over her shoulder. Just once.{/cps}"
+
+       show jess pout at jess_pos
+
+       centered "{cps=24}Then again, thirty seconds later.{/cps}"
+
+       centered "{cps=24}And again.{/cps}"
+
+       Ash "{cps=24}Is something wrong?{/cps}"
+
+       G1 "{cps=24}I am merely checking my six. It has nothing to do with you.{/cps}"
+
+       Ash "{cps=24}You're checking your six every thirty seconds?{/cps}"
+
+       G1 "{cps=24}It is a sensible security protocol!{/cps}"
+
+       $ G1Affection += 1
+
+    else:
+
+       scene bg apcm with fade
+
+       show ash smile at left with dissolve
+       show miho openblush at miho_pos with dissolve
+
+       M1 "{cps=24}Konbini melon bread! The first rule of orientation day is to have melon bread!{/cps}"
+
+       Ash "{cps=24}I like this rule.{/cps}"
+
+       show jess smug at jess_pos with dissolve
+
+       G1 "{cps=24}What a coincidence. I too happened to be passing by the konbini this early.{/cps}"
+
+       show miho smileblush at miho_pos
+
+       M1 "{cps=24}You were literally behind us the entire walk.{/cps}"
+
+       show jess angry at jess_pos
+
+       G1 "{cps=24}I was {i}independently{/i} early!{/cps}"
+
+       centered "{cps=24}Miho hands her a cream bun. Jess takes it with the dignity of a head of state accepting a treaty.{/cps}"
+
+       $ G1Interest += 1
+
+       scene bg acad with fade
+
+       show ash surprised at left with dissolve
+
+       play audio "audio/packstation.mp3" volume 0.3
+
+       SW "{cps=37}Is that her? The one from the news?{/cps}"
+
+       SM "{cps=37}Dude, her dad owns half the harbor district.{/cps}"
+
+       show jess shocked at jess_pos with dissolve
+
+       G1  "{cps=24}...Do not look at them. keep walking.{/cps}"
+
+       Ash "{cps=24}Are you okay?{/cps}"
+
+       G1 "{cps=24}I am {b}fine{/b}.{/cps}"
+
+       centered "{cps=24}Two men in dark suits stand at the gate. They bow. Not to Jess.{/cps}"
+
+       show miho frown at miho_pos with dissolve
 
 
 
 
-
-
-
+centered "DEMO END"
 
 "Temporary Credits: https://mochikuro.itch.io/visual-novel-character-sprite-p01 For Mio"
 "https://sutemo.itch.io/ for Both Ash and jess"

@@ -3914,6 +3914,9 @@ label tuesday_morning:
 
        show miho frown at miho_pos with dissolve
 
+
+
+
 centered "DEMO END"
 
 "Temporary Credits: https://mochikuro.itch.io/visual-novel-character-sprite-p01 For Mio"

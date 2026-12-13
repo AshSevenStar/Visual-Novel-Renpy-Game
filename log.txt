@@ -1,27 +1,45 @@
-2026-12-06 21:14:54 UTC
+2026-12-11 07:41:33 UTC
 Windows-11-10.0.26300-SP0
 Ren'Py 8.6.2.26112614
 
-Early init took 75 ms
-Loading error handling took 27 ms
-Loading script took 96 ms
-Loading save slot metadata took 34 ms
-Loading persistent took 1 ms
-Running init code took 39 ms
-Loading analysis data took 4 ms
+Early init took 73 ms
+Loading error handling took 24 ms
+Loading script took 93 ms
+Loading save slot metadata took 29 ms
+Loading persistent took 0 ms
+Running init code took 40 ms
+Loading analysis data took 3 ms
 Analyze and compile ATL took 5 ms
-Reloading save slot metadata took 22 ms
-Dump and make backups took 40 ms
+Reloading save slot metadata took 14 ms
+Dump and make backups took 37 ms
 Cleaning cache took 0 ms
-Making clean stores took 1 ms
+Making clean stores took 0 ms
 Initial gc took 33 ms
 nvdrs: Loaded, about to disable thread optimizations.
 nvdrs: Disabled thread optimizations.
-Creating interface object took 272 ms
+Creating interface object took 257 ms
 Init translation took 0 ms
 Cleaning stores took 0 ms
 Load screen analysis took 8 ms
-Analyze screens took 1 ms
+Analyze screens took 0 ms
 Save screen analysis took 0 ms
 Save pyanalysis took 0 ms
 Save bytecode took 0 ms
+Running _start took 1 ms
+Interface start took 541 ms
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 3840, 2160)
+swap interval: 1 frames
+Requesting OpenGL 3.3.
+Windowed mode.
+Vendor: 'NVIDIA Corporation'
+Renderer: 'Quadro T2000/PCIe/SSE2'
+Version: '4.6.0 NVIDIA 621.40'
+Shading language version: '4.60 NVIDIA'
+Display Info: <Info({'bitsize': 32, 'bytesize': 4, 'masks': (16711680, 65280, 255, 0), 'shifts': (16, 8, 0, 0), 'losses': (0, 0, 0, 8), 'current_w': 3840, 'current_h': 2160, 'refresh_rate': 60.0, 'hw': False, 'wm': True, 'video_mem': 268435456, 'blit_hw': False, 'blit_hw_CC': False, 'blit_hw_A': False, 'blit_sw': False, 'blit_sw_CC': False, 'blit_sw_A': False})>
+Emitting shaders as GLSL 330.
+Screen sizes: virtual=(1920, 1080) physical=(3840, 1984) drawable=(3840, 1984)
+Maximum texture size: 4096x4096
+Screen sizes: virtual=(1920, 1080) physical=(3840, 1984) drawable=(3840, 1984)
+Maximum texture size: 4096x4096
