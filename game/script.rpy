@@ -4419,6 +4419,10 @@ label tuesday_morning:
 
       G1 "{cps=24} Preposterous. XY Academy does not hide facilities behind-{/cps}"
 
+
+
+
+
       centered "{cps=24} A sharp whistle cuts through the chatter near the courtyard fountain.{/cps}"
 
       SM "{cps=24}\"Attention , incomimg students! club and activity registration is open along the west colonnade until noon!\{/cps}"
@@ -4550,9 +4554,87 @@ label tuesday_morning:
 
       show jess noraml at jess pos with dissolves 
 
-      M1 "{}"
+      M1 "{cps=24}whew ... my feet are killing me. half the clubs had sign-up sheets longer than my arm!{/cps}"
+
+      G1 "{cps=24} most of them are vanity projects for the students trying to pad their resumes.{/cps}"
+
+      extend "\n{cps=24} though... the culinary room did have a rather impressive display.{/cps}"
+
+      show ash smirks at left with dissolve
+
+      Ash "{cps=24} high praise comimng from someone who critiqued my pasta sauce like a food critic.{/cps}"
+
+      G1  "{cps=24} i was stating objectives facts .{/cps}"
+
+      play audio "audio/Metaalert.mp3" volume 0.7.
+
+      centered "{cps=24} A dull , metalic thud echoes from the stairwell door down the hall-followed by a faint . rhythmic scraping sound.{/cps}"
+
+      show ash suprised at left with dissolve
+
+      show miho frown at miho pos with dissolve
+
+      show jess shocked at jess pos  with dissolve
+
+      Ash "{cps=24}...did you hear that?{/cps}"
+
+      G1 "{cps=24} that was not a normal maintenance sound.{/cps}"
+
+      M1 "{cps=24} should we ...go look? or pretend we didn't hear it and get lunch "{/cps}"
+
+      centered "{cps=24} before anyone can answer, the stairwell door creaks open a crack-and [catname] slips out, fur puffed up,tai; swishing low.{/cps}"
+
+      play audio "audio/meow.mp3" volume 1
+
+      G1 "{CPS=24} [catname]?! what were you doing in there?{/cps}"
+
+      centered "{cps=24} from the dim gap behind the door , a pale hand pushes a folded slip of paper across the threshold."{cps}"
+
+      show k sad: 
+        xpos 0.72  xanchor 1.0
+        yalign 1
+        yoffset 700
+        with dissolve
+
+        k "{cps=24}roomates shouidn't keep secrets from each other.{/cps}"
+        extend "\{cps=24}Especially when the building was built on top of an old archive .{/cps}"
+
+        Ash "{sps=24}Mio ! What's going on in there ?{/cps}"
+
+        show K talkcry :
+        xpos 0 .72 xanchor 1 .0k G1got on in the train ,Ash .{/cps}"
+    extend "\n{cps=24}You just finaliy noticed the door .{/cps}"
+
+    centered "{cps=24} the door clicks shut before Ash can reach it .{/cps}"
+
+              show jess angry at jess pos with dissolve
+              show miho open at miho pos with dissolve
+
+             G1 "{cps=24} This 'Annex-04' business... it's starting to feel less 
+             like a clerical error and more like a trap.{/cps}"
+
+             M1 "{cps=24}A trap ? ! no way ! My dad wouldn't put us in a haunted or
+             sketchy place !{/cps}"
+             extend "\n{cps=24}...would he ?{/cps}"
+
+             show ash normal at left with dissolve
+
+             Ash "{cps=24}Well, whatever's going on , we 're aii stuck in the same
+             appartment .{/cps}"
+              extend "\n{cps=24}Might as wellface it together instesd of 
+              paniking in separate rooms .{/cps}"
+
+              show jess pout at jess pos with dissolve
+
+              G1 "{cps=24}hmph .Bold words from a commoner .{/cps}"
+              extend "\n{cps=24}...Fine. let 's head back to Apartment 4 and
+              read that note properly.{/cps}"
+
+              scene black with fade 
 
 
+
+      
 
 
 
@@ -4582,8 +4664,7 @@ label tuesday_morning:
 
       
     
-    
-
+    .
  
 
 centered "DEMO END"
