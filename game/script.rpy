@@ -4514,31 +4514,185 @@ label choice14common:
 
     centered "{cps=24}End of Chapter 2 — \"Compatibility Error\"{/cps}"
 
- 
+    label chapter4_start:
 
+    centered "{cps=24}{b}Chapter 4 — \"Sub-Level 02\"{/b}{/cps}"
 
+    scene bg acadhall with fade
 
+    show ash normal at left with dissolve
+    show miho frown at miho_pos with dissolve
+    show jess normal at jess_pos with dissolve
 
-     
+    centered "{cps=24}The concrete stairwell spirals downward—far deeper than a four-story dorm should ever reach.{/cps}"
 
+    M1 "{cps=24}Okay, seriously... we've been walking down for two minutes. Where are we, the subway line?{/cps}"
 
-     
+    G1 "{cps=24}Keep your voice down. Concrete carries sound.{/cps}"
 
+    show ash weirded at left with dissolve
 
+    Ash "{cps=24}And keep your hands off the walls. Half these pipes look older than the academy.{/cps}"
 
-    
+    play audio "audio/fastwhoosh.mp3" volume 0.5
 
+    show k normal:
+        xpos 0.72 xanchor 1.0
+        yalign 1
+        yoffset 700
+    with dissolve
 
-    
+    k "{cps=24}Thirty-seven years older, actually.{/cps}"
+    extend "\n{cps=24}Before XY Academy was built, this whole block was a private research annex.{/cps}"
 
-      
-    
+    show jess shocked at jess_pos with dissolve
 
+    G1 "{cps=24}A research annex? Under an educational trust?{/cps}{w=0.75}{nw}"
+    extend "\n{cps=24}My father's company audits half the harbor district—there is no record of an annex here.{/cps}"
 
-      
+    show k talk:
+        xpos 0.72 xanchor 1.0
+        yalign 1
+        yoffset 700
 
-      
-    
+    k "{cps=24}That's because someone paid a lot of money to erase the blueprint.{/cps}"
+    extend "\n{cps=24}And someone else—{i}Haruno{/i}—paid to keep the doors locked.{/cps}"
+
+    show miho openblush at miho_pos with dissolve
+
+    M1 "{cps=37}Hey! Don't look at me! I didn't even know we owned a basement!{/cps}"
+
+    centered "{cps=24}At the bottom of the stairs, a heavy glass partition separates the stairwell from a long, dimly lit archive room.{/cps}"
+    extend "\n{cps=24}Rows of dormant server racks line the walls, one terminal still glowing with a pale green cursor.{/cps}"
+
+    show ash surprised at left with dissolve
+
+    Ash "{cps=24}Wait... that monitor's on.{/cps}"
+
+    centered "{cps=24}Across the glass, reflected in the green glow, three names sit frozen in a residential log:{/cps}"
+    extend "\n{cps=24}{b}SLOT 01: ASH // SLOT 02: HARUNO, MIHO // SLOT 03: JESS // SLOT 04: 0_Null-z-003 [LOCKED]{/b}{/cps}"
+
+    show jess angry at jess_pos with dissolve
+
+    G1 "{cps=24}Why is my full surname omitted while Miho's is listed?{/cps}"
+    extend "\n{cps=24}And what in heaven's name is '0_Null-z-003'?!{/cps}"
+
+    show k sad:
+        xpos 0.72 xanchor 1.0
+        yalign 1
+        yoffset 700
+
+    k "{cps=24}That's me when the system forgets to render my name.{/cps}"
+
+    Ash "{cps=24}...Mio. When you said 'Don't lose it again' last night—what did you mean?{/cps}"
+
+    show k veye:
+        xpos 0.72 xanchor 1.0
+        yalign 1
+        yoffset 700
+
+    k "{cps=24}Every semester, Apartment 4 gets a new group of students.{/cps}"
+    extend "\n{cps=24}Most of them get scared by the noise, request a transfer, and forget the fourth landing ever existed.{/cps}"
+
+    show k smile:
+        xpos 0.72 xanchor 1.0
+        yalign 1
+        yoffset 700
+
+    k "{cps=24}You're the first one who actually came down here with backup.{/cps}"
+
+    menu:
+        "Step up to the terminal and check the 'Compatibility Algorithm' files":
+            jump choice15terminal
+        "Ask Mio why she stays down here instead of living upstairs normally":
+            jump choice15mio
+        "Tell Jess and Miho we should copy the logs and leave before anyone notices":
+            jump choice15leave
+
+label choice15terminal:
+
+    $ pillsecret = True
+    $ G1Interest += 1
+
+    centered "{cps=24}Ash taps the spacebar. A single diagnostic window pops open—showing heart-rate baselines, stress thresholds, and a timestamp from three years ago.{/cps}"
+
+    Ash "{cps=24}Three years ago...? That's from before I even applied to XY Academy.{/cps}"
+
+    show jess shocked at jess_pos with dissolve
+
+    G1 "{cps=24}Whoever built this algorithm was profiling us long before enrollment.{/cps}"
+
+    jump choice15common
+
+label choice15mio:
+
+    $ M1Trust += 1
+    $ G1Affection += 1
+
+    show ash normal at left with dissolve
+
+    Ash "{cps=24}Forget the servers for a second. Why are you stuck down here, Mio?{/cps}"
+    extend "\n{cps=24}You're listed as Slot 04—you belong upstairs with us.{/cps}"
+
+    show k flustered:
+        xpos 0.72 xanchor 1.0
+        yalign 1
+        yoffset 700
+
+    k "{cps=24}...Nobody's ever said it like that before.{/cps}"
+
+    show miho smile at miho_pos with dissolve
+
+    M1 "{cps=24}He's right! You already stole his bed once, might as well claim a real room properly!{/cps}"
+
+    jump choice15common
+
+label choice15leave:
+
+    $ G1Respect += 1
+    $ M1Affection += 1
+
+    show ash normal at left with dissolve
+
+    Ash "{cps=24}We've seen enough to know Apartment 4 isn't a normal dorm.{/cps}"
+    extend "\n{cps=24}Let's snap a photo of the screen and get back upstairs before security does rounds.{/cps}"
+
+    show jess smug at jess_pos with dissolve
+
+    G1 "{cps=24}Finally, a sensible tactical retreat.{/cps}"
+
+    jump choice15common
+
+label choice15common:
+
+    play audio "audio/MetalAlert.mp3" volume 0.9
+
+    centered "{cps=24}Suddenly, the overhead fluorescent tubes flicker—and a heavy magnetic bolt slams shut on the stairwell door behind them.{/cps}"
+
+    show ash surprised at left with Shake((0.5, 1.0, 0.5, 1.0), 0.7, dist=14)
+    show miho open at miho_pos with dissolve
+    show jess angry at jess_pos with dissolve
+
+    M1 "{cps=55}THE DOOR JUST LOCKED!{/cps}"
+
+    G1 "{cps=44}WHO IS THERE?! SHOW YOURSELF!{/cps}"
+
+    centered "{cps=24}From the shadows behind the last server rack, a soft, familiar chime rings out—followed by the sound of polished dress shoes.{/cps}"
+
+    SM "{cps=24}\"Fascinating. The variables weren't supposed to enter Sub-Level 02 until Friday.\" {/cps}"
+
+    show k sus:
+        xpos 0.72 xanchor 1.0
+        yalign 1
+        yoffset 700
+
+    k "{cps=24}...Uh-oh. That's the Dormitory Proctor.{/cps}"
+
+    Ash "{cps=24}Everyone behind me. Now.{/cps}"
+
+    scene black with fade
+
+    centered "{cps=24}End of Chapter 4 — \"Sub-Level 02\"{/cps}"
 
  
 
