@@ -4570,7 +4570,7 @@ label choice14common:
     Ash "{cps=24}Wait... that monitor's on.{/cps}"
 
     centered "{cps=24}Across the glass, reflected in the green glow, three names sit frozen in a residential log:{/cps}"
-    extend "\n{cps=24}{b}SLOT 01: ASH // SLOT 02: HARUNO, MIHO // SLOT 03: JESS // SLOT 04: 0_Null-z-003 [LOCKED]{/b}{/cps}"
+    extend "\n{cps=24}{b}SLOT 01: ASH // SLOT 02: HARUNO, MIHO // SLOT 03: JESS // SLOT 04: 0_Null-z-003 \[LOCKED\]{/b}{/cps}"
 
     show jess angry at jess_pos with dissolve
 
@@ -4694,7 +4694,7 @@ label choice15common:
 
     centered "{cps=24}End of Chapter 4 — \"Sub-Level 02\"{/cps}"
 
- 
+
 
 centered "DEMO END"
 

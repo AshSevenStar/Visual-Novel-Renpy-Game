@@ -1,23 +1,58 @@
 ﻿I'm sorry, but an uncaught exception occurred.
 
 While running game code:
-  File "game/script.rpy", line 3954, in script
-    jump choice4fair
-renpy.script.LabelNotFound: could not find label 'choice4fair'. Did you mean: 'choice12fair'?
+  File "game/script.rpy", line 4573, in script
+    extend "\n{cps=24}{b}SLOT 01: ASH // SLOT 02: HARUNO, MIHO // SLOT 03: JESS // SLOT 04: 0_Null-z-003 /[LOCKED/]{/b}{/cps}"
+  File "<none>", line 1
+    LOCKED/
+SyntaxError: invalid syntax
 
 -- Full Traceback ------------------------------------------------------------
 
 Traceback (most recent call last):
-  File "game/script.rpy", line 3954, in script
-    jump choice4fair
-  File "renpy/ast.py", line 1999, in execute
-    rv = renpy.game.script.lookup(target)
-         ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
-  File "renpy/script.py", line 1170, in lookup
-    raise LabelNotFound(original)
-renpy.script.LabelNotFound: could not find label 'choice4fair'. Did you mean: 'choice12fair'?
+  File "game/script.rpy", line 4573, in script
+    extend "\n{cps=24}{b}SLOT 01: ASH // SLOT 02: HARUNO, MIHO // SLOT 03: JESS // SLOT 04: 0_Null-z-003 /[LOCKED/]{/b}{/cps}"
+  File "renpy/ast.py", line 2996, in execute
+    Say.execute(self)
+    ~~~~~~~~~~~^^^^^^
+  File "renpy/ast.py", line 1023, in execute
+    renpy.exports.say(who, what, *args, **kwargs)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "renpy/exports/sayexports.py", line 138, in say
+    who(what, *args, **kwargs)
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "renpy/common/00library.rpy", line 218, in __call__
+    renpy.exports.say(who, what, *args, **kw)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "renpy/exports/sayexports.py", line 138, in say
+    who(what, *args, **kwargs)
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "renpy/character.py", line 1579, in __call__
+    what = self.prefix_suffix("what", self.what_prefix, what, self.what_suffix)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "renpy/character.py", line 1490, in prefix_suffix
+    return sub(prefix) + sub(body, translate=not renpy.game.context().translated) + sub(suffix)
+                         ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^              
+  File "renpy/character.py", line 1469, in sub
+    return renpy.substitutions.substitute(s, scope=scope, force=force, translate=translate)[0]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^   
+  File "renpy/substitutions.py", line 388, in substitute
+    s = interpolate(s, variables)
+        ~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "renpy/substitutions.py", line 92, in interpolate
+    value = renpy.python.py_eval(code, {}, scope)
+            ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "renpy/python.py", line 1292, in py_eval
+    code = py_compile(code, "eval")
+           ~~~~~~~~~~^^^^^^^^^^^^^^
+  File "renpy/python.py", line 1184, in py_compile
+    tree = compile(source, filename, py_mode, ast.PyCF_ONLY_AST | flags, True)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<none>", line 1
+    LOCKED/
+SyntaxError: invalid syntax
 
 Windows-11-10.0.26300-SP0 AMD64
 Ren'Py 8.6.2.26112614
 Inverted skies 1.0
-Mon Dec 14 01:55:11 2026
+Mon Dec 14 11:54:11 2026
