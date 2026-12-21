@@ -1,4 +1,4 @@
-﻿# The script of the game goes in this file.
+# The script of the game goes in this file.
 
 # Declare characters used by this game. The color argument colorizes the
 # name of the character.
@@ -4384,7 +4384,7 @@ label choice13common:
 
     show jess shocked at jess_pos with dissolve
 
- G1 "{cps=24}...Do not look at them. Keep walking.{/cps}"
+    G1 "{cps=24}...Do not look at them. Keep walking.{/cps}"
 
     Ash "{cps=24}Are you okay?{/cps}"
 
@@ -4862,172 +4862,13 @@ label choice16common:
 
     k "{cps=24}Together. That's the only way it was ever going to open.{/cps}"
 
-    # ---------------- the descent ----------------
+    jump chapter3_descent
 
-    scene bg stairwell with fade
+# (old Sub-Level 02 / Proctor section removed; story continues in the part below)
 
-    show ash normal at left with dissolve
-    show miho frown at miho_pos with dissolve
-    show jess normal at jess_pos with dissolve
+label demo_end:
 
-    centered "{cps=24}The concrete stairwell spirals downward—far deeper than a four-story dormitory should ever reach.{/cps}"
-
-    M1 "{cps=24}Okay, seriously... we've been walking down for two minutes. Where are we, the subway line?{/cps}"
-
-    G1 "{cps=24}Keep your voice down. Concrete carries sound.{/cps}"
-
-    show ash weirded at left with dissolve
-
-    Ash "{cps=24}And keep your hands off the walls. Half these pipes look older than the building.{/cps}"
-
-    play audio "audio/fastwhoosh.mp3" volume 0.5
-
-    show k normal at k_right with dissolve
-
-    k "{cps=24}Thirty-seven years older, actually.{/cps}"
-    extend "\n{cps=24}Before the Allotment turned this block into a dormitory, it was a private research annex.{/cps}"
-
-    show jess shocked at jess_pos with dissolve
-
-    G1 "{cps=24}A research annex? Under a dormitory?{/cps}{w=0.75}{nw}"
-    extend "\n{cps=24}My father's company audits half the harbor district—there is no record of an annex here.{/cps}"
-
-    G1 "{cps=24}...And yet the door took my key.{/cps}"
-
-    show k talk at k_right
-
-    k "{cps=24}That's because someone paid a lot of money to erase the blueprint.{/cps}"
-    extend "\n{cps=24}And someone else—{i}Haruno{/i}—paid to keep the doors locked.{/cps}"
-
-    show miho openblush at miho_pos with dissolve
-
-    M1 "{cps=37}Hey! Don't look at me! I didn't even know we owned a basement!{/cps}"
-
-    centered "{cps=24}At the bottom of the stairs, a heavy glass partition separates the stairwell from a long, dimly lit archive room.{/cps}"
-    extend "\n{cps=24}Rows of dormant server racks line the walls, one terminal still glowing with a pale green cursor.{/cps}"
-
-    show ash surprised at left with dissolve
-
-    Ash "{cps=24}Wait... that monitor's on.{/cps}"
-
-    centered "{cps=24}Across the glass, reflected in the green glow, a residential log sits frozen:{/cps}"
-    extend "\n{cps=24}{b}SLOT 01: ASH // SLOT 02: HARUNO, MIHO // SLOT 03: JESS // SLOT 04: 0_Null-z-003 [[LOCKED] // SLOT 05: [[PENDING] // SLOT 06: [[PENDING]{/b}{/cps}"
-
-    show jess angry at jess_pos with dissolve
-
-    G1 "{cps=24}Why is my full surname omitted while Miho's is listed?{/cps}"
-    extend "\n{cps=24}And what in heaven's name is '0_Null-z-003'?!{/cps}"
-
-    show k sad at k_right
-
-    k "{cps=24}That's me when the system forgets to render my name.{/cps}"
-
-    show miho frown at miho_pos with dissolve
-
-    M1 "{cps=24}Five and six... those are our other two roommates, aren't they? Why do they say 'pending'?{/cps}"
-
-    k "{cps=24}...Because they haven't been chosen yet.{/cps}"
-
-    Ash "{cps=24}...Mio. Last night you said 'Don't lose it. again.' What did you mean?{/cps}"
-
-    show k veye at k_right
-
-    k "{cps=24}Every season, Apartment 4 gets a new group of tenants.{/cps}"
-    extend "\n{cps=24}Most of them get scared by the noise, request a transfer, and forget the fourth landing ever existed.{/cps}"
-
-    show k smile at k_right
-
-    k "{cps=24}You're the first ones who actually came down here with backup.{/cps}"
-
-    menu:
-        "Step up to the terminal and check the 'Compatibility Algorithm' files":
-            jump choice17terminal
-        "Ask Mio why she belongs down here instead of upstairs":
-            jump choice17mio
-        "Tell Jess and Miho to copy the logs and leave before anyone notices":
-            jump choice17leave
-
-label choice17terminal:
-
-    $ pillsecret = True
-    $ G1Interest += 1
-
-    centered "{cps=24}Ash taps the spacebar. A single diagnostic window pops open—showing heart-rate baselines, stress thresholds, and a timestamp from three years ago.{/cps}"
-
-    Ash "{cps=24}Three years ago...? That's from before I even applied for the scholarship.{/cps}"
-
-    show jess shocked at jess_pos with dissolve
-
-    G1 "{cps=24}Whoever built this algorithm was profiling us long before placement.{/cps}"
-
-    jump choice17common
-
-label choice17mio:
-
-    $ M1Trust += 1
-    $ G1Affection += 1
-
-    show ash normal at left with dissolve
-
-    Ash "{cps=24}Forget the servers for a second. Why would you belong down here?{/cps}"
-    extend "\n{cps=24}You're listed as Slot 04. There are three empty rooms upstairs. Pick one.{/cps}"
-
-    show k flustered at k_right
-
-    k "{cps=24}...Nobody's ever said it like that before.{/cps}"
-
-    show miho smile at miho_pos with dissolve
-
-    M1 "{cps=24}He's right! You already stole his bed once, so you might as well claim a real room properly!{/cps}"
-
-    jump choice17common
-
-label choice17leave:
-
-    $ G1Respect += 1
-    $ M1Affection += 1
-
-    show ash normal at left with dissolve
-
-    Ash "{cps=24}We've seen enough to know Apartment 4 isn't a normal dormitory.{/cps}"
-    extend "\n{cps=24}Let's snap a photo of the screen and get back upstairs before anyone notices we're here.{/cps}"
-
-    show jess smug at jess_pos with dissolve
-
-    G1 "{cps=24}Finally, a sensible tactical retreat.{/cps}"
-
-    jump choice17common
-
-label choice17common:
-
-    play audio "audio/MetalAlert.mp3" volume 0.9
-
-    centered "{cps=24}Suddenly, the overhead fluorescent tubes flicker—and a heavy magnetic bolt slams shut on the stairwell door behind them.{/cps}"
-
-    show ash surprised at left with Shake((0.5, 1.0, 0.5, 1.0), 0.7, dist=14)
-    show miho open at miho_pos with dissolve
-    show jess angry at jess_pos with dissolve
-
-    M1 "{cps=55}THE DOOR JUST LOCKED!{/cps}"
-
-    G1 "{cps=44}WHO IS THERE?! SHOW YOURSELF!{/cps}"
-
-    centered "{cps=24}From the shadows behind the last server rack, a soft, familiar chime rings out—followed by the sound of polished dress shoes.{/cps}"
-
-    SM "{cps=24}\"Fascinating. The variables weren't supposed to enter Sub-Level 02 until Friday.\"{/cps}"
-
-    show k sus at k_right
-
-    k "{cps=24}...Uh-oh. That's the Dormitory Proctor.{/cps}"
-
-    Ash "{cps=24}Everyone behind me. Now.{/cps}"
-
-    scene black with fade
-
-    centered "{cps=24}End of Chapter 3 — \"Sub-Level 02\"{/cps}"
-
-
-centered "DEMO END"
+    centered "DEMO END"
 
 "Temporary Credits: https://mochikuro.itch.io/visual-novel-character-sprite-p01 For Mio"
 "https://sutemo.itch.io/ for Both Ash and jess"
@@ -5038,6 +4879,8 @@ centered "DEMO END"
 "All assets used are either copyright free, have a lenient creativecommons license that allows for commercial use, or a fairuse policy"
 
 
+
+return
 
 #add soundeffects
 #add music
@@ -5050,4 +4893,1049 @@ centered "DEMO END"
 #Make things more spicy and surprising.
 
 
- 
+# =====================================================================
+#  CONTINUATION: chapter 3 ending, chapters 4 and 5, effects, journal
+# =====================================================================
+
+default wish_door = True
+default wish_name = False
+default wish_remember = False
+default lantern_choice = "none"
+default stall_choice = "none"
+default tag_bond = 0
+
+# ---------------------------------------------------------------------
+#  HELPERS
+# ---------------------------------------------------------------------
+init python:
+    import math
+
+    def bump(stat, amt=1, who=None):
+        # change a relationship stat and show a small toast
+        setattr(renpy.store, stat, getattr(renpy.store, stat) + amt)
+        if who:
+            renpy.notify(who + " will remember that.")
+
+    config.overlay_screens.append("quick_hud")
+
+define povA = Character(None, what_color="#cfe3ff", what_italic=True)
+define povJ = Character(None, what_color="#f5d78a", what_italic=True)
+define povM = Character(None, what_color="#ffc2dd", what_italic=True)
+define povK = Character(None, what_color="#e8dcc8", what_italic=True)
+
+define whiteflash = Fade(.1, 0.0, .8, color="#ffffff")
+define warmflash = Fade(.1, 0.0, 1.0, color="#ffd9a0")
+define slowfade = Fade(1.0, .6, 1.0)
+
+# ---------------------------------------------------------------------
+#  IMAGES AND PARTICLES
+# ---------------------------------------------------------------------
+image fx_glow = "images/fx/glow.png"
+image ray_fx = Transform("images/fx/ray.png", alpha=.4)
+
+image bg lantern = Transform("images/fx/bg_lantern.png", xysize=(config.screen_width, config.screen_height))
+image bg roof = Transform("images/fx/bg_roof.png", xysize=(config.screen_width, config.screen_height))
+image bg festival = Transform("images/fx/bg_festival.png", xysize=(config.screen_width, config.screen_height))
+
+image snow_fx = SnowBlossom("images/fx/dot.png", count=70, border=40, xspeed=(-25, 25), yspeed=(70, 150), start=0, fast=True)
+image dust_fx = SnowBlossom(Transform("images/fx/dot.png", zoom=.5, alpha=.5), count=25, border=40, xspeed=(-6, 6), yspeed=(4, 14), start=0, fast=True)
+image bokeh_fx = SnowBlossom(Transform("images/fx/glow.png", zoom=.35, alpha=.3), count=18, border=100, xspeed=(-10, 10), yspeed=(-22, -8), start=0, fast=True)
+image lantern_fx = SnowBlossom(Transform("images/fx/glow.png", zoom=.22, matrixcolor=TintMatrix("#ffa94d")), count=16, border=120, xspeed=(-8, 8), yspeed=(-70, -30), start=0, fast=True)
+
+# ---------------------------------------------------------------------
+#  TRANSFORMS
+# ---------------------------------------------------------------------
+transform soft_in:
+    on show:
+        alpha 0.0
+        ease .8 alpha 1.0
+    on hide:
+        ease .6 alpha 0.0
+
+transform bar_top(h):
+    on show:
+        yoffset -h
+        ease .7 yoffset 0
+    on hide:
+        ease .5 yoffset -h
+
+transform bar_bot(h):
+    on show:
+        yoffset h
+        ease .7 yoffset 0
+    on hide:
+        ease .5 yoffset h
+
+transform card_in(d=0.0):
+    alpha 0.0 yoffset 24
+    pause d
+    ease .8 alpha 1.0 yoffset 0
+
+transform line_grow:
+    xzoom 0.0
+    pause 1.0
+    ease .8 xzoom 1.0
+
+transform ray_sway:
+    xpos .65 alpha .25
+    ease 5.0 alpha .5
+    ease 5.0 alpha .25
+    repeat
+
+# whole-scene camera moves (use with the camera statement)
+transform heartbeat:
+    align (.5, .5)
+    zoom 1.0
+    ease .12 zoom 1.035
+    ease .18 zoom 1.0
+    pause .10
+    ease .10 zoom 1.025
+    ease .40 zoom 1.0
+    pause .6
+    repeat
+
+transform cam_push:
+    align (.5, .5)
+    zoom 1.0
+    ease 8.0 zoom 1.10
+
+transform cam_drift:
+    align (.5, .5)
+    zoom 1.05
+    xoffset -25
+    linear 14 xoffset 25
+    linear 14 xoffset -25
+    repeat
+
+transform cam_reset:
+    align (.5, .5)
+    ease 1.0 zoom 1.0 blur 0 xoffset 0 matrixcolor SaturationMatrix(1.0)*TintMatrix("#ffffff")
+
+# POV looks: each one is a camera "mood" for that character's thoughts
+transform cam_pov_ash:
+    align (.5, .5)
+    zoom 1.0 blur 0 matrixcolor SaturationMatrix(1.0)*TintMatrix("#ffffff")
+    ease 1.2 zoom 1.08 blur 4 matrixcolor SaturationMatrix(.6)*TintMatrix("#d6e2ff")
+
+transform cam_pov_jess:
+    align (.5, .5)
+    zoom 1.0 blur 0 matrixcolor SaturationMatrix(1.0)*TintMatrix("#ffffff")
+    ease 1.2 zoom 1.06 blur 2 matrixcolor SaturationMatrix(.85)*TintMatrix("#ffe8b8")
+
+transform cam_pov_miho:
+    align (.5, .5)
+    zoom 1.0 blur 0 matrixcolor SaturationMatrix(1.0)*TintMatrix("#ffffff")
+    ease 1.2 zoom 1.05 blur 3 matrixcolor SaturationMatrix(1.1)*TintMatrix("#ffd6e8")
+
+transform cam_pov_mio:
+    align (.5, .5)
+    zoom 1.0 blur 0 matrixcolor SaturationMatrix(1.0)*TintMatrix("#ffffff")
+    ease 1.5 zoom 1.04 blur 3 matrixcolor SaturationMatrix(.15)*TintMatrix("#e8dcc8")
+
+transform cam_color_return:
+    align (.5, .5)
+    zoom 1.04 blur 3 matrixcolor SaturationMatrix(.15)*TintMatrix("#e8dcc8")
+    ease 3.0 zoom 1.0 blur 0 matrixcolor SaturationMatrix(1.0)*TintMatrix("#ffffff")
+
+transform cam_dawn:
+    align (.5, .5)
+    zoom 1.03 matrixcolor SaturationMatrix(1.0)*TintMatrix("#ffffff")
+    ease 3.0 zoom 1.0 matrixcolor SaturationMatrix(1.05)*TintMatrix("#ffe2c0")
+
+# sprite effects (alpha only, so they stack with k_right, jess_pos, etc.)
+transform ghostly:
+    alpha .85
+    ease 2.2 alpha .6
+    ease 2.2 alpha .85
+    repeat
+
+transform ghost_fade:
+    ease 7.0 alpha .2
+
+transform ghost_return:
+    alpha .2
+    ease 2.5 alpha 1.0
+
+transform hop:
+    ease .12 yoffset -26
+    ease .12 yoffset 0
+
+# glow bursts and fireworks
+transform bloom(x=.5, y=.5, z=4.0, t=1.2):
+    xpos x ypos y anchor (.5, .5)
+    alpha 0.0 zoom .2
+    parallel:
+        ease .2 alpha .9
+        ease t alpha 0.0
+    parallel:
+        ease (t + .2) zoom z
+
+transform spark(x, y, dx, dy, col, t=1.5):
+    xpos x ypos y anchor (.5, .5)
+    xoffset 0 yoffset 0
+    alpha 0.0 zoom .10
+    matrixcolor TintMatrix(col)
+    parallel:
+        ease .12 alpha 1.0
+        ease t alpha 0.0
+    parallel:
+        ease t xoffset dx yoffset (dy + 70)
+
+label firework(x=.5, y=.3, col="#ffd27a"):
+    python:
+        for i in range(16):
+            a = math.pi * 2 * i / 16.0
+            renpy.show("fw%d" % i, what=Image("images/fx/glow.png"),
+                at_list=[spark(x, y, int(math.cos(a) * 240), int(math.sin(a) * 240), col)], zorder=60)
+    show fx_glow as fwcore at bloom(x, y, 5.0, 0.9)
+    return
+
+# ---------------------------------------------------------------------
+#  SCREENS
+# ---------------------------------------------------------------------
+screen vignette(a=.6):
+    zorder 90
+    add Transform("images/fx/vignette.png", xysize=(config.screen_width, config.screen_height), alpha=a) at soft_in
+
+screen letterbox(h=110):
+    zorder 95
+    frame:
+        background Solid("#000000")
+        xfill True
+        ysize h
+        yalign 0.0
+        padding (0, 0)
+        at bar_top(h)
+    frame:
+        background Solid("#000000")
+        xfill True
+        ysize h
+        yalign 1.0
+        padding (0, 0)
+        at bar_bot(h)
+
+screen phone_msg(sender, body):
+    zorder 80
+    frame at soft_in:
+        background Solid("#101820ee")
+        padding (28, 22)
+        align (.5, .3)
+        xsize 760
+        vbox:
+            spacing 8
+            text sender size 26 color "#8fb8ff"
+            text body size 34 color "#ffffff"
+
+screen chapter_card(num, title):
+    zorder 100
+    modal True
+    add Solid("#000000e6")
+    key "dismiss" action Return()
+    vbox:
+        align (.5, .5)
+        spacing 18
+        text "CHAPTER [num]" size 28 color "#f5bd02" xalign .5 at card_in(.2)
+        text "[title]" size 64 color "#f5f0e8" xalign .5 at card_in(.8)
+        add Solid("#f5bd02") xsize 240 ysize 3 xalign .5 at line_grow
+    timer 4.0 action Return()
+
+label chapter_card(num, title):
+    $ renpy.force_autosave(take_screenshot=False)
+    scene black with fade
+    call screen chapter_card(num, title)
+    return
+
+# quality of life: Journal (press J or click the corner button)
+screen quick_hud():
+    zorder 50
+    key "j" action ShowMenu("journal")
+    textbutton "Journal (J)":
+        align (.99, .01)
+        text_size 22
+        text_color "#ffffff90"
+        text_hover_color "#f5bd02"
+        action ShowMenu("journal")
+
+screen stat_row(lbl, val, col="#00A86B"):
+    hbox:
+        spacing 14
+        text lbl size 24 xsize 160 color "#dddddd"
+        bar:
+            value StaticValue(min(max(val, 0), 6), 6)
+            xsize 260
+            ysize 14
+            yalign .5
+            left_bar Solid(col)
+            right_bar Solid("#ffffff30")
+            thumb None
+
+screen journal():
+    tag menu
+    modal True
+    zorder 120
+    add Solid("#000000e0")
+    key "game_menu" action Return()
+    frame:
+        align (.5, .5)
+        background Solid("#14161cf5")
+        padding (48, 36)
+        vbox:
+            spacing 24
+            text "Journal" size 48 color "#f5bd02"
+            hbox:
+                spacing 90
+                vbox:
+                    spacing 8
+                    text "Jess" size 32 color "#00A86B"
+                    use stat_row("Affection", G1Affection)
+                    use stat_row("Trust", G1Trust)
+                    use stat_row("Respect", G1Respect)
+                    use stat_row("Interest", G1Interest)
+                vbox:
+                    spacing 8
+                    text "Miho" size 32 color "#ff9ccf"
+                    use stat_row("Affection", M1Affection, "#ff9ccf")
+                    use stat_row("Trust", M1Trust, "#ff9ccf")
+                    use stat_row("Respect", M1Respect, "#ff9ccf")
+            vbox:
+                spacing 6
+                text "Mio's three wishes" size 32 color "#e8dcc8"
+                text ("1. Go out the front door and see the sea" + (" - granted" if wish_door else "")) size 24 color "#dddddd"
+                text ("2. Hear someone say my name and mean it" + (" - granted" if wish_name else "")) size 24 color "#dddddd"
+                text ("3. Stay for Lantern Night with people who will remember me" + (" - granted" if wish_remember else "")) size 24 color "#dddddd"
+            textbutton "Close" action Return() text_size 28 text_hover_color "#f5bd02"
+
+
+# =====================================================================
+#  CHAPTER 3 (rewrite of the ending) - "The Fourth Landing"
+# =====================================================================
+label chapter3_descent:
+
+    $ Kname = "Mio"
+    play audio "audio/Door.mp3" volume 0.8
+
+    scene bg stairwell with slowfade
+    show dust_fx zorder 20
+    camera at cam_push
+
+    show ash normal at left with dissolve
+    show miho frown at miho_pos with dissolve
+    show jess normal at jess_pos with dissolve
+
+    centered "The stairs don't fall away into darkness. They curl down into amber light, as if someone is lighting paper lanterns one at a time, just ahead of their feet."
+
+    M1 "Okay. Okay okay okay. Is anyone else's heart doing a drum solo?"
+    G1 "Mine is performing a measured, dignified march."
+    Ash "You're strangling the banister."
+    G1 "That is the building shaking."
+
+    show k smile at k_right with dissolve
+
+    k "It isn't afraid of you. It's been waiting a long time."
+
+    scene bg lantern with warmflash
+    show bokeh_fx zorder 15
+    show ray_fx at ray_sway
+    camera at cam_reset
+
+    show ash surprised at left with dissolve
+    show miho openblush at miho_pos with dissolve
+    show jess shocked at jess_pos with dissolve
+
+    centered "At the bottom the stairs open into a low, round room that looks like the inside of a lantern. Hundreds of paper tags hang from strings overhead, turning slowly in a draft that isn't there."
+
+    centered "Six brass hooks run along the far wall, numbered in faded paint. Three already hold a silver tag. They were not there a moment ago."
+
+    show fx_glow as hk1 at bloom(.22, .5, 2.2, 2.4)
+    pause .4
+    show fx_glow as hk2 at bloom(.40, .5, 2.2, 2.4)
+    pause .4
+    show fx_glow as hk3 at bloom(.58, .5, 2.2, 2.4)
+    pause .8
+
+    Ash "That one says my name. Spelled right, even."
+    M1 "Mine has a tiny cat engraved in the corner! {i}Who told them about the cat?!{/i}"
+    G1 "Mine is spelled correctly. I find that deeply suspicious."
+
+    show jess smile2 at jess_pos with dissolve
+
+    G1 "...The engraving is rather well done."
+
+    show ash normal at left with dissolve
+
+    Ash "Hooks four, five and six are empty."
+
+    show k sad at k_right with dissolve
+
+    k "Four was always mine."
+
+    centered "Ash takes the silver tag from his pocket. Mio looks at it the way people look at a door they once walked out of."
+
+    k "If I hang it up, I might not get to be this. Out there. Walking around with you."
+
+    menu:
+        "Hold out the tag. \"You pick when.\"":
+            $ tag_bond += 1
+            $ bump("M1Trust", 1, "Miho")
+            Ash "We've got three days and nowhere to be. You pick when."
+            k "...That's the nicest thing anyone has said to a doorknob."
+        "Put your hand over hers and hang it up together":
+            $ tag_bond += 2
+            $ bump("G1Affection", 1, "Jess")
+            centered "Ash closes his hand around hers. It is cold, and then it isn't."
+            show jess shocked at jess_pos with dissolve
+            G1 "I am looking at the ceiling. The ceiling is very interesting."
+        "Say nothing and let her decide":
+            $ tag_bond += 1
+            $ bump("G1Respect", 1, "Jess")
+            centered "The room waits. Even the hanging tags stop turning."
+
+    show k smile at k_right with dissolve
+
+    centered "Mio hangs the tag on the fourth hook."
+
+    show fx_glow as hk4 at bloom(.76, .5, 6.0, 1.8)
+    with whiteflash
+    show k smile at k_right, ghost_return
+
+    centered "The whole room exhales. Every paper tag shivers at once, like leaves."
+
+    show miho smileblush at miho_pos with dissolve
+
+    M1 "Mio. You're {i}glowing{/i}."
+
+    show k flustered at k_right with dissolve
+
+    k "I'm {i}embarrassed{/i}. It's different. Probably."
+
+    # ---- the wish book ----
+    centered "Under the hooks, a tin box. Inside, a thick stack of notebooks tied with string, passed from tenant to tenant."
+
+    show miho open at miho_pos with dissolve
+
+    M1 "'Room 2: the radiator clanks. We named it Gerald.' 'Room 1: whoever lives in 3 snores like a kettle.'"
+
+    show k widesmile at k_right with dissolve
+
+    k "I wrote that one. Somebody else said it first, though. Somebody always says it first."
+
+    show ash weirded at left with dissolve
+
+    Ash "...Wait, I {i}do{/i} snore like a kettle."
+    G1 "Confirmed. I have heard it through two walls."
+
+    centered "The last page is in Mio's handwriting, and the ink is darker than the rest."
+
+    centered "{i}1. Go out the front door and see the sea with someone.{/i}"
+    extend "\n{i}2. Hear someone say my name and mean it.{/i}"
+    extend "\n{i}3. Stay for Lantern Night with people who will remember me in the morning.{/i}"
+
+    show miho frownblush at miho_pos with dissolve
+
+    M1 "...The first one's already crossed out."
+
+    show k smile at k_right with dissolve
+
+    k "You took me to the harbor. I counted the waves. There were four hundred and eleven."
+
+    show jess normal at jess_pos with dissolve
+
+    G1 "Three wishes. A modest, achievable ledger."
+    G1 "Do not mistake this for sympathy."
+
+    centered "She is mistaking it for sympathy. Her eyes are suspiciously bright."
+
+    show ash normal at left with dissolve
+
+    Ash "Mio. What are you? You don't have to answer."
+
+    show k sad at k_right with dissolve
+    camera at cam_pov_mio
+
+    k "I don't know. I remember Room 4. I remember every group that moved in. They stayed a few weeks and then they left, and every time one of them left, a little more of me went with them."
+
+    k "I think... I'm what a building remembers when it gets very lonely."
+
+    camera at cam_reset
+
+    show miho frownblush at miho_pos with dissolve
+    centered "Miho crosses the room and hugs her. Mio goes stiff, then wide-eyed. The hug is solid. It's {i}warm{/i}."
+
+    show jess angry at jess_pos with dissolve
+
+    G1 "I am not crying. Ladies compose themselves."
+    G1 "I am composing myself {i}vigorously{/i}."
+
+    menu:
+        "\"It's not a haunting. It's a roommate problem.\"":
+            $ bump("M1Affection", 1, "Miho")
+            show k widesmile at k_right with dissolve
+            k "...That is the best possible way to put it."
+        "\"Then you're not leaving. Not before we say so.\"":
+            $ bump("G1Interest", 1, "Jess")
+            show jess shocked at jess_pos with dissolve
+            G1 "He said {i}we{/i}. He included me in a {i}we{/i}."
+        "Pass her the handkerchief you were saving":
+            $ bump("M1Trust", 1, "Miho")
+            show k flustered at k_right with dissolve
+            k "...I don't remember the last time somebody lent me anything."
+
+    # ---- the orientation retcon, no school anywhere ----
+    show miho open at miho_pos with dissolve
+
+    M1 "Okay, but the envelope! 'Orientation at the Academy, Tuesday, 8 AM.' And the correction slip that moved it to Friday!"
+
+    show k talk at k_right with dissolve
+
+    k "I wrote those. I'm sorry. I wanted you downstairs before Friday, and 'orientation' was the only word I knew that makes people show up."
+
+    show jess smug at jess_pos with dissolve
+
+    G1 "Fraud. Elegant, but fraud."
+
+    k "The Academy is real. It's just asleep until April. Nobody has class this winter."
+
+    show ash smirk at left with dissolve
+
+    Ash "So we're not going to school at all."
+    M1 "A national holiday!"
+    G1 "A merciful bureaucracy."
+
+    show k smile at k_right with dissolve
+
+    k "Friday is Lantern Night. The Allotment has held it every winter since before I was here. Everyone writes a wish on a lantern and sends it up from the harbor steps."
+
+    k "That's wish three. I want to stay for it. If I disappear in the morning, I'd at least like it to be after I've seen it."
+
+    show ash normal at left with dissolve
+
+    Ash "You're not disappearing."
+    k "You can't promise that."
+    Ash "I can promise to be loud about it."
+
+    camera at cam_drift
+    centered "They stand under the turning tags, four people and a cat that has followed them down the stairs, and nobody says out loud that it already feels like home."
+
+    camera at cam_reset
+    hide dust_fx
+    hide bokeh_fx
+    jump chapter4_start
+
+
+# =====================================================================
+#  CHAPTER 4 - "Three Days of Paper"
+# =====================================================================
+label chapter4_start:
+
+    call chapter_card(4, "Three Days of Paper")
+
+    scene bg lrm with fade
+    show bokeh_fx zorder 15
+    show ash normal at left with dissolve
+    show miho openblush at miho_pos with dissolve
+    show jess angry at jess_pos with dissolve
+
+    M1 "Wednesday! Day one of the Great Lantern Initiative! I have paper. I have glue. I have a {i}spreadsheet{/i}."
+    G1 "I will not fold paper like a child."
+    M1 "It's a sacred tradition."
+    G1 "...Is it?"
+    M1 "Extremely."
+    G1 "...Hand me the cream-colored sheets."
+
+    show jess smug at jess_pos with dissolve
+    centered "Ten minutes later Jess has folded eleven flawless cranes and is critiquing everyone else's edges."
+
+    show k smile at k_right with dissolve
+
+    centered "Mio sits cross-legged on the rug, holding a pencil as if it might break. Nobody has ever asked her what she'd draw."
+
+    menu:
+        "Sit with Mio and help her design her lantern":
+            $ lantern_choice = "mio"
+            $ tag_bond += 1
+            show ash smile at left with dissolve
+            Ash "No rules. Just draw whatever you were never allowed to."
+            show k widesmile at k_right with dissolve
+            k "...A door. A very big door, standing open."
+        "Help Jess make her crane lantern perfect":
+            $ lantern_choice = "jess"
+            $ bump("G1Affection", 1, "Jess")
+            show jess shocked at jess_pos with dissolve
+            G1 "Your fold is crooked."
+            Ash "Then show me the right one."
+            G1 "...Give me your hands. No, {i}those{/i} fingers. There."
+        "Help Miho with her giant lantern that cannot possibly fit through the door":
+            $ lantern_choice = "miho"
+            $ bump("M1Affection", 1, "Miho")
+            show miho smileblush at miho_pos with dissolve
+            M1 "It's one meter wide. The door is only eighty centimeters."
+            Ash "We could always take the window."
+            M1 "That's why you're my favorite."
+
+    centered "Wednesday. Afternoon. Glue everywhere. The cat has become part of a lantern and refuses to be removed."
+
+    # ---------- Miho's POV ----------
+    scene bg lrd with slowfade
+    show bokeh_fx zorder 15
+    camera at cam_pov_miho
+    show screen letterbox
+
+    povM "Every door I've ever walked through had been opened by somebody else first."
+    povM "Today someone handed me a pot of glue and said, 'Don't ask the staff.'"
+    povM "I keep touching the little piece of sea glass on my bag strap, like checking a pulse."
+    povM "Friday is two days away. I know I'm supposed to be afraid of what comes after it."
+    povM "But the Allotment has my name on every paper in that building, and this is the first time it has ever felt like it's mine {i}on purpose{/i}."
+    povM "I want a boring, ordinary, glue-covered life here. I want to be bad at folding things, next to people who are bad at it too."
+
+    hide screen letterbox
+    camera at cam_reset
+    hide bokeh_fx
+
+    # ---------- Jess's POV ----------
+    scene bg lrnd with slowfade
+    camera at cam_pov_jess
+    show screen vignette(.5)
+
+    povJ "Eleven cranes. One hundred and twelve blouses. One jacket with a wrong button."
+    povJ "I count things when I am frightened. It is a family habit."
+
+    show screen phone_msg("Father", "Report. Daily. Your location and company.")
+    pause 2.0
+    povJ "Twenty-two days I have answered that message in a single word: 'Fine.'"
+    hide screen phone_msg
+
+    povJ "I type 'Fine.' I delete it. I type again."
+
+    show screen phone_msg("Jess", "I am folding paper and eating pastries. I have chosen my own jacket. Do not send men.")
+    pause 2.5
+    hide screen phone_msg
+
+    povJ "...Sent."
+    povJ "My hands are shaking. Nothing has ever felt this large and this small at the same time."
+
+    play audio "audio/Meow.mp3" volume .5
+
+    povJ "[catname] has followed me into the hall. Fine. I will allow it a role as witness."
+    povJ "There is a door at the end of the corridor with a light underneath it. A commoner's door."
+    povJ "I fold one last crane, the crooked one, and leave it on his doormat. It is not a gift. It is a... clerical receipt."
+
+    hide screen vignette
+    camera at cam_reset
+
+    # ---------- Thursday on the roof, Ash's POV ----------
+    scene bg roof with slowfade
+    show snow_fx zorder 20
+    camera at cam_pov_ash
+    show screen vignette(.55)
+
+    centered "Thursday. 5:40 PM. The roof."
+
+    povA "Somewhere around the second flight of stairs, I noticed that I had stopped counting the hours until the day ended."
+    povA "A kettle snore, a crooked paper crane, a girl who laughs like she's trying not to."
+    povA "I am not sure when I stopped being a husk. I only know that something in here is {i}loud{/i} now."
+
+    hide screen vignette
+    camera at cam_reset
+
+    show ash normal at left with dissolve
+    show jess normal at jess_pos with dissolve
+
+    centered "A string of dead paper-lanterns sags across the water tank. Ash on a ladder, Jess holding the ladder, with the posture of someone holding a diplomatic summit."
+
+    G1 "Your knot is wrong."
+    Ash "It's a knot. It holds the string."
+    G1 "It holds it {i}poorly{/i}. Give me the end."
+
+    show jess smug at jess_pos with dissolve
+
+    centered "Snow drifts down, soft as ash. Jess ties the knot, flawlessly, one-handed."
+
+    G1 "Why do you have such bags under your eyes? And do not say anemia again."
+
+    menu:
+        "Tell her the true version. A short one.":
+            $ bump("G1Trust", 1, "Jess")
+            $ bump("G1Affection", 1)
+            Ash "I spent a long time feeling like a spare part. The kind of person things happen around, not to."
+            show jess sad at jess_pos with dissolve
+            G1 "...Spare parts do not cook thirty-one desserts."
+            G1 "Spare parts also do not make me say things like that out loud. I take it back."
+            Ash "You can't."
+            G1 "I {i}can{/i}. I will, later."
+        "Deflect. \"Bad mattress. Great scenery.\"":
+            $ bump("G1Interest", 1, "Jess")
+            show jess pout at jess_pos with dissolve
+            G1 "...You will tell me eventually. I am very patient."
+            Ash "That sounds like a threat."
+            G1 "It is a {i}promise{/i}. Learn the difference."
+
+    centered "She plugs in the cord. For a second nothing happens. Then, one bulb at a time, the whole rooftop catches fire with soft gold light."
+
+    show fx_glow as r1 at bloom(.2, .3, 3.0, 2.5)
+    show fx_glow as r2 at bloom(.5, .25, 3.0, 2.5)
+    show fx_glow as r3 at bloom(.8, .3, 3.0, 2.5)
+    with whiteflash
+
+    show jess smile2 at jess_pos with dissolve
+
+    centered "Jess smiles. Not the smug one. The small one she's been hiding."
+
+    camera at heartbeat
+    show screen vignette(.4)
+    centered "{b}BADUMP.{/b}"
+    centered "{b}BA-DUMP.{/b}"
+
+    Ash "(Okay. That's... enough of that. Down, heart. Down.)"
+
+    show jess normal at jess_pos with dissolve
+
+    G1 "You have gone pale."
+    Ash "Snow."
+    G1 "It is {i}snow{/i}, commoner. It does not make people pale."
+
+    hide screen vignette
+    camera at cam_reset
+    hide snow_fx
+
+    # ---------- Thursday night: the name ----------
+    scene bg lantern with slowfade
+    show ray_fx at ray_sway
+    show ash normal at left with dissolve
+    show miho smile at miho_pos with dissolve
+    show jess normal at jess_pos with dissolve
+    show k sad at k_right with dissolve
+
+    centered "Thursday night. All four of them in front of hook four, and the silver tag with no engraving left but an old, rubbed-out scrawl."
+
+    k "I tried for a hundred years to remember what it said. I think it was a name. I think it was {i}mine{/i}. But names get lost when nobody says them."
+
+    show jess pout at jess_pos with dissolve
+
+    G1 "Then the answer is obvious. You choose a new one."
+
+    show k idk at k_right with dissolve
+
+    k "I already did. 'Mio.' I picked it a long time ago, but nobody ever used it."
+
+    show miho openblush at miho_pos with dissolve
+
+    M1 "I'll hold the sea glass! It's the right size for a nameplate!"
+
+    centered "Ash cuts the letters with the tip of a pocket knife, slowly. Jess steadies the tag. Miho presses the sea glass to the corner. And Mio says it herself, once, quietly."
+
+    k "Mio."
+
+    $ wish_name = True
+    $ renpy.notify("Wish 2 granted: her name.")
+    show fx_glow as nm at bloom(.76, .5, 7.0, 2.0)
+    with warmflash
+
+    show k widesmile at k_right with dissolve
+
+    k "I heard it. I heard four people say it, and mean it."
+
+    centered "The tag hums, the lantern room brightens, and a very large cat walks into the middle of the floor and falls asleep as if it had paid rent for it."
+
+    camera at cam_push
+    centered "One more day. One more wish."
+    camera at cam_reset
+    hide ray_fx
+    jump chapter5_start
+
+
+# =====================================================================
+#  CHAPTER 5 - "Lantern Night"
+# =====================================================================
+label chapter5_start:
+
+    call chapter_card(5, "Lantern Night")
+
+    scene bg apcm with fade
+    show snow_fx zorder 20
+    show ash smile at left with dissolve
+    show miho smileblush at miho_pos with dissolve
+    show jess smug at jess_pos with dissolve
+
+    centered "Friday. Snow in the streets, paper lanterns in the windows. Everyone is wearing too many layers."
+
+    show jess pout at jess_pos with dissolve
+
+    G1 "My father's men are at the station again. And Miho's."
+
+    centered "Two clusters of dark suits stand a respectful distance away, trying very hard to look like bushes."
+
+    menu:
+        "Walk up and ask them to wait at the far end of the harbor":
+            $ bump("G1Respect", 1, "Jess")
+            $ bump("M1Trust", 1, "Miho")
+            Ash "Gentlemen. Tonight we'd like to be underwhelmingly unsupervised. You may watch from the pier."
+            centered "The men look at Jess. Jess looks at the horizon with great composure and says nothing, which is a yes."
+        "Let the girls decide what to do":
+            $ bump("G1Interest", 1, "Jess")
+            $ bump("M1Affection", 1, "Miho")
+            show miho open at miho_pos with dissolve
+            M1 "We're going to be {i}really{/i} fast. See you at the finish line!"
+
+    centered "In the end the suits keep to the pier, and for the first time all week, nobody is watching them walk."
+
+    show k smile at k_right, ghostly with dissolve
+
+    k "Is it okay if I hold someone's sleeve? The edges feel thin tonight."
+    show ash normal at left with dissolve
+    Ash "Mine. It's the one with the pocket for the tag."
+
+    # ---------- the festival ----------
+    scene bg festival with slowfade
+    show snow_fx zorder 20
+    show bokeh_fx zorder 15
+    camera at cam_drift
+
+    centered "The harbor steps are a river of lanterns, stalls, steam and laughter. Every roof is ringed with string lights. The sea beyond it is a black mirror."
+
+    show ash smile at left with dissolve
+    show miho openblush at miho_pos, hop with dissolve
+    show jess normal at jess_pos with dissolve
+
+    M1 "Three hundred yen! Everything on my list is three hundred yen!"
+
+    menu:
+        "Takoyaki stall with Miho":
+            $ stall_choice = "miho"
+            $ bump("M1Affection", 1, "Miho")
+            M1 "Blow on it! Blow on it! They are {i}lava{/i}!"
+            show miho smileblush at miho_pos with dissolve
+            M1 "...Best three hundred yen of my life."
+        "Goldfish scooping with Jess":
+            $ stall_choice = "jess"
+            $ bump("G1Affection", 1, "Jess")
+            show jess angry at jess_pos with dissolve
+            G1 "The paper is defective."
+            Ash "It's the same paper everyone else gets."
+            show jess smile2 at jess_pos with dissolve
+            G1 "...I have won a goldfish. I name it Treaty."
+        "Hot amazake with Mio on a quiet bench":
+            $ stall_choice = "mio"
+            $ tag_bond += 1
+            show k widesmile at k_right with dissolve
+            k "It's warm. I'd forgotten warm could be a {i}taste{/i}."
+            Ash "It's a taste and also a feeling."
+            k "...Write that down. I want to remember it."
+
+    # ---------- Mio's POV ----------
+    scene bg festival with slowfade
+    camera at cam_pov_mio
+    show screen vignette(.65)
+
+    povK "The sound is wrong. Everything is wrapped in cotton, even the bells."
+    povK "I can see my hand, and the lanterns through it."
+    povK "A hundred winters I watched this festival from a window with no one beside me. I never learned what it smelled like. Oil, sugar, snow. Four people arguing happily about a fish."
+    povK "I won't tell them. If I say it out loud, it becomes true, and tonight I would like to be selfish."
+
+    camera at cam_color_return
+    show ash normal at left with dissolve
+    centered "A warm hand takes hers. Ash doesn't say anything. The colors flood back in as if someone has turned up the sun."
+    hide screen vignette
+    camera at cam_reset
+
+    # ---------- writing wishes ----------
+    scene bg festival with slowfade
+    show bokeh_fx zorder 15
+    show ash normal at left with dissolve
+    show miho smile at miho_pos with dissolve
+    show jess normal at jess_pos with dissolve
+    show k smile at k_right, ghostly with dissolve
+
+    centered "At the harbor steps, a volunteer hands each of them a blank paper lantern and a brush."
+
+    centered "Four lanterns. Four people. The brush scratches in four different rhythms, and nobody looks at anybody else's."
+
+    menu:
+        "Peek at Mio's lantern":
+            $ bump("M1Trust", -1)
+            centered "Ash glances over. It says one word, over and over, in tiny letters: 'Mio. Mio. Mio.' He looks away, ears burning, and feels like a thief."
+        "Keep your eyes on your own lantern":
+            $ bump("G1Respect", 1, "Jess")
+            centered "Ash covers his own lantern with his arm and writes one short line. He doesn't read anyone else's."
+
+    # ---------- the release ----------
+    scene bg festival with whiteflash
+    show lantern_fx zorder 20
+    show snow_fx zorder 21
+    camera at cam_push
+
+    show ash normal at left with dissolve
+    show miho openblush at miho_pos with dissolve
+    show jess smile2 at jess_pos with dissolve
+    show k smile at k_right, ghost_fade with dissolve
+
+    centered "At the stroke of nine the first lanterns lift off the water, then ten, then hundreds, a slow golden tide pouring up into the night."
+
+    call firework(.3, .25, "#ffd27a")
+    pause .6
+    call firework(.7, .2, "#ff9ccf")
+    pause .6
+
+    M1 "They're going {i}up{/i}! Ash, they're all going up!"
+
+    centered "Mio's hand, in Ash's, is lighter than it was a minute ago. He can see the lantern light through her fingers."
+
+    camera at heartbeat
+    centered "{b}BADUMP. BADUMP. BADUMP.{/b}"
+
+    Ash "Mio."
+
+    show k sad at k_right with dissolve
+
+    k "It's fine. It's fine. It's {i}wish three{/i}. It's supposed to be like this."
+
+    show jess shocked at jess_pos with dissolve
+
+    G1 "That is {i}not{/i} how this works. I will not accept this ending."
+
+    show miho frownblush at miho_pos with dissolve
+
+    M1 "Stay. Stay stay stay. {i}Please{/i} stay."
+
+    show k widesmile at k_right with dissolve
+
+    k "You three are the best roommates I ever had. I want you to know that. I counted."
+
+    camera at cam_reset
+
+    Ash "Hook four. If you're a building's memory, then hook four is {i}home{/i}, and homes keep what's theirs."
+
+    centered "Ash reaches into his pocket, takes out the silver tag, and does the thing the whole three days have been leading toward: he doesn't hold it. He {i}says her name{/i}."
+
+    Ash "Mio. You live in Apartment 4."
+
+    show jess angry at jess_pos with dissolve
+    G1 "Mio. You owe me a tea set. I haven't bought it yet."
+    show miho openblush at miho_pos with dissolve
+    M1 "Mio! You promised to teach me how to fold a crane!"
+
+    $ wish_remember = True
+    $ renpy.notify("Wish 3 granted: remembered.")
+
+    call firework(.5, .18, "#ffffff")
+    call firework(.25, .3, "#9fd8ff")
+    call firework(.78, .28, "#ffd27a")
+
+    hide k
+    show fx_glow as final at bloom(.72, .5, 10.0, 3.0)
+    with whiteflash
+
+    centered "For a moment there is nothing but white, and the sound of the harbor singing."
+
+    centered "When the light fades, she is gone."
+
+    show ash surprised at left with dissolve
+    show miho frownblush at miho_pos with dissolve
+    show jess shocked at jess_pos with dissolve
+
+    centered "The three of them stand with their hands still out, holding the shape of her hand."
+
+    show jess sad at jess_pos with dissolve
+
+    G1 "...She said four hundred and eleven waves."
+    M1 "She was counting."
+    Ash "...Yeah."
+
+    centered "Nobody speaks. Above the harbor, one lantern, a little smaller than the others, goes up alone."
+
+    camera at cam_drift
+    pause 2.0
+    camera at cam_reset
+    hide lantern_fx
+    hide snow_fx
+    hide bokeh_fx
+
+    # ---------- dawn ----------
+    scene bg lrm with slowfade
+    camera at cam_dawn
+    show ray_fx at ray_sway
+    show dust_fx zorder 20
+
+    centered "Saturday. 6:10 AM. The living room is grey and quiet."
+
+    show ash weirded at left with dissolve
+
+    Ash "(She said she wouldn't be gone.)"
+    Ash "(She said 'if.' She said 'if I disappear.' That's not the same as 'when.')"
+
+    play audio "audio/Meow.mp3" volume .8
+
+    centered "[catname] is standing in the doorway, tail up, and has clearly been awake for hours."
+
+    centered "It trots down the hall and stops in front of the fire door. The door is open."
+
+    scene bg lantern with warmflash
+    show ray_fx at ray_sway
+    show ash surprised at left with dissolve
+
+    centered "Hook four holds the silver tag, glowing like a coal. Under the old scrawl, the new letters are very clear."
+    extend "\n{b}MIO{/b}"
+    extend "\n{i}and in smaller, wobblier letters:{/i} {b}stay.{/b}"
+
+    show k smile at k_right, ghost_return with dissolve
+
+    k "I {i}told{/i} you the tag would be loud about it."
+
+    show ash smile at left with dissolve
+
+    Ash "Mio!"
+    k "Don't shout! I'm... very fresh and new. And a little sore. It turns out being remembered is {i}tiring{/i}."
+
+    k "I can go as far as the harbor. The tag has to stay on its hook. And at night I'll flicker sometimes. Is that okay?"
+
+    Ash "That's a pretty generous contract."
+
+    show jess angry at jess_pos with dissolve
+    show miho smile at miho_pos with dissolve
+    show jess smile2 at jess_pos with dissolve
+
+    centered "Jess and Miho arrive two seconds later. They had both been listening at the top of the stairs for an hour."
+
+    G1 "I was merely passing."
+    M1 "She brought blankets. She brought {i}three{/i}."
+    G1 "...Spares."
+
+    centered "Mio laughs. It is a real laugh, the kind that needs air to come out of."
+
+    # ---------- last beat, different depending on who got closest ----------
+    $ jess_score = G1Affection + G1Trust + G1Interest
+    $ miho_score = M1Affection + M1Trust
+
+    scene bg lrm with slowfade
+    show ash smile at left with dissolve
+    show k smile at k_right with dissolve
+
+    if jess_score >= miho_score:
+        show jess smile2 at jess_pos with dissolve
+        show miho smile at miho_pos with dissolve
+        centered "On the sofa, a girl who calls everyone a commoner falls asleep against Ash's shoulder at nine in the morning and says, very quietly, 'Ash.' The word is a full sentence."
+    else:
+        show jess normal at jess_pos with dissolve
+        show miho smileblush at miho_pos with dissolve
+        centered "On the sofa, a girl who has never been allowed to be ordinary leans her head on Ash's shoulder and says, 'This is the most normal day of my life.' She doesn't want it to end."
+
+    play audio "audio/JPdoorbell.mp3" volume 1
+    centered "{b}Ding-Dong.{/b}"
+
+    show miho open at miho_pos with dissolve
+
+    M1 "Two envelopes! One for hook five. One for hook six."
+
+    show jess shocked at jess_pos with dissolve
+
+    G1 "More commoners."
+    Ash "More roommates."
+    k "More {i}noise{/i}."
+    G1 "...I'll make a tea set for them too."
+
+    camera at cam_push
+    centered "Apartment 4. Six hooks. Four of them warm."
+
+    scene black with slowfade
+    centered "{cps=24}To be continued...{/cps}"
+    camera at cam_reset
+    jump demo_end
