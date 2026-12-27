@@ -4918,10 +4918,10 @@ init python:
 
     config.overlay_screens.append("quick_hud")
 
-define povA = Character(None, what_color="#cfe3ff", what_italic=True)
-define povJ = Character(None, what_color="#f5d78a", what_italic=True)
-define povM = Character(None, what_color="#ffc2dd", what_italic=True)
-define povK = Character(None, what_color="#e8dcc8", what_italic=True)
+define povA = Character(None, what_color="#cfe3ff", what_italic=True, what_outlines=[(2, "#000000", 0, 0)], window_background=Solid("#0b0f18e0"))
+define povJ = Character(None, what_color="#f5d78a", what_italic=True, what_outlines=[(2, "#000000", 0, 0)], window_background=Solid("#0b0f18e0"))
+define povM = Character(None, what_color="#ffc2dd", what_italic=True, what_outlines=[(2, "#000000", 0, 0)], window_background=Solid("#0b0f18e0"))
+define povK = Character(None, what_color="#e8dcc8", what_italic=True, what_outlines=[(2, "#000000", 0, 0)], window_background=Solid("#0b0f18e0"))
 
 define whiteflash = Fade(.1, 0.0, .8, color="#ffffff")
 define warmflash = Fade(.1, 0.0, 1.0, color="#ffd9a0")
@@ -5939,3 +5939,7 @@ label chapter5_start:
     centered "{cps=24}To be continued...{/cps}"
     camera at cam_reset
     jump demo_end
+
+    # SAVEPOINT-1 - QOL FIXES DONE
+    # Changing transparency and text clarity
+    # bug fixes/files reduction
