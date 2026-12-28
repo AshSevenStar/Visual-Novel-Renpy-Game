@@ -6519,37 +6519,40 @@ label chapter7_start:
     pause 2.0
     hide screen secret_banner
 
-    M1 "I'll start. There's someone I'd call... 'Mr. Triangle.'"
+    M1 "I'll start. There's someone I'd call... 'Mr. Umbrella.'"
     show screen qmark(.12, .2)
-    Ash "...Mr. Triangle?"
-    G1 "(She means the sandwich cutter. Do not ask.)"
+    Ash "...Mr. Umbrella?"
+    M1 "No clues! Clues are how secrets die!"
     Ash "Is that a guy from the market?"
     show miho smileblush at miho_pos with dissolve
-    M1 "(whispering) He's so polite. And so tired. And so TRIANGLES."
-    Ash "He sounds like a good guy. I'd like to meet him."
+    M1 "Maybe! Maybe not! Maybe he's from a train! Maybe he's from a dream!"
+    Ash "He sounds hard to find."
     hide screen qmark
     show jess smug at jess_pos with dissolve
-    G1 "...You absolutely would."
+    G1 "That is the point of a codename."
 
-    show screen whisper_card("Jess", "Mine is 'the Kettle.' He snores like one. I find it... soothing.")
+    show screen whisper_card("Jess", "Mine is 'the Lighthouse.' I shall say nothing further.")
     pause 2.8
     hide screen whisper_card
 
-    Ash "A kettle? Like a... guy with a kettle?"
-    G1 "A guy WITH a kettle. Yes. That is the closest explanation."
-    Ash "I should send him a thermos."
-    show miho frownblush at miho_pos
-    M1 "(into a pillow) He's going to say that. He's going to say that to us."
+    Ash "A lighthouse? Like... a tall guy?"
+    G1 "It is a CODE. If it could be solved by height, it would be a poor one."
+    Ash "Sorry."
+    show miho openblush at miho_pos
+    M1 "Is it someone from your old school? Is it the man at the tea stall? Blink once!"
+    show jess pout at jess_pos
+    G1 "I am never blinking again."
     show k widesmile at k_right with dissolve
-    k "He is truly the best at this."
+    k "I know who it is."
+    G1 "You will take it into the walls with you."
 
     menu:
         "Guess the codenames out loud":
             $ girlcode_score += 1
-            Ash "Okay, okay. 'Mr. Triangle' is the guy at the bakery. 'The Kettle' is... the plumber?"
+            Ash "Okay, okay. 'Mr. Umbrella' is the guy at the bakery. 'The Lighthouse' is... the plumber?"
             show jess angry at jess_pos with dissolve
             G1 "THE PLUMBER."
-            M1 "He's a PLUMBER!"
+            M1 "We are NOT confirming or denying the plumber!"
             centered "The girls fall over each other, wheezing. Ash has no idea what he said."
         "Sip your tea and nod wisely":
             $ girlcode_score += 0
@@ -6561,8 +6564,8 @@ label chapter7_start:
     hide screen secret_banner
 
     show jess pout at jess_pos
-    G1 "I write... poems. In a ledger. They are about weather. Mostly."
-    M1 "She writes a lot about 'a warm shoulder in the cold.'"
+    G1 "I write... poems. In a ledger. They are about weather. Entirely."
+    M1 "There's one about a lighthouse."
     G1 "That is a METEOROLOGICAL METAPHOR."
     Ash "Weather's a good topic. I liked the one about curtains."
     show jess shocked at jess_pos with dissolve
@@ -6577,23 +6580,19 @@ label chapter7_start:
     show k flustered at k_right
     k "I'm the one who heard you talking to it."
     M1 "MIO!"
-    k "You said 'good night, Ash-glass.'"
+    k "You said 'good night, little glass.'"
     show ash normal at left
-    show screen qmark(.12, .2)
-    Ash "...What's an Ash-glass?"
-    M1 "NOTHING. A KIND OF GLASS."
-    hide screen qmark
     Ash "That makes sense. Glass is a good thing to keep."
     show jess normal at jess_pos
-    G1 "(He has accepted it. I am furious.)"
+    G1 "(He has accepted it. Extraordinary.)"
 
     show k sad at k_right with dissolve
-    k "My turn. I watch the kitchen at night. Because he's in there, at four, doing his list. And I like to see the light on. It makes me feel less like a wall."
+    k "My turn. When everybody's out, I turn all the lights on. One at a time. So it sounds like somebody's home."
     show miho frownblush at miho_pos
     show jess sad at jess_pos
-    Ash "Sweet that you check on the roommate who cooks."
-    k "...It's very sweet that you think so."
-    centered "Miho covers her face. Jess studies the ceiling. Neither of them corrects him."
+    Ash "...We'll try to be home more."
+    k "You'd better."
+    centered "Miho leans on Mio's shoulder. Jess pretends to have something in her eye."
 
     # ---------------- Round 3: truth or dare ----------------
     show screen secret_banner("ROUND 3 — TRUTH OR DARE")
@@ -6611,9 +6610,9 @@ label chapter7_start:
     show miho smileblush at miho_pos
     G1 "...It {i}was{/i} a draft."
     Ash "And somebody left a rice ball outside my door. And someone left a thermos on the stairs, still warm."
-    M1 "(squealing into a pillow) He knows! He knows he knows he knows!"
-    Ash "Knows what?"
-    M1 "That you have very good neighbors!"
+    M1 "That's so nice! Whoever it was deserves a medal. Hypothetically!"
+    G1 "A small one."
+    k "With a ribbon."
     Ash "...Yeah. I do."
 
     centered "He says it so simply that the room goes quiet. Nobody has a joke ready."
@@ -6661,16 +6660,16 @@ label chapter7_start:
     centered "He's out again, head tipped against the radiator. This time nobody laughs. Miho slides a pillow behind his head, and Jess lowers her voice by two notches without being asked."
 
     show jess normal at jess_pos
-    G1 "(whispering) He truly has no idea."
-    M1 "(whispering) Not even a little."
-    G1 "(whispering) Do not tell him."
-    M1 "(whispering) Never. Not until he's {i}sure{/i} he deserves it."
-    k "(whispering) I'm writing that in the wish-book."
+    M1 "(whispering) So are you ever going to tell us who the Lighthouse is?"
+    G1 "(whispering) When you tell me who the Umbrella is."
+    M1 "(whispering) Never."
+    G1 "(whispering) Then we are at peace."
+    k "(whispering) I'm writing 'stalemate' in the wish-book."
     G1 "(whispering) You will do no such thing."
     k "(whispering) Too late."
 
     povA "(...I only caught the sound of it. Soft, like snow on a window. I don't know what they're saying.)"
-    povA "(I think I might be part of it. I'd like that.)"
+    povA "(It's a nice sound to fall asleep to.)"
 
     camera at cam_reset
     hide screen sleepy_eyes
@@ -6679,6 +6678,193 @@ label chapter7_start:
     hide sparkle_fx
 
     scene black with slowfade
+    jump chapter8_start
+
+# =====================================================================
+#  CHAPTER 8: A Day Out (Followed)
+#  Ash tries an arcade and a manga cafe. Mio is definitely not following him.
+# =====================================================================
+
+default tail_suspicion = 0
+
+image bg mangacafe = Solid("#5a4636")
+
+label chapter8_start:
+
+    call chapter_card(8, "A Day Out (Followed)")
+
+    scene bg lrm with fade
+    camera at cam_reset
+    show ash normal at left with dissolve
+
+    centered "Thursday. 9:00 AM. Ash has his coat on and a dog-eared manga volume in his bag. A page near the middle is folded down."
+
+    Ash "I'm going out."
+    show k smile at k_right with dissolve
+    k "Where?"
+    Ash "An arcade. Then a manga cafe. Like in chapter twelve."
+    show k talk at k_right
+    k "Have you ever been to either?"
+    Ash "...I've read about them a lot."
+    show k smile at k_right
+    k "Alone?"
+    Ash "Alone. In case I do it wrong."
+    k "Of course. Have a very normal and unobserved day."
+    Ash "...Okay?"
+
+    hide ash with dissolve
+    show k think at k_right with dissolve
+
+    povK "(He's been quiet all week. Laughing once doesn't mean it's gone.)"
+    povK "(I'm not spying. I'm a building, going for a walk, in the same direction.)"
+
+    show k grin at k_right
+    povK "(I'll need a disguise.)"
+    centered "She takes Jess's sunglasses and Miho's knitted hat with the enormous pom-pom. She is now the most noticeable person in the city."
+
+    # ---------------- Stop 1: the arcade ----------------
+    scene bg arcade with fade
+    camera at cam_warm
+    show ash surprised at left with dissolve
+
+    centered "The doors slide open and the noise hits him all at once. Drums, coins, jingles, somebody yelling at a racing seat."
+
+    Ash "(It's so loud. The panels never looked this loud.)"
+    show ash smile at left with dissolve
+    Ash "(...It's great.)"
+
+    show k sus at k_right with dissolve
+    povK "(Target is bowing to the change machine. Target thinks it's staff.)"
+
+    centered "He tries the rhythm drums, the way the hero does in volume three. The hero gets a perfect combo. Ash gets 'TRY AGAIN' in very large letters."
+
+    menu:
+        "Mio hides behind a racing seat":
+            $ tail_suspicion += 1
+            show k flustered at k_right, hop
+            centered "The racing seat hides most of her. It does not hide the pom-pom."
+            show ash confused at left
+            Ash "(Is that car wearing Miho's hat?)"
+        "Mio turns invisible for a moment":
+            show k shut at k_right, flicker_k
+            centered "She fades out. The sunglasses and the hat stay exactly where they are."
+            $ tail_suspicion += 2
+            show ash weirded at left
+            Ash "...It's the lights. Probably."
+
+    show ash normal at left
+    centered "Then he stops at a claw machine. Inside is a small, lopsided plush ghost with stitched eyes."
+    show k think at k_right
+    Ash "...You look like someone I know."
+    show k flustered at k_right
+    povK "(I am NOT lopsided.)"
+
+    centered "He misses. He misses again. On the fifth try the ghost drops into the chute."
+    show ash smile at left with dissolve
+    Ash "Ha! Got you!"
+    show k widesmile at k_right
+    k "YOU GOT IT!"
+    show ash surprised at left, shake_side
+    Ash "..."
+    show k shut at k_right
+    k "...said a stranger. A stranger with no connection to you."
+
+    if tail_suspicion >= 2:
+        show ash smirk at left
+        Ash "The stranger's been behind me since the drums."
+    else:
+        show ash smirk at left
+        Ash "The stranger has Miho's hat."
+
+    # ---------------- Stop 2: the manga cafe ----------------
+    scene bg mangacafe with fade
+    camera at cam_cool
+    show ash smile at left with dissolve
+    show k smile at k_right with dissolve
+
+    centered "Since she's been caught, the stranger is allowed to come. They get a booth with a low table, one lamp and two blankets."
+
+    Ash "Free drink bar. Shelves to the ceiling. A tiny blanket. It's all real."
+    show k grin at k_right
+    k "You're whispering."
+    Ash "You're supposed to. Volume seven."
+
+    centered "He mixes melon soda with coffee, because a character did it once. He takes one sip and sits very still."
+    show ash weirded at left
+    Ash "...He lied to me."
+
+    show ash normal at left
+    centered "He orders the curry, carries back a stack of nine books, and reads. Mio reads hers upside down for twenty minutes before anyone mentions it."
+    show ash smile at left
+    Ash "I used to think places like this were just for people in the story."
+    show k smile at k_right
+    k "And now?"
+    Ash "Now my legs are asleep. So I think I'm really here."
+
+    # ---------------- Stop 3: the seawall    scene bg seawall with slowfade
+    camera at cam_cool
+    show ash normal at left with dissolve
+    show k worry at k_right with dissolve
+
+    centered "They sit on the seawall with two cans of hot cocoa. The sunglasses are in Mio's lap."
+
+    k "Are you angry?"
+    Ash "No. Why'd you follow me?"
+    show k sad at k_right
+    k "Because people who go quiet and go out alone... sometimes they come back a little less. I watched it happen in Room 4."
+    centered "Ash turns the can around in his hands. The water slaps the stones twice before he answers."
+    show ash normal at left, ash_droop
+    Ash "I've wanted to go for ages. Today I just didn't want to sit still with it."
+    k "With the quiet thing?"
+    Ash "Yeah."
+
+    menu:
+        "\"You can tell me to go home.\"":
+            show k worry at k_right
+            k "You can tell me to go home. I'll only be a little dramatic about it."
+            show ash smile at left
+            Ash "Stay. You're already here."
+        "\"Next time, just take me with you.\"":
+            show k smile at k_right
+            k "Next time, take me. I don't have to talk. I can carry your books."
+            Ash "You'd read the endings first."
+            show k grin at k_right
+            k "Quietly, though."
+
+    show k smile at k_right
+    k "And maybe tell the others. Or someone at a clinic, whose job is quiet things. I can walk you there."
+    centered "He doesn't say yes right away."
+    show ash normal at left
+    Ash "...Maybe. If you don't wear the hat."
+    k "No promises about the hat."
+
+    show ash smile at left
+    Ash "Here. This was for you, anyway."
+    show k smileblush at k_right with dissolve
+    centered "He sets the lopsided ghost in her hands. She holds it carefully, the way she once held a pencil."
+    k "...Nobody's ever brought me something back from outside."
+    Ash "Well. You were outside."
+    k "Shut up. I'm having a moment."
+
+    # ---------------- home ----------------
+    scene bg lrm with fade
+    camera at cam_warm
+    show ash normal at left with dissolve
+    show jess angry at jess_pos with dissolve
+    show miho open at miho_pos with dissolve
+    show k smile at k_right with dissolve
+
+    G1 "Where. Are. My sunglasses."
+    M1 "And my hat! And why is there a ghost?!"
+    k "Classified."
+    Ash "We went to an arcade. And a manga cafe."
+    show miho openblush at miho_pos
+    M1 "Your FIRST time?! Without us?!"
+    Ash "You can come next time. Just don't get the melon coffee."
+
+    povA "(It didn't go away. But I didn't have to carry it around by myself all day.)"
+
+    camera at cam_reset
+    scene black with slowfade
     centered "{cps=24}To be continued...{/cps}"
     jump demo_end
-
