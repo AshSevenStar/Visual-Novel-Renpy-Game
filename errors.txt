@@ -2,8 +2,9 @@
 errors listed below, and try again.
 
 
-File "game/script.rpy", line 4249: unterminated string literal
-    SM "{cps=24}\"Welcome, incoming class of XY Academy. As you know, our residential pairings were selected by compatibility algorithm...\"{/cp
+File "game/script.rpy", line 6412: expected statement.
+    ppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp
+                                                                                                                           ^
 
 Ren'Py Version: Ren'Py 8.6.2.26112614
-Sun Dec 20 03:36:55 2026
+Mon Dec 28 04:27:24 2026
