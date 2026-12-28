@@ -72,6 +72,4 @@ If anything breaks, hit the rollback button, save, and retry.
 
 If the game doesn't load, it may be due to low RAM or a lack of device storage. This is especially likely on mobile devices, since the game is optimized for PC and web.
 
-## License
 
-This project is licensed under the [NAME HERE] License - see the LICENSE.md file for details
