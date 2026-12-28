@@ -5935,17 +5935,13 @@ label chapter5_start:
     camera at cam_push
     centered "Apartment 4. Six hooks. Four of them warm."
 
-    scene black with slowfade
-    centered "{cps=24}To be continued...{/cps}"
-
-    centered "{cps=24}{b}Chapter 6 — \"Prices to pay for Perfection.\"{/b}{/cps}"
-
     camera at cam_reset
+    jump chapter6_start
 
-    # SAVEPOINT-1 - QOL FIXES DONE
-    # Changing transparency and text clarity
-    # bug fixes/files reduction
 
+# =====================================================================
+#  CHAPTER 6: Prices to pay for Perfection
+# =====================================================================
 
 # =====================================================================
 #  chapter6.rpy  -  "Prices to pay for Perfection"
@@ -6403,6 +6399,284 @@ label chapter6_start:
     hide screen drowsy_bloom
     hide bokeh_fx
     hide dust_fx
+
+    jump chapter7_start
+
+
+# =====================================================================
+#  CHAPTER 7: Girl Code
+# =====================================================================
+
+# =====================================================================
+#  chapter7.rpy  -  "Girl Code"
+#  Whispered secrets, Ash understanding none of them.
+# =====================================================================
+
+default girlcode_score = 0
+
+# ---------------------------------------------------------------------
+#  LOOKS
+# ---------------------------------------------------------------------
+transform cam_gossip:
+    align (.5, .5)
+    zoom 1.0 blur 0 matrixcolor SaturationMatrix(1.0)*TintMatrix("#ffffff")
+    ease 1.5 zoom 1.03 matrixcolor SaturationMatrix(1.2)*TintMatrix("#ffe3f0")
+
+# Ash is out of the loop: the picture goes soft and dull around him
+transform cam_clueless:
+    align (.5, .5)
+    ease .8 zoom 1.04 blur 2 matrixcolor SaturationMatrix(.6)*TintMatrix("#e6ebf5")
+
+transform qmark_bounce:
+    alpha 0.0 yoffset 20 zoom .6
+    ease .25 alpha 1.0 yoffset -10 zoom 1.1
+    ease .15 yoffset 0 zoom 1.0
+    pause .9
+    ease .4 alpha 0.0 yoffset -26
+
+transform pop_in:
+    alpha 0.0 zoom .6
+    ease .25 alpha 1.0 zoom 1.08
+    ease .15 zoom 1.0
+
+transform shimmer:
+    alpha .55
+    ease 1.4 alpha 1.0
+    ease 1.4 alpha .55
+    repeat
+
+image sparkle_fx = SnowBlossom(Transform("images/fx/glow.png", zoom=.16, matrixcolor=TintMatrix("#ffb3d9")), count=22, border=80, xspeed=(-12, 12), yspeed=(-30, -8), start=0, fast=True)
+
+screen qmark(x=.25, y=.22):
+    zorder 75
+    text "?" size 110 color "#ffffff" outlines [(4, "#3a4466", 0, 0)] xpos x ypos y at qmark_bounce
+
+screen whisper_card(who, body):
+    zorder 80
+    frame at pop_in:
+        align (.5, .26)
+        background Solid("#ffd6e8f2")
+        padding (30, 22)
+        xsize 760
+        vbox:
+            spacing 8
+            text who size 22 color "#a0407a"
+            text "{i}[body]{/i}" size 32 color "#5a2040"
+            text "*whisper whisper*" size 18 color "#c070a0" xalign 1.0
+
+screen secret_banner(txt):
+    zorder 82
+    frame at pop_in:
+        align (.5, .1)
+        background Solid("#2a1a3acc")
+        padding (26, 14)
+        text "[txt]" size 30 color "#ffd6e8" at shimmer
+
+
+# =====================================================================
+#  CHAPTER 7
+# =====================================================================
+label chapter7_start:
+
+    scene black with fade
+    pause .6
+    centered "{cps=24}{b}Chapter 7 — \"Girl Code.\"{/b}{/cps}"
+    $ renpy.force_autosave(take_screenshot=False)
+
+    scene bg lrnd with slowfade
+    camera at cam_gossip
+    show sparkle_fx zorder 15
+    show screen drowsy_bloom
+
+    centered "Wednesday. 10:15 PM. The living room has become a sleepover, and the rule is 'no boys.'"
+
+    show miho openblush at miho_pos with dissolve
+    show jess normal at jess_pos with dissolve
+    show k smile at k_right with dissolve
+
+    M1 "Okay. Okay okay okay. Girl night. Rules: pillows, snacks, and secrets."
+    G1 "Secrets must remain in this room. If one escapes, I will know."
+    k "I'm the room. I'll know before you."
+    G1 "...Fair."
+
+    show ash normal at left, ash_droop with dissolve
+
+    centered "At that very moment the 'no boys' rule walks in, carrying tea, in a grey hoodie, half-asleep."
+
+    show miho frown at miho_pos with dissolve
+    M1 "Ash! Girl night!"
+    Ash "...Oh. Sorry. I'll go."
+    show jess pout at jess_pos with dissolve
+    G1 "...He may stay in the corner. There is a draft that way."
+    M1 "He's the safest boy in the world! He won't understand anything!"
+    Ash "Understand what?"
+    k "Exactly."
+
+    centered "Ash settles on the floor beside the radiator, in the dim corner, with his tea. The girls pile up on the sofa."
+
+    # ---------------- Round 1: crush codenames ----------------
+    show screen secret_banner("ROUND 1 — CRUSH CODENAMES")
+    pause 2.0
+    hide screen secret_banner
+
+    M1 "I'll start. There's someone I'd call... 'Mr. Triangle.'"
+    show screen qmark(.12, .2)
+    Ash "...Mr. Triangle?"
+    G1 "(She means the sandwich cutter. Do not ask.)"
+    Ash "Is that a guy from the market?"
+    show miho smileblush at miho_pos with dissolve
+    M1 "(whispering) He's so polite. And so tired. And so TRIANGLES."
+    Ash "He sounds like a good guy. I'd like to meet him."
+    hide screen qmark
+    show jess smug at jess_pos with dissolve
+    G1 "...You absolutely would."
+
+    show screen whisper_card("Jess", "Mine is 'the Kettle.' He snores like one. I find it... soothing.")
+    pause 2.8
+    hide screen whisper_card
+
+    Ash "A kettle? Like a... guy with a kettle?"
+    G1 "A guy WITH a kettle. Yes. That is the closest explanation."
+    Ash "I should send him a thermos."
+    show miho frownblush at miho_pos
+    M1 "(into a pillow) He's going to say that. He's going to say that to us."
+    show k widesmile at k_right with dissolve
+    k "He is truly the best at this."
+
+    menu:
+        "Guess the codenames out loud":
+            $ girlcode_score += 1
+            Ash "Okay, okay. 'Mr. Triangle' is the guy at the bakery. 'The Kettle' is... the plumber?"
+            show jess angry at jess_pos with dissolve
+            G1 "THE PLUMBER."
+            M1 "He's a PLUMBER!"
+            centered "The girls fall over each other, wheezing. Ash has no idea what he said."
+        "Sip your tea and nod wisely":
+            $ girlcode_score += 0
+            centered "Ash nods in a way that suggests he has solved something. He has not."
+
+    # ---------------- Round 2: embarrassing secrets ----------------
+    show screen secret_banner("ROUND 2 — THINGS WE'LL NEVER ADMIT")
+    pause 2.0
+    hide screen secret_banner
+
+    show jess pout at jess_pos
+    G1 "I write... poems. In a ledger. They are about weather. Mostly."
+    M1 "She writes a lot about 'a warm shoulder in the cold.'"
+    G1 "That is a METEOROLOGICAL METAPHOR."
+    Ash "Weather's a good topic. I liked the one about curtains."
+    show jess shocked at jess_pos with dissolve
+    G1 "WHO TOLD YOU ABOUT THE CURTAIN POEM?!"
+    M1 "I did, at the fort! Remember?!"
+    Ash "It was very moving."
+    show jess smile2 at jess_pos with dissolve
+    G1 "...Thank you. That is the first honest review I have received."
+
+    show miho open at miho_pos with dissolve
+    M1 "Mine's gross! I kept the sea glass. And I sleep with it under my pillow. And sometimes I talk to it."
+    show k flustered at k_right
+    k "I'm the one who heard you talking to it."
+    M1 "MIO!"
+    k "You said 'good night, Ash-glass.'"
+    show ash normal at left
+    show screen qmark(.12, .2)
+    Ash "...What's an Ash-glass?"
+    M1 "NOTHING. A KIND OF GLASS."
+    hide screen qmark
+    Ash "That makes sense. Glass is a good thing to keep."
+    show jess normal at jess_pos
+    G1 "(He has accepted it. I am furious.)"
+
+    show k sad at k_right with dissolve
+    k "My turn. I watch the kitchen at night. Because he's in there, at four, doing his list. And I like to see the light on. It makes me feel less like a wall."
+    show miho frownblush at miho_pos
+    show jess sad at jess_pos
+    Ash "Sweet that you check on the roommate who cooks."
+    k "...It's very sweet that you think so."
+    centered "Miho covers her face. Jess studies the ceiling. Neither of them corrects him."
+
+    # ---------------- Round 3: truth or dare ----------------
+    show screen secret_banner("ROUND 3 — TRUTH OR DARE")
+    pause 2.0
+    hide screen secret_banner
+
+    camera at cam_clueless
+    M1 "Ash! You get a dare!"
+    Ash "...I thought this was girl night."
+    M1 "It's the dare of destiny. Rule: say the nicest thing someone did for you this week."
+    show screen qmark(.12, .2)
+    Ash "...Okay. Someone put a blanket on me at breakfast and said it was a draft."
+    hide screen qmark
+    show jess shocked at jess_pos with dissolve
+    show miho smileblush at miho_pos
+    G1 "...It {i}was{/i} a draft."
+    Ash "And somebody left a rice ball outside my door. And someone left a thermos on the stairs, still warm."
+    M1 "(squealing into a pillow) He knows! He knows he knows he knows!"
+    Ash "Knows what?"
+    M1 "That you have very good neighbors!"
+    Ash "...Yeah. I do."
+
+    centered "He says it so simply that the room goes quiet. Nobody has a joke ready."
+
+    camera at cam_gossip
+    show screen blush_flash
+    pause .8
+    hide screen blush_flash
+
+    G1 "...Do not thank us. We were merely doing infrastructure."
+    k "(whispering) That's the closest she's gotten to 'I care.'"
+    G1 "I HEARD THAT."
+
+    # ---------------- the end: drowsy and warm ----------------
+    scene bg lrnd
+    camera at cam_warm
+    show screen fort_lights(.7)
+    show screen sleepy_eyes(.18)
+
+    show ash normal at left, ash_droop
+    show miho smile at miho_pos
+    show jess normal at jess_pos
+    show k smile at k_right
+
+    centered "Midnight. The talk goes low and slow. The sparkle fades. Someone is whispering about lip balm that tastes like cherry."
+
+    Ash "I don't understand half of what you're saying."
+    M1 "That's the best part!"
+    Ash "But I like hearing it. It makes the room sound full."
+
+    show jess smile2 at jess_pos with dissolve
+    G1 "...It is a very good room for it."
+
+    camera at cam_stare
+    hide screen sleepy_eyes
+    show screen sleepy_eyes(.36)
+    show screen vignette(.7)
+    centered "{cps=12}...{/cps}"
+    pause 2.2
+    camera at cam_stare_out
+    hide screen vignette
+    show screen sleepy_eyes(.14)
+
+    show miho frownblush at miho_pos
+    centered "He's out again, head tipped against the radiator. This time nobody laughs. Miho slides a pillow behind his head, and Jess lowers her voice by two notches without being asked."
+
+    show jess normal at jess_pos
+    G1 "(whispering) He truly has no idea."
+    M1 "(whispering) Not even a little."
+    G1 "(whispering) Do not tell him."
+    M1 "(whispering) Never. Not until he's {i}sure{/i} he deserves it."
+    k "(whispering) I'm writing that in the wish-book."
+    G1 "(whispering) You will do no such thing."
+    k "(whispering) Too late."
+
+    povA "(...I only caught the sound of it. Soft, like snow on a window. I don't know what they're saying.)"
+    povA "(I think I might be part of it. I'd like that.)"
+
+    camera at cam_reset
+    hide screen sleepy_eyes
+    hide screen fort_lights
+    hide screen drowsy_bloom
+    hide sparkle_fx
 
     scene black with slowfade
     centered "{cps=24}To be continued...{/cps}"
