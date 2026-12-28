@@ -5937,9 +5937,474 @@ label chapter5_start:
 
     scene black with slowfade
     centered "{cps=24}To be continued...{/cps}"
+
+    centered "{cps=24}{b}Chapter 6 — \"Prices to pay for Perfection.\"{/b}{/cps}"
+
     camera at cam_reset
-    jump demo_end
 
     # SAVEPOINT-1 - QOL FIXES DONE
     # Changing transparency and text clarity
     # bug fixes/files reduction
+
+
+# =====================================================================
+#  chapter6.rpy  -  "Prices to pay for Perfection"
+#  Ash is quiet, sleepy and melancholy. His roommates build a blanket
+#  fort and warm him up. Put it in game/ next to script.rpy.
+# =====================================================================
+
+default fort_seat = "none"
+default let_them_in = False
+
+# ---------------------------------------------------------------------
+#  LOOKS
+# ---------------------------------------------------------------------
+transform lid_top:
+    yoffset -200
+    ease 2.5 yoffset 0
+    block:
+        pause 3.5
+        ease .12 yoffset 260
+        ease .32 yoffset 0
+        pause 2.2
+        ease 1.6 yoffset 90
+        pause 1.0
+        ease 1.4 yoffset 0
+        repeat
+
+transform lid_bot:
+    yoffset 200
+    ease 2.5 yoffset 0
+    block:
+        pause 3.5
+        ease .12 yoffset -260
+        ease .32 yoffset 0
+        pause 2.2
+        ease 1.6 yoffset -90
+        pause 1.0
+        ease 1.4 yoffset 0
+        repeat
+
+# soft, feathered eyelids. A bigger lvl = a deeper squint.
+screen sleepy_eyes(lvl=.17):
+    zorder 88
+    $ lid_h = int(config.screen_height * lvl * 1.6)
+    add Transform("images/fx/lid_top.png", xysize=(config.screen_width, lid_h)) yalign 0.0 at lid_top
+    add Transform("images/fx/lid_bot.png", xysize=(config.screen_width, lid_h)) yalign 1.0 at lid_bot
+
+# a hazy, breathing glow, like light smearing through tired eyes
+transform bloom_breathe:
+    alpha .04
+    ease 3.0 alpha .16
+    ease 3.0 alpha .04
+    repeat
+
+screen drowsy_bloom():
+    zorder 40
+    add Transform("images/fx/glow.png", xysize=(int(config.screen_width*1.3), int(config.screen_height*1.3)), matrixcolor=TintMatrix("#cfdcff")) align (.5, .3) at bloom_breathe
+
+# cold, dark and bluish: Ash's favourite places
+transform cam_cold:
+    align (.5, .5)
+    zoom 1.0 blur 0 matrixcolor SaturationMatrix(1.0)*TintMatrix("#ffffff")
+    ease 2.0 zoom 1.03 blur 2 matrixcolor SaturationMatrix(.45)*BrightnessMatrix(-.18)*TintMatrix("#c9d6f0")
+    block:
+        ease 3.0 blur 4
+        ease 3.0 blur 1.5
+        repeat
+
+# the same shot, a little warmer
+transform cam_cool:
+    align (.5, .5)
+    ease 2.0 zoom 1.02 blur 1 matrixcolor SaturationMatrix(.8)*BrightnessMatrix(-.05)*TintMatrix("#f1e9e0")
+    block:
+        ease 3.5 blur 3
+        ease 3.5 blur 1
+        repeat
+
+transform cam_warm:
+    align (.5, .5)
+    ease 3.0 zoom 1.0 blur 0 matrixcolor SaturationMatrix(1.1)*BrightnessMatrix(.03)*TintMatrix("#ffe6c4")
+
+transform cam_stare:
+    align (.5, .5)
+    zoom 1.0 blur 0 matrixcolor SaturationMatrix(1.0)
+    ease 1.0 matrixcolor SaturationMatrix(.1)*TintMatrix("#d8dde6")
+    ease 4.0 zoom 1.7 align (.18, .32)
+
+transform cam_stare_out:
+    align (.18, .32) zoom 1.7
+    ease .6 zoom 1.0 align (.5, .5) matrixcolor SaturationMatrix(1.0)*TintMatrix("#ffffff")
+
+transform ash_droop:
+    ease 3.0 yoffset 14
+
+transform ash_nod:
+    ease 1.2 yoffset 24 rotate 2
+    ease .2 yoffset 0 rotate 0
+
+transform flicker_k:
+    alpha 1.0
+    linear .08 alpha .35
+    linear .08 alpha .9
+    linear .06 alpha .25
+    linear .30 alpha 1.0
+
+transform blush_pulse:
+    alpha .0
+    ease .5 alpha .35
+    ease .9 alpha .0
+
+screen blush_flash():
+    zorder 70
+    add Solid("#ff9ccf") at blush_pulse
+
+screen fort_lights(a=1.0):
+    zorder 30
+    add Transform("images/fx/glow.png", zoom=.9, alpha=.25*a, matrixcolor=TintMatrix("#ffcf8a")) xpos .08 ypos .02
+    add Transform("images/fx/glow.png", zoom=.9, alpha=.25*a, matrixcolor=TintMatrix("#ffb27a")) xpos .35 ypos .0
+    add Transform("images/fx/glow.png", zoom=.9, alpha=.25*a, matrixcolor=TintMatrix("#ffd9a0")) xpos .62 ypos .03
+    add Transform("images/fx/glow.png", zoom=.9, alpha=.25*a, matrixcolor=TintMatrix("#ffc08a")) xpos .85 ypos .0
+
+
+# =====================================================================
+#  CHAPTER 6
+# =====================================================================
+label chapter6_start:
+
+    scene black with fade
+    pause .6
+    centered "{cps=24}{b}Chapter 6 — \"Prices to pay for Perfection.\"{/b}{/cps}"
+    $ renpy.force_autosave(take_screenshot=False)
+
+    # ---------------- Ash's room: dark, cold, quiet ----------------
+    scene bg lrd with slowfade
+    camera at cam_cold
+    show screen sleepy_eyes
+    show screen drowsy_bloom
+    show screen vignette(.7)
+
+    centered "Saturday. 3:40 PM. The curtains are shut and the window is open a crack."
+
+    show ash normal at left, ash_droop with dissolve
+
+    povA "Cold air, no lights. It's the only temperature that lets me think."
+    povA "Warm rooms are loud. Warm rooms want something back from you."
+    povA "In the dark nobody can see how long I've been looking at the same spot on the wall."
+
+    centered "A knock. Soft, rhythmic, a little too enthusiastic to be quiet."
+
+    show miho openblush at miho_pos with dissolve
+    M1 "Ash? Ash! It's me! I have snacks, and I'm not going away!"
+
+    menu:
+        "Open the door a little":
+            $ let_them_in = True
+            $ bump("M1Trust", 1, "Miho")
+            show ash normal at left
+            Ash "Hey."
+            show miho frownblush at miho_pos with dissolve
+            M1 "Your room's freezing. And so dark! Are you a vampire?"
+            Ash "Just tired."
+            M1 "You've been 'just tired' for a week."
+            Ash "It's a long tired."
+            M1 "...Okay. I brought you a rice ball. I'll leave it right here and walk away slowly."
+        "\"Can we talk later? I'm sleeping.\"":
+            $ bump("G1Respect", 1, "Jess")
+            Ash "Later. I'm sleeping."
+            show miho frown at miho_pos with dissolve
+            M1 "...Okay! Okay. I'll leave it on the floor. Eat it though!"
+            centered "Her footsteps go away, and come back. And go away again. She is very bad at leaving."
+
+    hide miho with dissolve
+    povA "She meant it kindly. They always do."
+    povA "I smile at the door after it closes. In case the wood can see."
+
+    # ---------------- Sunday breakfast: zoning out ----------------
+    scene bg lrm with slowfade
+    hide screen vignette
+    camera at cam_cool
+    show screen sleepy_eyes(.14)
+    show screen drowsy_bloom
+    show dust_fx zorder 20
+
+    show ash normal at left, ash_droop with dissolve
+    show miho openblush at miho_pos with dissolve
+    show jess normal at jess_pos with dissolve
+    show k smile at k_right with dissolve
+
+    M1 "...and then the goose in the radiator said 'honk', and I said 'excuse me', and the whole building laughed!"
+    G1 "That was not a goose. That was a pipe."
+    M1 "A pipe with a SOUL."
+
+    centered "Everyone laughs. Ash is looking at his tea. The tea is looking back."
+
+    camera at cam_stare
+    show screen sleepy_eyes(.36)
+    show screen vignette(.8)
+
+    centered "{cps=12}...{/cps}"
+    pause 3.0
+
+    camera at cam_stare_out
+    hide screen vignette
+    show screen sleepy_eyes(.14)
+
+    G1 "Ash."
+    Ash "...Hm?"
+    G1 "The goose. We have moved on to a different subject. You were nowhere."
+    Ash "Sorry. I zoned out."
+    show miho smile at miho_pos
+    M1 "You zone out like a cat looks at a wall. It's very cute!"
+
+    show ash normal at left, ash_nod
+    pause 1.5
+    show jess shocked at jess_pos with dissolve
+    G1 "...Is he asleep?"
+    show miho frownblush at miho_pos
+    M1 "He's asleep. At breakfast. With his eyes open!"
+    show k flustered at k_right
+    k "That's a technical achievement."
+
+    show ash normal at left
+    Ash "I'm up. I'm up."
+    G1 "You have been 'up' for six minutes."
+    centered "Jess drapes a blanket over his shoulders without ceremony, the way you'd cover a lamp."
+    G1 "Do not read into this. It is a draft."
+
+    # ---------------- the stairwell ----------------
+    scene bg stairwell with slowfade
+    camera at cam_cold
+    show screen sleepy_eyes(.2)
+    show screen vignette(.8)
+
+    povA "The stairwell landing between three and four. No windows. The concrete is cold even through my sleeves."
+    povA "No one comes here. No one asks me to be anything here."
+    show ash normal at left with dissolve
+    povA "I think I could sit here until the building forgets me. I don't mean anything dramatic by it. I just like the quiet."
+
+    show k normal at k_right, flicker_k with dissolve
+    k "Hi."
+    Ash "Hey. Are you inspecting me?"
+    k "Yes. For an hour. I'm very thorough."
+    show k sad at k_right with dissolve
+    k "You looked far away. The kind of far that is not in the building."
+
+    Ash "I'm fine. I'm just... mellow today."
+    k "Mm. Okay."
+    k "...I'm going to tell the others."
+    Ash "Mio."
+    k "Not what you said. Only that you're sleepy, and that you like cold places, and that you look sad. That's all I'm telling them."
+    Ash "That's all of it."
+    k "I know. It's enough to start a plan."
+
+    hide k with dissolve
+
+    # ---------------- the council ----------------
+    scene bg lrnd with slowfade
+    camera at cam_cool
+    hide screen sleepy_eyes
+    hide screen vignette
+
+    show miho open at miho_pos with dissolve
+    show jess angry at jess_pos with dissolve
+    show k smile at k_right with dissolve
+
+    centered "Saturday night. 11:50 PM. Emergency meeting at the kitchen table, whispering loudly."
+
+    M1 "Okay. Operation Warm Up. Objective: Ash has to smile for real!"
+    G1 "I have prepared a seven-point proposal."
+    M1 "We are doing the fort."
+    G1 "...The fort is not item one."
+    M1 "The fort is items one through seven!"
+    k "I'll handle the lights. I'm basically a fuse box."
+    G1 "...Fine. But there are conditions. The fort must be structurally sound. Nobody mentions it afterward. And no one touches the cream-colored blankets."
+    M1 "She's already attached to the fort!"
+    G1 "I am attached to the {i}blankets{/i}!"
+
+    show jess pout at jess_pos with dissolve
+    G1 "...He is looking at ceilings too much. Someone should lie next to him until he stops."
+    show miho smile at miho_pos with dissolve
+    M1 "Okay. Wow. You really care about him."
+    show jess shocked at jess_pos with dissolve
+    G1 "I said it as a {i}structural recommendation{/i}!"
+
+    # ---------------- building the fort ----------------
+    scene bg lrm with slowfade
+    camera at cam_warm
+    show screen fort_lights(.6)
+    show bokeh_fx zorder 15
+
+    centered "Sunday. 8:50 PM. The living room has been turned inside out: chairs on their sides, five blankets, three lamps, and the string of rooftop bulbs from the other night."
+
+    show miho openblush at miho_pos with dissolve
+    show jess normal at jess_pos with dissolve
+
+    M1 "Ta-da! The Apartment 4 Fortress of Maximum Coziness!"
+    G1 "It has a ridge pole. It is acceptable."
+
+    centered "Mio dims the building's own lights, one by one, until only the string lights remain, a small golden sky inside a blanket roof."
+
+    # ---------------- Ash arrives ----------------
+    show ash normal at left with dissolve
+
+    centered "Ash stands at the doorway, in the same grey sweater he has worn for three days."
+
+    Ash "...What is this?"
+    G1 "Mandatory attendance. That is all you need to know."
+    M1 "It's a fort! You get in! Then you stay!"
+    Ash "I was going to go to bed."
+    show k widesmile at k_right with dissolve
+    k "Bed is a fort with worse lighting."
+
+    menu:
+        "Crawl in":
+            $ bump("M1Affection", 1, "Miho")
+            centered "He ducks under the blanket flap. It smells like laundry detergent and hot chocolate."
+        "Hesitate at the door":
+            $ bump("G1Interest", 1, "Jess")
+            show jess smug at jess_pos with dissolve
+            G1 "Commoner. I will not ask twice."
+            centered "She asks twice. And once more, quieter. He crawls in."
+
+    # ---------------- squished and embarrassed ----------------
+    scene bg lrm
+    camera at cam_warm
+    show screen fort_lights(1.0)
+    show ash normal at left
+    show miho smileblush at miho_pos
+    show jess pout at jess_pos
+
+    centered "Four people, five blankets, one sofa cushion pile built for two. There is no way for anyone to sit without touching someone."
+
+    menu:
+        "Sit between Jess and Miho":
+            $ fort_seat = "middle"
+            $ bump("G1Affection", 1, "Jess")
+            $ bump("M1Affection", 1, "Miho")
+            M1 "Your shoulder is so warm! Why are you so warm?!"
+            G1 "I am not leaning. The cushions are simply sloped."
+            M1 "She's leaning!"
+            G1 "I AM NOT."
+            show screen blush_flash
+            pause .8
+            hide screen blush_flash
+        "Next to Jess, who pretends not to mind":
+            $ fort_seat = "jess"
+            $ bump("G1Affection", 2, "Jess")
+            show jess smile2 at jess_pos with dissolve
+            G1 "...Our elbows are touching."
+            Ash "Do you want me to move?"
+            G1 "...Do not be absurd. It is a {i}structural{/i} necessity."
+            show screen blush_flash
+            pause .8
+            hide screen blush_flash
+        "Next to Miho, who is already blushing":
+            $ fort_seat = "miho"
+            $ bump("M1Affection", 2, "Miho")
+            M1 "Your sweater smells like... soap! That's a compliment! It's very much a compliment!"
+            show jess pout at jess_pos with dissolve
+            G1 "Do not listen to her. It smells like cold."
+            Ash "...It does?"
+            G1 "...It's a compliment too. In a sense."
+            show screen blush_flash
+            pause .8
+            hide screen blush_flash
+
+    k "Rule of the fort: nobody leaves until somebody says something embarrassing!"
+    G1 "I have no embarrassing things."
+    M1 "She carries a notebook of terrible poems."
+    G1 "THEY ARE NOT TERRIBLE."
+    M1 "She calls it 'the dark ledger of the heart.'"
+    G1 "...Who told you that."
+    k "I live in the walls."
+
+    centered "The talk gets sillier. Jess is shouting. Miho is wheezing. Mio is flickering with laughter."
+
+    # ---------------- Ash drifts off, and they keep him ----------------
+    show screen sleepy_eyes(.18)
+    camera at cam_cool
+    show ash normal at left, ash_droop
+
+    centered "He's smiling a little, in the way you smile at a window when something nice is going on behind it."
+
+    camera at cam_stare
+    show screen sleepy_eyes(.36)
+    show screen vignette(.7)
+    centered "{cps=12}...{/cps}"
+    pause 2.6
+
+    show miho frownblush at miho_pos with dissolve
+    centered "Miho's hand comes into frame and taps the tip of his nose, twice."
+
+    M1 "Boop."
+    camera at cam_stare_out
+    hide screen vignette
+
+    show screen sleepy_eyes(.12)
+    Ash "...What was that?"
+    M1 "It's a nose-boop. It means 'come back.' It's the law of the fort."
+    Ash "That's not a law."
+    show jess smug at jess_pos with dissolve
+    G1 "It is now. I have ratified it."
+
+    show ash smile at left with dissolve
+    centered "Something in his face gives, very slightly, like ice at the edge of a puddle."
+
+    Ash "...I don't know what's wrong with me lately. I don't have a reason. I just keep... going quiet."
+    show miho frownblush at miho_pos
+    show jess normal at jess_pos
+    show k normal at k_right
+
+    M1 "That's okay. You don't need a reason to be in a fort."
+    G1 "The fort accepts all moods. It is a very tolerant structure."
+    k "And if you go quiet, we'll just be quiet next to you. Rule of the walls."
+
+    centered "Nobody asks him to explain. Nobody tells him to cheer up. The string lights breathe, one bulb at a time, and the room gets warmer than it has any right to be."
+
+    show screen blush_flash
+    pause .6
+    hide screen blush_flash
+
+    show ash smile at left
+    Ash "...Thanks."
+    G1 "You are welcome. Nobody mention it."
+    M1 "I'm going to mention it constantly."
+
+    centered "And then Miho does an impression of the goose in the radiator, and Jess says it is inaccurate and does a better one, and Ash laughs."
+    centered "A real laugh. The first one in so long that it surprises even him."
+
+    show k widesmile at k_right, flicker_k
+    k "He LAUGHED. I'm putting that in the wish-book!"
+
+    # ---------------- falling asleep warm ----------------
+    camera at cam_warm
+    show screen sleepy_eyes(.1)
+    pause 1.0
+
+    centered "Midnight. The jokes have turned to murmurs. Someone's head is on someone's shoulder."
+
+    show ash normal at left, ash_nod
+    centered "Ash is the first one asleep. Not in the cold, not in the dark, but warm, in the middle of the pile, with one hand holding a blanket corner like it might leave."
+
+    show jess normal at jess_pos
+    G1 "...Do not make a sound."
+    show miho smileblush at miho_pos
+    M1 "(whispering) I'm not. I'm the quietest."
+    k "(whispering) You are literally the loudest person in the building."
+    M1 "(whispering) And yet."
+
+    povA "(...It's still there. The quiet thing. I can feel it, sitting somewhere under my ribs.)"
+    povA "(But it's warmer in here.)"
+
+    camera at cam_reset
+    hide screen sleepy_eyes
+    hide screen fort_lights
+    hide screen drowsy_bloom
+    hide bokeh_fx
+    hide dust_fx
+
+    scene black with slowfade
+    centered "{cps=24}To be continued...{/cps}"
+    jump demo_end
+
