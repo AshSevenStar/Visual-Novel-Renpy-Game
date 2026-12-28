@@ -6868,3 +6868,4 @@ label chapter8_start:
     scene black with slowfade
     centered "{cps=24}To be continued...{/cps}"
     jump demo_end
+
